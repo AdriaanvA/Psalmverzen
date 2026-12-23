@@ -31,6 +31,7 @@ import android.widget.GridLayout
 import android.widget.ImageButton
 import android.widget.LinearLayout
 import android.widget.TextView
+import android.widget.Toast
 import androidx.core.widget.TextViewCompat
 import org.json.JSONArray
 import org.json.JSONObject
@@ -53,6 +54,8 @@ class SheetMusicActivity : AppCompatActivity() {
     private data class PlaybackBuildRequest(
         val verses: List<Verse>,
         val transposeSemitones: Int,
+        val fourPart: Boolean,
+        val discantPedal: Boolean,
         val registration: List<MelodyTimbre>,
         val effects: Set<MelodyEffect>,
         val tempoPercent: Int
@@ -62,7 +65,8 @@ class SheetMusicActivity : AppCompatActivity() {
         val events: List<PlaybackEvent>,
         val registration: List<MelodyTimbre>,
         val effects: Set<MelodyEffect>,
-        val tempoPercent: Int
+        val tempoPercent: Int,
+        val error: String? = null
     )
 
     private val playbackBuildCoordinator by lazy {
@@ -83,12 +87,14 @@ class SheetMusicActivity : AppCompatActivity() {
     private var lastPlaybackTempo = AppSettings.DEFAULT_PLAYBACK_TEMPO
     private var lastPlaybackRegistration = AppSettings.DEFAULT_PLAYBACK_REGISTRATION
     private var lastPlaybackVoicing = AppSettings.PLAYBACK_VOICING_DISCANT
+    private var lastDisplayMode = AppSettings.DISPLAY_BOTH
     private var playbackHighlightGeneration = 0
     private var showNotes = true
     private var exportingPdf = false
     private var stackedVerseFileNames: LinkedHashSet<String>? = null
     // Cache van het (dure) score-model per vers + ritme + berijming; sleutel dekt alle invoer.
     private val scoreModelCache = HashMap<String, String>()
+    private val harmonizedScoreModelCache = HashMap<String, String>()
 
     // Gelezen via de JS-bridge (achtergrondthread), daarom volatile.
     @Volatile private var isFullscreen = false
@@ -144,6 +150,7 @@ class SheetMusicActivity : AppCompatActivity() {
         lastPlaybackTempo = AppSettings.playbackTempo(this)
         lastPlaybackRegistration = AppSettings.playbackRegistration(this)
         lastPlaybackVoicing = AppSettings.playbackVoicing(this)
+        lastDisplayMode = AppSettings.displayMode(this)
         currentLyricTextScale = roundScaleToGrid(AppSettings.textScale(this, DEFAULT_TEXT_SCALE), DEFAULT_TEXT_SCALE, TEXT_SCALE_STEP, MIN_TEXT_SCALE, MAX_TEXT_SCALE)
         currentScoreVerticalScale = roundScaleToGrid(AppSettings.noteScale(this, DEFAULT_NOTE_SCALE), DEFAULT_NOTE_SCALE, NOTE_SCALE_STEP, MIN_NOTE_SCALE, MAX_NOTE_SCALE)
         showNotes = !isTextOnlyAsset() && !AppSettings.textOnly(this)
@@ -268,6 +275,16 @@ class SheetMusicActivity : AppCompatActivity() {
     }
 
     private fun onSettingsChanged() {
+        val newDisplayMode = AppSettings.displayMode(this)
+        val displayModeChanged = newDisplayMode != lastDisplayMode
+        val wasFourPart = lastDisplayMode == AppSettings.DISPLAY_FOUR_PART ||
+            lastDisplayMode == AppSettings.DISPLAY_FOUR_PART_LYRICS ||
+            AppSettings.isDiscantPedalDisplayMode(lastDisplayMode)
+        val fourPartChanged = wasFourPart != AppSettings.showFourPart(this)
+        val fourPartStyleChanged = wasFourPart && AppSettings.showFourPart(this) &&
+            AppSettings.isDiscantPedalDisplayMode(lastDisplayMode) != AppSettings.discantPedalMode(this)
+        lastDisplayMode = newDisplayMode
+        if (displayModeChanged) playbackBuildCoordinator.cancel()
         val newTempo = AppSettings.playbackTempo(this)
         val tempoChanged = newTempo != lastPlaybackTempo
         lastPlaybackTempo = newTempo
@@ -288,7 +305,8 @@ class SheetMusicActivity : AppCompatActivity() {
         if (melodyPlayer.isPlaying && tempoChanged) {
             melodyPlayer.updateTempo(newTempo)
         }
-        if (melodyPlayer.isPlaying && playbackVoicingChanged) {
+        if (melodyPlayer.isPlaying && (playbackVoicingChanged || fourPartChanged || fourPartStyleChanged)) {
+            stopMelodyPlayback()
             startMelodyPlayback()
         } else if (melodyPlayer.isPlaying && registrationChanged && !hasSoundingRegistration(previousRegistration) && hasSoundingRegistration(newRegistration)) {
             startMelodyPlayback()
@@ -296,7 +314,7 @@ class SheetMusicActivity : AppCompatActivity() {
             melodyPlayer.updateRegistration(currentRegistration(), currentEffects())
         }
         if (showNotes) {
-            webView.evaluateJavascript("updateScore();", null)
+            webView.evaluateJavascript(if (displayModeChanged) "renderScore();" else "updateScore();", null)
         }
         webView.evaluateJavascript("setPlaybackHighlightColor(${JSONObject.quote(playbackHighlightColor())});", null)
     }
@@ -528,9 +546,15 @@ class SheetMusicActivity : AppCompatActivity() {
     }
 
     private fun transposeBy(semitones: Int) {
-        currentTransposition = (currentTransposition + semitones).coerceIn(-12, 12)
+        val newTransposition = (currentTransposition + semitones).coerceIn(-12, 12)
+        if (newTransposition == currentTransposition) return
+        val wasPlaying = melodyPlayer.isPlaying
+        playbackBuildCoordinator.cancel()
+        if (wasPlaying) stopMelodyPlayback()
+        currentTransposition = newTransposition
         updateControls()
         webView.evaluateJavascript("updateScore();", null)
+        if (wasPlaying) startMelodyPlayback()
     }
 
     /** "1 · Redeemer" bij liederen met meerdere wijzen, anders leeg (dan geen Melodie-regel). */
@@ -548,15 +572,36 @@ class SheetMusicActivity : AppCompatActivity() {
         if (count < 2) return
         val current = AppSettings.tuneIndex(this, verse.type, verse.number)
         AppSettings.setTuneIndex(this, verse.type, verse.number, Math.floorMod(current + delta, count))
+        playbackBuildCoordinator.cancel()
         if (melodyPlayer.isPlaying) stopMelodyPlayback()
         updateControls()
         webView.evaluateJavascript("updateScore();", null)
     }
 
     private fun scoreModelJson(verse: Verse): String {
-        val key = "${verse.fileName}|${AppSettings.rhythmMode(this)}|${AppSettings.psalmVersion(this)}|" +
-            AppSettings.tuneIndex(this, verse.type, verse.number)
+        val key = scoreModelCacheKey(verse)
         return scoreModelCache.getOrPut(key) { ScoreBundleRenderer.readScoreModel(this, verse) }
+    }
+
+    private fun scoreModelCacheKey(verse: Verse): String =
+        "${verse.fileName}|${AppSettings.rhythmMode(this)}|${AppSettings.psalmVersion(this)}|" +
+            AppSettings.tuneIndex(this, verse.type, verse.number)
+
+    private fun harmonizedScoreModelJson(verse: Verse, fourPart: Boolean, transposition: Int): String {
+        val guitarKey = if (fourPart) 0 else Math.floorMod(transposition, 12)
+        val discantPedal = fourPart && AppSettings.discantPedalMode(this)
+        return harmonizedScoreModelCache.getOrPut("${scoreModelCacheKey(verse)}|$fourPart|$guitarKey|$discantPedal") {
+            val model = JSONObject(scoreModelJson(verse))
+            if (!model.has("error")) {
+                val available = if (fourPart) {
+                    FourPartHarmony.addTo(model, verse.type, fourPart = true, discantPedal = discantPedal)
+                } else {
+                    ChordSuggestions.addTo(model, verse.type, transposition)
+                }
+                model.put("chordStatus", if (available) "suggestion" else "unavailable")
+            }
+            model.toString()
+        }
     }
 
     private fun currentKeyName(): String {
@@ -631,7 +676,12 @@ class SheetMusicActivity : AppCompatActivity() {
     }
 
     private fun updateLyricsText() {
-        lyricsTextView.text = buildStyledLyrics()
+        val lyrics = buildStyledLyrics()
+        lyricsTextView.text = if (isTextOnlyAsset() && AppSettings.showChords(this)) {
+            SpannableStringBuilder("Voor dit lied zijn geen akkoorden beschikbaar\n\n").append(lyrics)
+        } else {
+            lyrics
+        }
         applyTextOnlyTextSize()
     }
 
@@ -824,6 +874,8 @@ class SheetMusicActivity : AppCompatActivity() {
             PlaybackBuildRequest(
                 verses = verses,
                 transposeSemitones = currentTransposition,
+                fourPart = showNotes && AppSettings.showFourPart(this),
+                discantPedal = AppSettings.discantPedalMode(this),
                 registration = currentRegistration(),
                 effects = currentEffects(),
                 tempoPercent = AppSettings.playbackTempo(this)
@@ -833,11 +885,20 @@ class SheetMusicActivity : AppCompatActivity() {
     }
 
     private fun buildPlayback(request: PlaybackBuildRequest): PlaybackBuildResult? {
-        val events = MelodyPlaybackModel.buildEvents(
-            context = applicationContext,
-            verses = request.verses,
-            transposeSemitones = request.transposeSemitones
-        )
+        val events = try {
+            MelodyPlaybackModel.buildEvents(
+                context = applicationContext,
+                verses = request.verses,
+                transposeSemitones = request.transposeSemitones,
+                fourPart = request.fourPart,
+                discantPedal = request.discantPedal
+            )
+        } catch (e: FourPartPlaybackUnavailableException) {
+            return PlaybackBuildResult(
+                emptyList(), request.registration, request.effects, request.tempoPercent,
+                e.message ?: "Geen vierstemmige zetting beschikbaar om af te spelen."
+            )
+        }
         if (events.isEmpty()) return null
         return PlaybackBuildResult(
             events = events,
@@ -848,6 +909,10 @@ class SheetMusicActivity : AppCompatActivity() {
     }
 
     private fun startBuiltPlayback(result: PlaybackBuildResult) {
+        if (result.error != null) {
+            Toast.makeText(this, result.error, Toast.LENGTH_LONG).show()
+            return
+        }
         melodyPlayer.play(
             events = result.events,
             timbres = result.registration,
@@ -946,14 +1011,19 @@ class SheetMusicActivity : AppCompatActivity() {
         fun getScoreModel(): String {
             return try {
                 val verse = HymnRepository.verseByFileName(fileName) ?: return "{}"
+                val fourPart = !exportingPdf && AppSettings.showFourPart(this@SheetMusicActivity)
+                val harmonized = !exportingPdf &&
+                    (AppSettings.showChords(this@SheetMusicActivity) || fourPart)
+                val transposition = currentTransposition
                 val model = if (shouldRenderStackedScoreInNotes(verse)) {
-                    buildMergedScoreModel(selectedVersesForCurrentSong(verse))
+                    buildMergedScoreModel(selectedVersesForCurrentSong(verse), harmonized, fourPart, transposition)
                 } else {
-                    JSONObject(scoreModelJson(verse))
+                    JSONObject(if (harmonized) harmonizedScoreModelJson(verse, fourPart, transposition) else scoreModelJson(verse))
                 }
-                if (currentTransposition != 0) {
-                    ScoreTransposer.transpose(model, currentTransposition)
+                if (transposition != 0) {
+                    ScoreTransposer.transpose(model, transposition)
                 }
+                ChordSuggestions.labelNotes(model)
                 model.toString()
             } catch (e: Exception) {
                 JSONObject().put("error", e.message ?: "onbekende fout").toString()
@@ -987,7 +1057,7 @@ class SheetMusicActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun getShowFourPartScore(): Boolean = false
+        fun getShowFourPartScore(): Boolean = !exportingPdf && AppSettings.showFourPart(this@SheetMusicActivity)
 
         @JavascriptInterface
         fun getVerseMatrixItems(): String {
@@ -1078,6 +1148,9 @@ class SheetMusicActivity : AppCompatActivity() {
         fun getShowLyrics(): Boolean = exportingPdf || AppSettings.showLyrics(this@SheetMusicActivity)
 
         @JavascriptInterface
+        fun getTextWithChords(): Boolean = !exportingPdf && AppSettings.textWithChords(this@SheetMusicActivity)
+
+        @JavascriptInterface
         fun getTextAlign(): Int = AppSettings.textAlign(this@SheetMusicActivity)
 
         @JavascriptInterface
@@ -1113,14 +1186,19 @@ class SheetMusicActivity : AppCompatActivity() {
         return selectedVersesForCurrentSong(currentVerse).size <= 2
     }
 
-    private fun buildMergedScoreModel(verses: List<Verse>): JSONObject {
+    private fun buildMergedScoreModel(verses: List<Verse>, harmonized: Boolean, fourPart: Boolean, transposition: Int): JSONObject {
         if (verses.isEmpty()) return JSONObject()
 
-        val firstModel = JSONObject(scoreModelJson(verses.first()))
+        fun modelFor(verse: Verse): JSONObject =
+            JSONObject(if (harmonized) harmonizedScoreModelJson(verse, fourPart, transposition) else scoreModelJson(verse))
+
+        val firstModel = modelFor(verses.first())
         val mergedLines = JSONArray()
+        var allHarmonized = true
 
         verses.forEach { selectedVerse ->
-            val verseModel = JSONObject(scoreModelJson(selectedVerse))
+            val verseModel = modelFor(selectedVerse)
+            if (harmonized && verseModel.optString("chordStatus") != "suggestion") allHarmonized = false
             val verseLines = verseModel.optJSONArray("lines") ?: JSONArray()
             for (index in 0 until verseLines.length()) {
                 val copiedLine = JSONObject(verseLines.getJSONObject(index).toString())
@@ -1137,6 +1215,7 @@ class SheetMusicActivity : AppCompatActivity() {
 
         firstModel.put("multiVerse", verses.size > 1)
         firstModel.put("lines", mergedLines)
+        if (harmonized && !allHarmonized) firstModel.put("chordStatus", "unavailable")
         return firstModel
     }
 

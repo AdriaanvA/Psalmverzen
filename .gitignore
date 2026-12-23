@@ -6,6 +6,16 @@ build/
 
 # Gradle
 .gradle/
+.kotlin/
+
+# Local tooling and generated website
+.venv/
+__pycache__/
+*.py[cod]
+.wrangler/
+node_modules/
+web/site/
+build_check.txt
 
 # Local configuration file (sdk path, etc)
 local.properties

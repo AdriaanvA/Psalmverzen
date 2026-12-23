@@ -34,6 +34,180 @@ class ScoreWebViewSmokeTest {
     }
 
     @Test
+    fun fourPartLedgerLinesAndPlaybackHighlight() {
+        val context = ApplicationProvider.getApplicationContext<android.content.Context>()
+        val intent = Intent(context, SheetMusicActivity::class.java)
+            .putExtra(SheetMusicActivity.EXTRA_FILE_NAME, "Psalm001_v1.json")
+        ActivityScenario.launch<SheetMusicActivity>(intent).use { scenario ->
+            SystemClock.sleep(1_000)
+            val result = JSONArray(evaluate(scenario, """(function() {
+                function note(step, octave, id, voices, type, dot) {
+                    return {step: step, octave: octave, alter: 0, playbackId: id,
+                        voices: voices, type: type || 'quarter', dot: !!dot};
+                }
+                var model = {fifths: 0, lines: [
+                    {slots: [
+                        {text: 'D', notes: [note('D', 4, 'd1', [60, 55, 50], 'eighth', true)]},
+                        {text: 'C', notes: [note('C', 4, 'c1', [57, 53, 48], 'half')]},
+                        {text: 'G', notes: [note('G', 5, 'g1', [72, 67, 60])]},
+                        {text: 'A', notes: [note('A', 5, 'a1', [72, 67, 60])]}
+                    ]},
+                    {slots: [{text: 'D', notes: [note('D', 4, 'd2', [60, 55, 50])]}]}
+                ]};
+                var svg = document.getElementById('score');
+                function ledgerAt(id, offset) {
+                    var head = svg.querySelector('ellipse[data-playback-id="' + id + '"]');
+                    var x = +head.getAttribute('cx'), y = +head.getAttribute('cy');
+                    return Array.from(svg.querySelectorAll('line')).some(function(line) {
+                        var x1 = +line.getAttribute('x1'), x2 = +line.getAttribute('x2');
+                        return Math.abs((x1 + x2) / 2 - x) < 0.01 &&
+                            Math.abs(x2 - x1 - S * 1.8) < 0.01 &&
+                            Math.abs(+line.getAttribute('y1') - y - offset) < 0.01;
+                    });
+                }
+                return [false, true].map(function(lyrics) {
+                    svg.replaceChildren();
+                    renderFourPartScore(svg, buildFourPartModel(model), 500, 1, 1, lyrics);
+                    var linesCorrect = !ledgerAt('d1', S / 2) && !ledgerAt('d2', S / 2) &&
+                        ledgerAt('c1', 0) && !ledgerAt('g1', -S / 2) && ledgerAt('a1', 0);
+                    setPlaybackHighlight('d1');
+                    var notesColored = svg.querySelectorAll('ellipse.playback-active').length === 4 &&
+                        svg.querySelectorAll('circle.playback-active').length === 4 &&
+                        svg.querySelectorAll('path.playback-active').length === 4;
+                    setPlaybackHighlight('c1');
+                    var moved = svg.querySelectorAll('ellipse.playback-active').length === 4 &&
+                        !svg.querySelectorAll('ellipse[data-playback-id="d1"].playback-active').length;
+                    setPlaybackHighlight('');
+                    return linesCorrect && notesColored && moved && !svg.querySelectorAll('.playback-active').length;
+                });
+            })()"""))
+            assertTrue("Vierstemmige noten zonder tekst", result.getBoolean(0))
+            assertTrue("Vierstemmige noten met tekst", result.getBoolean(1))
+        }
+    }
+
+    @Test
+    fun fourPartModeCombinesShortLinesWhenSettingIsEnabled() {
+        val context = ApplicationProvider.getApplicationContext<android.content.Context>()
+        val prefs = context.getSharedPreferences("psalmenapp_settings", android.content.Context.MODE_PRIVATE)
+        val hadPreference = prefs.contains("combine_lines")
+        val previousValue = prefs.getBoolean("combine_lines", false)
+        prefs.edit().putBoolean("combine_lines", false).commit()
+        val intent = Intent(context, SheetMusicActivity::class.java)
+            .putExtra(SheetMusicActivity.EXTRA_FILE_NAME, "Psalm001_v1.json")
+        try {
+            ActivityScenario.launch<SheetMusicActivity>(intent).use { scenario ->
+                SystemClock.sleep(1_000)
+                val script = """(function() {
+                    function note(step, octave, voices) {
+                        return {step: step, octave: octave, alter: 0, voices: voices, type: 'quarter'};
+                    }
+                    var model = {fifths: 0, lines: [
+                        {slots: [{text: 'Eerste', notes: [note('C', 4, [60, 55, 48])]}]},
+                        {slots: [{text: 'tweede', notes: [note('D', 4, [62, 57, 50])]}]}
+                    ]};
+                    var svg = document.getElementById('score');
+                    svg.replaceChildren();
+                    renderFourPartScore(svg, buildFourPartModel(model), 700, 1, 1, true);
+                    return +svg.getAttribute('height');
+                })()"""
+                val separateHeight = evaluate(scenario, script).toDouble()
+                prefs.edit().putBoolean("combine_lines", true).commit()
+                val combinedHeight = evaluate(scenario, script).toDouble()
+                assertTrue("Twee korte regels moeten in de vierstemmige modus één systeem vormen",
+                    combinedHeight < separateHeight)
+            }
+        } finally {
+            prefs.edit().apply {
+                if (hadPreference) putBoolean("combine_lines", previousValue) else remove("combine_lines")
+            }.commit()
+        }
+    }
+
+    @Test
+    fun fourPartAccidentalsRepeatAndClearBothNoteHeads() {
+        val context = ApplicationProvider.getApplicationContext<android.content.Context>()
+        val intent = Intent(context, SheetMusicActivity::class.java)
+            .putExtra(SheetMusicActivity.EXTRA_FILE_NAME, "Psalm001_v1.json")
+        ActivityScenario.launch<SheetMusicActivity>(intent).use { scenario ->
+            SystemClock.sleep(1_000)
+            val result = JSONArray(evaluate(scenario, """(function() {
+                function note(step, alter, octave, id, voices) {
+                    return {step: step, alter: alter, octave: octave, playbackId: id,
+                        voices: voices, type: 'quarter'};
+                }
+                function slot(note) { return {text: 'a', notes: [note]}; }
+                var voices = [60, 55, 48];
+                var model = {fifths: -1, lines: [{slots: [
+                    slot(note('F', 1, 4, 'sharp1', voices)),
+                    slot(note('G', 0, 4, 'between', voices)),
+                    slot(note('F', 1, 4, 'sharp2', voices)),
+                    slot(note('F', 0, 5, 'otherOctave', voices)),
+                    slot(note('F', 0, 4, 'natural', voices)),
+                    slot(note('F', 0, 4, 'naturalAgain', voices))
+                ]}, {slots: [slot(note('G', 1, 4, 'pair', [66, 60, 48]))]}]};
+                var svg = document.getElementById('score');
+                svg.replaceChildren();
+                renderFourPartScore(svg, buildFourPartModel(model), 700, 1, 1, true);
+                function signs(id) {
+                    return Array.from(svg.querySelectorAll('text[data-playback-id="' + id + '"]'));
+                }
+                function has(id, glyph) { return signs(id).some(function(s) { return s.textContent === glyph; }); }
+                var pairSigns = signs('pair'), pairHeads = svg.querySelectorAll('ellipse[data-playback-id="pair"]');
+                var clearHeads = pairSigns.every(function(sign) {
+                    var box = sign.getBBox();
+                    return Array.from(pairHeads).every(function(head) {
+                        var h = head.getBBox();
+                        return box.x + box.width <= h.x - 1.5;
+                    });
+                });
+                var boxes = pairSigns.map(function(sign) { return sign.getBBox(); });
+                var clearSigns = boxes.length === 2 &&
+                    (boxes[0].x + boxes[0].width <= boxes[1].x - 1.5 ||
+                     boxes[1].x + boxes[1].width <= boxes[0].x - 1.5);
+                var accidentalChecks = [has('sharp1', '♯'), has('sharp2', '♯'),
+                    !has('otherOctave', '♮'), has('natural', '♮'), !has('naturalAgain', '♮')];
+                var dense = {fifths: -1, lines: [{slots: Array.from({length: 20}, function(_, i) {
+                    return slot(note(i % 2 ? 'F' : 'G', i % 2 ? 1 : 0, 4, 'dense' + i, voices));
+                })}]};
+                svg.replaceChildren();
+                renderFourPartScore(svg, buildFourPartModel(dense), 320, 1, 1, true);
+                var denseSigns = svg.querySelectorAll('text[data-playback-id]');
+                var denseHeads = svg.querySelectorAll('ellipse[data-playback-id]');
+                var denseClear = denseSigns.length === 10 && Array.from(denseSigns).every(function(sign) {
+                    var a = sign.getBBox();
+                    return Array.from(denseHeads).every(function(head) {
+                        var b = head.getBBox();
+                        return a.y + a.height <= b.y || b.y + b.height <= a.y ||
+                            a.x + a.width <= b.x - 1.5 || b.x + b.width <= a.x - 1.5;
+                    });
+                });
+                return accidentalChecks.concat([clearHeads, clearSigns, denseClear]);
+            })()"""))
+            for (index in 0 until result.length()) {
+                assertTrue("Voortekentest $index", result.getBoolean(index))
+            }
+        }
+    }
+
+    @Test
+    fun harmonyNoticeKeepsItsWarningWithoutAnInfoButton() {
+        val context = ApplicationProvider.getApplicationContext<android.content.Context>()
+        val intent = Intent(context, SheetMusicActivity::class.java)
+            .putExtra(SheetMusicActivity.EXTRA_FILE_NAME, "Psalm001_v1.json")
+        ActivityScenario.launch<SheetMusicActivity>(intent).use { scenario ->
+            SystemClock.sleep(1_000)
+            assertEquals("true", evaluate(scenario, """(function() {
+                var svg = document.getElementById('score');
+                drawHarmonyNotice(svg, 0, 20, 'Test');
+                return Array.from(svg.querySelectorAll('text')).some(function(text) {
+                    return text.textContent === 'Test';
+                }) && !svg.querySelector('.harmony-info');
+            })()"""))
+        }
+    }
+
+    @Test
     fun fullscreenTapAreaExcludesControlsAndNavigation() {
         val context = ApplicationProvider.getApplicationContext<android.content.Context>()
         val intent = Intent(context, SheetMusicActivity::class.java)

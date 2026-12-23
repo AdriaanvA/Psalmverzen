@@ -5,6 +5,7 @@ import org.json.JSONObject
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotNull
 import org.junit.Assert.assertTrue
+import org.junit.Assert.assertThrows
 import org.junit.Test
 
 class ScoreBundleRendererTest {
@@ -63,6 +64,45 @@ class ScoreBundleRendererTest {
         assertEquals(3.0, MelodyPlaybackModel.noteBeats(JSONObject("""{"type":"half","dot":true}""")), 0.0)
         assertEquals(0.25, MelodyPlaybackModel.noteBeats(JSONObject("""{"type":"16th"}""")), 0.0)
         assertEquals(1.0 / 3.0, MelodyPlaybackModel.noteBeats(JSONObject("""{"type":"eighth","triplet":true}""")), 1e-9)
+    }
+
+    @Test
+    fun fourPartPlaybackFollowsGeneratedVoicesAndTransposition() {
+        val model = JSONObject(
+            """{"fifths":2,"lines":[{"slots":[{"notes":[
+                {"step":"D","octave":4,"type":"half","playbackId":"one"},
+                {"step":"A","octave":4,"type":"quarter","playbackId":"two"},
+                {"type":"quarter","rest":true}
+            ]}]}]}"""
+        )
+        assertTrue(FourPartHarmony.addTo(model, "Psalm", fourPart = true))
+        val events = MelodyPlaybackModel.buildEventsFromModels(listOf(model), 2, fourPart = true)
+        val notes = model.getJSONArray("lines").getJSONObject(0).getJSONArray("slots")
+            .getJSONObject(0).getJSONArray("notes")
+        val originalPitches = listOf(62, 69)
+        for (index in 0..1) {
+            val voices = notes.getJSONObject(index).getJSONArray("voices")
+            val expected = listOf(originalPitches[index]) + (0..2).map { voices.getInt(it) }
+            assertEquals(expected.map { MelodyPlaybackModel.midiToFrequencyHz(it + 2) }, events[index].frequenciesHz)
+        }
+        assertEquals("one", events[0].playbackId)
+        assertEquals(2.0, events[0].durationBeats, 0.0)
+        assertTrue(events[2].frequenciesHz.isEmpty())
+
+        val melodyOnly = MelodyPlaybackModel.buildEventsFromModels(listOf(model), 2, fourPart = false)
+        assertEquals(listOf(MelodyPlaybackModel.midiToFrequencyHz(64)), melodyOnly[0].frequenciesHz)
+        val repeatedVerses = MelodyPlaybackModel.buildEventsFromModels(listOf(model, model), 0, fourPart = true)
+        assertTrue(repeatedVerses[3].frequenciesHz.isEmpty())
+        assertEquals(0.5, repeatedVerses[3].durationBeats, 0.0)
+        assertEquals(4, repeatedVerses[4].frequenciesHz.size)
+    }
+
+    @Test
+    fun fourPartPlaybackReportsMissingVoices() {
+        val model = JSONObject("""{"lines":[{"slots":[{"notes":[{"step":"C","octave":4}]}]}]}""")
+        assertThrows(FourPartPlaybackUnavailableException::class.java) {
+            MelodyPlaybackModel.buildEventsFromModels(listOf(model), 0, fourPart = true)
+        }
     }
 
     @Test

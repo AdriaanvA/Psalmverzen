@@ -26,7 +26,7 @@ enum class MelodyTimbre {
     ORCHESTRAL_STRINGS
 }
 
-/** Live playback transport for monophonic melodies. PipeVoice owns the organ synthesis. */
+/** Live playback transport; PipeVoice owns the organ synthesis. */
 class LiveMelodyPlayer {
     private val playbackLock = Any()
 

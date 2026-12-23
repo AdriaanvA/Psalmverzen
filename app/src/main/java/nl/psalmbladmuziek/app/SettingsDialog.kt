@@ -10,6 +10,8 @@ import android.widget.ArrayAdapter
 import android.widget.ImageButton
 import android.widget.LinearLayout
 import android.widget.ListView
+import android.widget.RadioButton
+import android.widget.ScrollView
 import android.widget.SeekBar
 import android.widget.Space
 import android.widget.TextView
@@ -25,6 +27,16 @@ import kotlin.math.min
 
 /** Bestemming van de 'Steun de app'-knop (tip jar). */
 private const val SUPPORT_URL = "https://adriaanva.github.io/Psalmverzen/"
+
+internal const val AUTOMATIC_HARMONY_ABOUT =
+    "De gitaarakkoorden en vierstemmige zettingen worden automatisch door de app gegenereerd " +
+        "met muzikale regels voor de eenvoudige musicus.\n\n" +
+        "De gewone vierstemmige zetting is bedoeld voor de eenvoudige organist om met twee handen te bespelen. " +
+        "De discantvariant is bedoeld voor het spelen met pedaal, waarbij de melodie desgewenst als " +
+        "uitkomende stem (cantus firmus) op een apart klavier kan worden gespeeld. " +
+        "In de discant/pedaalzetting blijven alt en tenor " +
+        "binnen één octaaf en volgt de pedaalbas bij voorkeur de akkoordgrondtoon in een lager register. " +
+        "Ze zijn niet muzikaal gecontroleerd en kunnen fouten bevatten."
 
 private const val PSALM_RENDITIONS_ABOUT = """De Psalmberijming van 1773, ook wel de Oude Berijming, is de bekendste Nederlandse psalmberijming en wordt nog altijd in veel reformatorische en gereformeerde kerken gebruikt. Zij kwam tot stand uit eerdere berijmingen van onder anderen Johannes Eusebius Voet, Hendrik Ghijsen en het dichtgenootschap Laus Deo, Salus Populo, en werd in 1773 op last van de Staten-Generaal ingevoerd.
 
@@ -125,7 +137,7 @@ fun AppCompatActivity.showAppSettingsDialog(onSettingsChanged: () -> Unit = {}):
         root.addView(row)
     }
 
-    fun chooserRow(label: String, value: () -> String, onInfo: (() -> Unit)? = null, onClick: (TextView) -> Unit) {
+    fun chooserRow(label: String, value: () -> String, onInfo: (() -> Unit)? = null, onClick: (TextView) -> Unit): TextView {
         val row = LinearLayout(this).apply {
             orientation = LinearLayout.HORIZONTAL
             gravity = Gravity.CENTER_VERTICAL
@@ -166,11 +178,12 @@ fun AppCompatActivity.showAppSettingsDialog(onSettingsChanged: () -> Unit = {}):
         row.addView(valueView)
         row.setOnClickListener { onClick(valueView) }
         root.addView(row)
+        return valueView
     }
 
     // --- Algemeen ---
     sectionHeader("Algemeen")
-    chooserRow("Weergave", { displayModeName(AppSettings.displayMode(this)) }) { valueView ->
+    val displayModeValue = chooserRow("Weergave", { displayModeName(AppSettings.displayMode(this)) }) { valueView ->
         showDisplayModeChooser {
             valueView.text = displayModeName(AppSettings.displayMode(this)); onChanged()
         }
@@ -291,6 +304,7 @@ fun AppCompatActivity.showAppSettingsDialog(onSettingsChanged: () -> Unit = {}):
     toggleRow("Beta functies", AppSettings.showBetaContent(this)) {
         AppSettings.setShowBetaContent(this, it)
         updateBetaRows(it)
+        displayModeValue.text = displayModeName(AppSettings.displayMode(this))
         VerseSearchIndex.clear()
         onChanged()
     }
@@ -354,6 +368,12 @@ private fun themeModeName(mode: Int): String = when (mode) {
 private fun displayModeName(mode: Int): String = when (mode) {
     AppSettings.DISPLAY_TEXT -> "Tekst"
     AppSettings.DISPLAY_NOTES -> "Noten"
+    AppSettings.DISPLAY_TEXT_CHORDS -> "Tekst met akkoorden"
+    AppSettings.DISPLAY_BOTH_CHORDS -> "Beide met akkoorden"
+    AppSettings.DISPLAY_FOUR_PART_LYRICS -> "Vierstemmig met tekst"
+    AppSettings.DISPLAY_FOUR_PART -> "Vierstemmig"
+    AppSettings.DISPLAY_FOUR_PART_DISCANT_LYRICS -> "Vierstemmig discant & tekst"
+    AppSettings.DISPLAY_FOUR_PART_DISCANT -> "Vierstemmig discant"
     else -> "Beide"
 }
 
@@ -418,10 +438,52 @@ private fun AppCompatActivity.showSingleChoiceSetting(
         .show()
 }
 
-private fun AppCompatActivity.showDisplayModeChooser(onChanged: () -> Unit) =
-    showSingleChoiceSetting("Weergave", arrayOf("Beide", "Tekst", "Noten"), AppSettings.displayMode(this)) {
-        AppSettings.setDisplayMode(this, it); onChanged()
+private fun AppCompatActivity.showDisplayModeChooser(onChanged: () -> Unit) {
+    val modes = AppSettings.availableDisplayModes()
+    val selected = AppSettings.displayMode(this)
+    val list = LinearLayout(this).apply {
+        orientation = LinearLayout.VERTICAL
     }
+    val dialog = AlertDialog.Builder(this)
+        .setTitle("Weergave")
+        .setView(ScrollView(this).apply { addView(list) })
+        .create()
+    for (mode in modes) {
+        val row = LinearLayout(this).apply {
+            orientation = LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            setPadding(dpToPx(16), 0, dpToPx(16), 0)
+        }
+        fun selectMode() {
+            AppSettings.setDisplayMode(this, mode)
+            onChanged()
+            dialog.dismiss()
+        }
+        val radio = RadioButton(this).apply {
+            text = displayModeName(mode)
+            isChecked = mode == selected
+            layoutParams = LinearLayout.LayoutParams(0, LinearLayout.LayoutParams.WRAP_CONTENT, 1f)
+            minHeight = dpToPx(48)
+            setOnClickListener { selectMode() }
+        }
+        row.addView(radio)
+        if (mode == AppSettings.DISPLAY_TEXT_CHORDS || mode == AppSettings.DISPLAY_BOTH_CHORDS ||
+            AppSettings.isFourPartDisplayMode(mode)
+        ) {
+            row.addView(ImageButton(this).apply {
+                layoutParams = LinearLayout.LayoutParams(dpToPx(48), dpToPx(48))
+                setBackgroundColor(android.graphics.Color.TRANSPARENT)
+                setImageResource(R.drawable.ic_info)
+                setColorFilter(ContextCompat.getColor(this@showDisplayModeChooser, R.color.app_text_secondary))
+                contentDescription = "Informatie over ${displayModeName(mode)}"
+                setOnClickListener { showInfoDialog("Automatische begeleiding", AUTOMATIC_HARMONY_ABOUT) }
+            })
+        }
+        row.setOnClickListener { selectMode() }
+        list.addView(row)
+    }
+    dialog.show()
+}
 
 private fun AppCompatActivity.showPsalmVersionChooser(onChanged: () -> Unit) =
     showSingleChoiceSetting(

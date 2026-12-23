@@ -16,6 +16,13 @@ object ScoreTransposer {
                 val notes = slots.getJSONObject(j).optJSONArray("notes") ?: continue
                 for (k in 0 until notes.length()) {
                     val note = notes.getJSONObject(k)
+                    if (note.has("chordRoot")) {
+                        note.put("chordRoot", Math.floorMod(note.getInt("chordRoot") + semitones, 12))
+                    }
+                    val voices = note.optJSONArray("voices")
+                    for (voiceIndex in 0 until (voices?.length() ?: 0)) {
+                        voices?.put(voiceIndex, voices.getInt(voiceIndex) + semitones)
+                    }
                     if (note.optBoolean("rest")) continue
                     transposeModelNote(note, semitones, preferFlats)
                 }

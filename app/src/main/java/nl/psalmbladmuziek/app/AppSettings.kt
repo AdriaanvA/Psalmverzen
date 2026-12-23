@@ -48,10 +48,16 @@ object AppSettings {
     const val ALIGN_FILL = 2
     const val ALIGN_CONTINUOUS = 3
 
-    /** Weergave: 0 = beide (noten + tekst), 1 = alleen tekst, 2 = alleen noten. */
+    /** Bestaande waarden blijven behouden voor opgeslagen voorkeuren. */
     const val DISPLAY_BOTH = 0
     const val DISPLAY_TEXT = 1
     const val DISPLAY_NOTES = 2
+    const val DISPLAY_TEXT_CHORDS = 3
+    const val DISPLAY_BOTH_CHORDS = 4
+    const val DISPLAY_FOUR_PART_LYRICS = 5
+    const val DISPLAY_FOUR_PART = 6
+    const val DISPLAY_FOUR_PART_DISCANT_LYRICS = 7
+    const val DISPLAY_FOUR_PART_DISCANT = 8
     private const val KEY_DISPLAY_MODE = "display_mode"
 
     /** Psalmberijming: 0 = 1773 (huidig), 1 = Datheen, 2 = Revius, 3 = Marnix 1591. */
@@ -146,21 +152,64 @@ object AppSettings {
     fun textOnly(context: Context): Boolean =
         displayMode(context) == DISPLAY_TEXT
 
-    /** Weergave: beide (noten + tekst), alleen tekst, of alleen noten.
-     *  Migreert de oude 'alleen tekst'-schakelaar naar de nieuwe drie-standen keuze. */
+    fun showChords(context: Context): Boolean =
+        displayMode(context) == DISPLAY_TEXT_CHORDS || displayMode(context) == DISPLAY_BOTH_CHORDS
+
+    fun textWithChords(context: Context): Boolean =
+        displayMode(context) == DISPLAY_TEXT_CHORDS
+
+    fun showFourPart(context: Context): Boolean =
+        isFourPartDisplayMode(displayMode(context))
+
+    internal fun isFourPartDisplayMode(mode: Int): Boolean =
+        mode in DISPLAY_FOUR_PART_LYRICS..DISPLAY_FOUR_PART_DISCANT
+
+    internal fun isDiscantPedalDisplayMode(mode: Int): Boolean =
+        mode == DISPLAY_FOUR_PART_DISCANT_LYRICS || mode == DISPLAY_FOUR_PART_DISCANT
+
+    fun discantPedalMode(context: Context): Boolean =
+        isDiscantPedalDisplayMode(displayMode(context))
+
+    internal fun availableDisplayModes(): List<Int> = buildList {
+        add(DISPLAY_BOTH)
+        add(DISPLAY_TEXT)
+        add(DISPLAY_NOTES)
+        add(DISPLAY_TEXT_CHORDS)
+        add(DISPLAY_BOTH_CHORDS)
+        add(DISPLAY_FOUR_PART_LYRICS)
+        add(DISPLAY_FOUR_PART)
+        add(DISPLAY_FOUR_PART_DISCANT_LYRICS)
+        add(DISPLAY_FOUR_PART_DISCANT)
+    }
+
+    internal fun effectiveDisplayMode(mode: Int): Int = when (mode) {
+        DISPLAY_TEXT_CHORDS,
+        DISPLAY_BOTH_CHORDS,
+        DISPLAY_FOUR_PART_LYRICS,
+        DISPLAY_FOUR_PART,
+        DISPLAY_FOUR_PART_DISCANT_LYRICS,
+        DISPLAY_FOUR_PART_DISCANT -> mode
+        DISPLAY_BOTH, DISPLAY_TEXT, DISPLAY_NOTES -> mode
+        else -> DISPLAY_BOTH
+    }
+
+    /** Migreert de oude 'alleen tekst'-schakelaar naar de weergavekeuze. */
     fun displayMode(context: Context): Int {
         val p = prefs(context)
         val default = if (p.getBoolean(KEY_TEXT_ONLY, false)) DISPLAY_TEXT else DISPLAY_BOTH
-        return p.getInt(KEY_DISPLAY_MODE, default)
+        return effectiveDisplayMode(p.getInt(KEY_DISPLAY_MODE, default))
     }
 
     fun setDisplayMode(context: Context, value: Int) {
-        prefs(context).edit { putInt(KEY_DISPLAY_MODE, value) }
+        val allowed = effectiveDisplayMode(value)
+        prefs(context).edit { putInt(KEY_DISPLAY_MODE, allowed) }
     }
 
     /** Lettergrepen onder de noten tonen (weergave 'beide'); bij 'noten' verborgen. */
     fun showLyrics(context: Context): Boolean =
-        displayMode(context) != DISPLAY_NOTES
+        displayMode(context) != DISPLAY_NOTES &&
+            displayMode(context) != DISPLAY_FOUR_PART &&
+            displayMode(context) != DISPLAY_FOUR_PART_DISCANT
 
     /** Scherm aan laten tijdens het lezen van een vers (geen automatische time-out). */
     fun keepScreenOn(context: Context): Boolean =

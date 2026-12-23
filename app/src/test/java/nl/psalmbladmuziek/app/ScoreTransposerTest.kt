@@ -42,4 +42,20 @@ class ScoreTransposerTest {
         assertEquals(1, note.getInt("alter"))
         assertEquals(4, note.getInt("octave"))
     }
+
+    @Test
+    fun transposesHarmonyVoicesAndChordTogether() {
+        val model = JSONObject(
+            """{"fifths":0,"lines":[{"slots":[{"notes":[
+                {"step":"C","octave":5,"rest":false,"voices":[67,64,48],"chordRoot":0,"chordQuality":""}
+            ]}]}]}"""
+        )
+
+        ScoreTransposer.transpose(model, -2)
+
+        val note = model.getJSONArray("lines").getJSONObject(0)
+            .getJSONArray("slots").getJSONObject(0).getJSONArray("notes").getJSONObject(0)
+        assertEquals(10, note.getInt("chordRoot"))
+        assertEquals(listOf(65, 62, 46), (0..2).map { note.getJSONArray("voices").getInt(it) })
+    }
 }

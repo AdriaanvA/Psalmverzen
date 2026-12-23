@@ -189,6 +189,7 @@
     var WORD_GAP = S * 1.3;   // ruimte tussen woorden
     var ALLOW_WRAP = false;   // 'regelafbreking toestaan': lange regel over 2 rijen
     var SHOW_LYRICS = true;   // weergave 'noten': tekst onder de noten verbergen
+    var CHORD_TEXT_ONLY = false;
     var HAS_EIGHTH_NOTES = false; // bij achtste-noten-muziek geen kwart-cursief en rusten altijd tonen
     var ACTIVE_PLAYBACK_ID = "";
     var SYL_GAP = S * 0.12;   // minieme ruimte binnen een woord
@@ -273,22 +274,8 @@
         return clef;
     }
 
-    // Grand-staff clefs: natural proportions, placed by measured glyph bounds on the
-    // MusicXML reference lines (G sign on line 2, F sign on line 4, counted from the bottom).
-    var GRAND_CLEF_FONT = "Bravura, 'Noto Music', 'Segoe UI Symbol', Georgia, serif";
-
-    function appendGrandTrebleClef(svg, x, staffTop, staffGap) {
-        var clef = el("text", { x: 0, y: 0, "font-size": 5.6 * staffGap, "font-family": GRAND_CLEF_FONT, fill: "#16110a" });
-        clef.textContent = "\uD834\uDD1E";
-        svg.appendChild(clef);
-        var box = clef.getBBox();
-        var centerTarget = staffTop + 3 * staffGap; // line 2 from bottom (G)
-        clef.setAttribute("transform", "translate(" + (x - box.x) + " " + (centerTarget - (box.y + box.height / 2)) + ")");
-        return clef;
-    }
-
     function appendGrandBassClef(svg, x, staffTop, staffGap) {
-        var clef = el("text", { x: 0, y: 0, "font-size": 3.3 * staffGap, "font-family": GRAND_CLEF_FONT, fill: "#16110a" });
+        var clef = el("text", { x: 0, y: 0, "font-size": 3.5 * staffGap, "font-family": "Bravura, 'Noto Music', Georgia, serif", fill: "#16110a" });
         clef.textContent = "\uD834\uDD22";
         svg.appendChild(clef);
         var box = clef.getBBox();
@@ -315,6 +302,13 @@
     function setPlaybackHighlightColor(color) {
         var safe = /^#[0-9A-Fa-f]{6}$/.test(color) ? color : "#00695C";
         document.documentElement.style.setProperty("--playback-highlight", safe);
+    }
+
+    function drawHarmonyNotice(svg, x, y, message) {
+        var notice = el("text", { x: x, y: y, "font-size": 12,
+            "font-family": "'Roboto', sans-serif", fill: "#555555" });
+        notice.textContent = message;
+        svg.appendChild(notice);
     }
 
     // Rustpositie van het blad. Normaal begint het blad direct onder de bovenbalk. In volledig
@@ -398,7 +392,77 @@
         return false;
     }
 
-    function renderFourPartScore(svg, harmony, width, noteScale) {
+    function buildFourPartModel(model) {
+        var sharpNames = [["C",0],["C",1],["D",0],["D",1],["E",0],["F",0],["F",1],["G",0],["G",1],["A",0],["A",1],["B",0]];
+        var flatNames = [["C",0],["D",-1],["D",0],["E",-1],["E",0],["F",0],["G",-1],["G",0],["A",-1],["A",0],["B",-1],["B",0]];
+        var names = model.fifths < 0 ? flatNames : sharpNames;
+        var parts = [0,1,2,3].map(function() { return { lines: [] }; });
+        var lineMeta = [];
+        var layoutLines = [];
+        for (var li = 0; li < model.lines.length; li++) {
+            var line = model.lines[li], voices = [[],[],[],[]];
+            var layoutSlots = [];
+            var accidentalStates = [{}, {}];
+            function hasAccidental(note, state) {
+                if (!note || note.rest) return false;
+                var key = note.step + note.octave;
+                var keyAlter = keyAlterForStep(note.step, model.fifths || 0);
+                var previous = Object.prototype.hasOwnProperty.call(state, key) ? state[key] : keyAlter;
+                var alter = note.alter == null ? 0 : note.alter;
+                state[key] = alter;
+                return alter !== keyAlter || alter !== previous;
+            }
+            var slots = line.slots || [];
+            for (var si = 0; si < slots.length; si++) {
+                var slot = slots[si], notes = slot.notes || [];
+                var layoutNotes = [];
+                for (var ni = 0; ni < notes.length; ni++) {
+                    var source = notes[ni], rest = !!source.rest;
+                    if (!rest && (!source.voices || source.voices.length !== 3)) return null;
+                    var beats = { whole: 4, half: 2, quarter: 1, eighth: 0.5, "16th": 0.25 }[source.type] || 1;
+                    if (source.dot) beats *= 1.5;
+                    if (source.triplet) beats *= 2 / 3;
+                    var soprano = Object.assign({}, source, {
+                        duration: beats,
+                        lyric: ni === 0 && !rest ? (slot.text || "") : "",
+                        syllabic: slot.syllabic || "",
+                        slotStart: ni === 0
+                    });
+                    voices[0].push(soprano);
+                    var eventVoices = [soprano];
+                    for (var vi = 0; vi < 3; vi++) {
+                        var voice = { rest: rest, type: source.type, dot: source.dot, triplet: source.triplet, duration: beats };
+                        if (!rest) {
+                            var midi = source.voices[vi];
+                            var spelling = names[((midi % 12) + 12) % 12];
+                            voice.step = spelling[0]; voice.alter = spelling[1]; voice.octave = Math.floor(midi / 12) - 1;
+                        }
+                        voices[vi + 1].push(voice);
+                        eventVoices.push(voice);
+                    }
+                    var leftPad = 0;
+                    for (var staff = 0; staff < 2; staff++) {
+                        var upper = eventVoices[staff * 2], lower = eventVoices[staff * 2 + 1];
+                        var upperSign = hasAccidental(upper, accidentalStates[staff]);
+                        var lowerSign = hasAccidental(lower, accidentalStates[staff]);
+                        if (!upperSign && !lowerSign) continue;
+                        var distance = upper.rest || lower.rest ? Infinity :
+                            Math.abs(diatonic(upper.step, upper.octave) - diatonic(lower.step, lower.octave));
+                        leftPad = Math.max(leftPad, 1.7 + (distance <= 1 ? 1.15 : 0) +
+                            (upperSign && lowerSign && distance < 4 ? 1.25 : 0));
+                    }
+                    layoutNotes.push(Object.assign({}, source, { chord: null, harmonyLeftPad: leftPad }));
+                }
+                layoutSlots.push(Object.assign({}, slot, { notes: layoutNotes }));
+            }
+            for (var pi = 0; pi < 4; pi++) parts[pi].lines.push(voices[pi]);
+            layoutLines.push({ slots: layoutSlots });
+            lineMeta.push({ verseStart: !!line.verseStart, verseEnd: !!line.verseEnd, verseNumber: line.verseNumber });
+        }
+        return { fifths: model.fifths || 0, parts: parts, lines: layoutLines, lineMeta: lineMeta, multiVerse: !!model.multiVerse };
+    }
+
+    function renderFourPartScore(svg, harmony, width, noteScale, textScale, showLyrics) {
         var parts = harmony.parts || [];
         if (parts.length !== 4) return false;
         var lineCount = Math.min.apply(null, parts.map(function(part) {
@@ -406,11 +470,140 @@
         }));
         if (!lineCount) return false;
 
-        var staffGap = Math.max(7, 10 * noteScale);
-        var left = 58;
-        var right = width - 12;
-        var systemGap = staffGap * 17;
-        var totalHeight = 8 + lineCount * systemGap;
+        recomputeGeometry(noteScale, textScale);
+        HAS_EIGHTH_NOTES = modelHasEighthNotes(harmony);
+        var staffGap = S;
+        var left = LEFT_MARGIN;
+        var right = width - RIGHT_MARGIN;
+        var noticeHeight = 24;
+        var keyWidth = Math.abs(harmony.fifths || 0) * 8;
+        var baseMetrics = { font: FONT_SIZE, wordGap: WORD_GAP, sylGap: SYL_GAP, minSlot: MIN_SLOT };
+        var allowWrap = safeCall(function() { return Android.getAllowLineWrap() === true; }, false);
+        var textAlign = safeCall(function() { return Android.getTextAlign(); }, 1);
+        function staffStart(showClef) {
+            return showClef ? left + CLEF_WIDTH + keyWidth + 2 : left + keyWidth + 3;
+        }
+        var combineLines = safeCall(function() { return Android.getCombineLines() === true; }, false);
+        if (combineLines && harmony.multiVerse !== true) {
+            var combinedParts = parts.map(function() { return { lines: [] }; });
+            var combinedLines = [], combinedMeta = [];
+            var sourceIndex = 0;
+            while (sourceIndex < lineCount) {
+                var sourceSlots = harmony.lines[sourceIndex].slots || [];
+                var nextSlots = sourceIndex + 1 < lineCount ? harmony.lines[sourceIndex + 1].slots || [] : null;
+                var showClefSource = sourceIndex === 0;
+                var canCombine = nextSlots !== null &&
+                    computeLayout({ slots: sourceSlots.concat(nextSlots) }, baseMetrics).naturalWidth <=
+                        right - staffStart(showClefSource);
+                var take = canCombine ? 2 : 1;
+                for (var partIndex = 0; partIndex < 4; partIndex++) {
+                    var sourceVoice = parts[partIndex].lines[sourceIndex] || [];
+                    if (canCombine) sourceVoice = sourceVoice.concat(parts[partIndex].lines[sourceIndex + 1] || []);
+                    combinedParts[partIndex].lines.push(sourceVoice);
+                }
+                combinedLines.push({
+                    slots: canCombine ? sourceSlots.concat(nextSlots) : sourceSlots
+                });
+                var firstMeta = harmony.lineMeta[sourceIndex] || {};
+                var lastMeta = canCombine ? harmony.lineMeta[sourceIndex + 1] || {} : firstMeta;
+                combinedMeta.push({
+                    verseStart: !!firstMeta.verseStart,
+                    verseNumber: firstMeta.verseNumber,
+                    verseEnd: !!lastMeta.verseEnd
+                });
+                sourceIndex += take;
+            }
+            parts = combinedParts;
+            harmony = Object.assign({}, harmony, {
+                parts: combinedParts,
+                lines: combinedLines,
+                lineMeta: combinedMeta
+            });
+            lineCount = combinedLines.length;
+        }
+        var rows = [];
+        for (var sourceLine = 0; sourceLine < lineCount; sourceLine++) {
+            var slots = harmony.lines[sourceLine].slots;
+            var showClef = rows.length === 0;
+            var natural = computeLayout({ slots: slots }, baseMetrics).naturalWidth;
+            var minMetrics = { font: 0.01, wordGap: 0, sylGap: 0, minSlot: 0 };
+            if (computeLayout({ slots: slots }, minMetrics).naturalWidth > right - staffStart(showClef) &&
+                slots.some(function(slot) { return (slot.notes || []).some(function(note) { return note.harmonyLeftPad > 0; }); })) {
+                var startSlot = 0, startEvent = 0;
+                while (startSlot < slots.length) {
+                    var wrapClef = rows.length === 0;
+                    var capacity = right - staffStart(wrapClef);
+                    var endSlot = startSlot + 1;
+                    while (endSlot < slots.length &&
+                        computeLayout({ slots: slots.slice(startSlot, endSlot + 1) }, minMetrics).naturalWidth <= capacity) endSlot++;
+                    var chunk = slots.slice(startSlot, endSlot);
+                    var eventCount = chunk.reduce(function(sum, slot) { return sum + (slot.notes || []).length; }, 0);
+                    rows.push({ line: sourceLine, start: startEvent, end: startEvent + eventCount,
+                        slots: chunk, showClef: wrapClef, cont: startSlot > 0 });
+                    startEvent += eventCount;
+                    startSlot = endSlot;
+                }
+                continue;
+            }
+            var split = -1;
+            if (allowWrap && natural > right - staffStart(showClef) && slots.length >= 4) {
+                var bestDistance = Infinity;
+                for (var si = 1; si < slots.length; si++) {
+                    if (startsNewWord(slots[si]) && Math.abs(si - slots.length / 2) < bestDistance) {
+                        split = si;
+                        bestDistance = Math.abs(si - slots.length / 2);
+                    }
+                }
+            }
+            var firstSlots = split > 0 ? slots.slice(0, split) : slots;
+            var firstCount = firstSlots.reduce(function(sum, slot) { return sum + (slot.notes || []).length; }, 0);
+            rows.push({ line: sourceLine, start: 0, end: firstCount, slots: firstSlots, showClef: showClef, cont: false });
+            if (split > 0) rows.push({ line: sourceLine, start: firstCount, end: parts[0].lines[sourceLine].length, slots: slots.slice(split), showClef: false, cont: true });
+        }
+        if (!rows.length) return false;
+        var minRatio = 1;
+        rows.forEach(function(row) {
+            var available = Math.max(1, right - staffStart(row.showClef));
+            minRatio = Math.min(minRatio, available / computeLayout({ slots: row.slots }, baseMetrics).naturalWidth);
+        });
+        var globalScale = Math.min(1, minRatio);
+        var metrics = { font: FONT_SIZE * globalScale, wordGap: WORD_GAP * globalScale,
+            sylGap: SYL_GAP * globalScale, minSlot: MIN_SLOT * globalScale };
+        var lyricFont = metrics.font;
+        var maxNat = 0;
+        rows.forEach(function(row) {
+            row.layout = computeLayout({ slots: row.slots }, metrics);
+            if (!row.cont) maxNat = Math.max(maxNat, row.layout.naturalWidth);
+        });
+        var nextTop = noticeHeight;
+        rows.forEach(function(row) {
+            var trebleAbove = staffGap * 1.5, trebleBelow = staffGap * 4;
+            var bassAbove = 0, bassBelow = staffGap * 4;
+            for (var index = row.start; index < row.end; index++) {
+                for (var part = 0; part < 4; part++) {
+                    var note = parts[part].lines[row.line][index];
+                    if (!note || note.rest) continue;
+                    var y = 4 * staffGap - (diatonic(note.step, note.octave) - (part < 2 ? 30 : 18)) * staffGap / 2;
+                    var top = y - (part % 2 === 0 && note.type !== "whole" ? 3 * staffGap : staffGap);
+                    var bottom = y + (part % 2 === 1 && note.type !== "whole" ? 3 * staffGap : staffGap);
+                    if (part < 2) {
+                        trebleAbove = Math.max(trebleAbove, -top);
+                        trebleBelow = Math.max(trebleBelow, bottom);
+                    } else {
+                        bassAbove = Math.max(bassAbove, -top);
+                        bassBelow = Math.max(bassBelow, bottom);
+                    }
+                }
+            }
+            row.top = nextTop;
+            row.trebleTop = nextTop + trebleAbove + staffGap;
+            row.lyricY = row.trebleTop + trebleBelow + (showLyrics ? lyricFont * 1.2 : 0);
+            row.bassTop = row.trebleTop + trebleBelow + bassAbove +
+                (showLyrics ? lyricFont * 2 : staffGap);
+            row.bottom = row.bassTop + bassBelow + staffGap * 2;
+            nextTop = row.bottom;
+        });
+        var totalHeight = nextTop + 8;
         svg.setAttribute("width", width);
         svg.setAttribute("height", totalHeight);
         svg.setAttribute("viewBox", "0 0 " + width + " " + totalHeight);
@@ -418,6 +611,8 @@
             x: 0, y: 0, width: width, height: totalHeight,
             fill: "transparent", "pointer-events": "all"
         }));
+        drawHarmonyNotice(svg, left, 15, "Automatische zetting: niet gecontroleerd");
+        window.__firstStaffTop = rows[0].trebleTop;
 
         function drawStaff(top) {
             for (var staffLine = 0; staffLine < 5; staffLine++) {
@@ -429,21 +624,25 @@
             }
         }
 
-        function drawHarmonyKeySignature(top, clef) {
+        function drawHarmonyKeySignature(top, clef, showClef) {
             var sharpSteps = clef === "G"
-                ? [{ step: "F", octave: 5 }, { step: "C", octave: 5 }]
-                : [{ step: "F", octave: 3 }, { step: "C", octave: 3 }];
-            var count = Math.min(Math.max(harmony.fifths || 0, 0), sharpSteps.length);
+                ? [{step:"F",octave:5},{step:"C",octave:5},{step:"G",octave:5},{step:"D",octave:5},{step:"A",octave:4},{step:"E",octave:5},{step:"B",octave:4}]
+                : [{step:"F",octave:3},{step:"C",octave:3},{step:"G",octave:3},{step:"D",octave:3},{step:"A",octave:2},{step:"E",octave:3},{step:"B",octave:2}];
+            var flatSteps = clef === "G"
+                ? [{step:"B",octave:4},{step:"E",octave:5},{step:"A",octave:4},{step:"D",octave:5},{step:"G",octave:4},{step:"C",octave:5},{step:"F",octave:4}]
+                : [{step:"B",octave:2},{step:"E",octave:3},{step:"A",octave:2},{step:"D",octave:3},{step:"G",octave:2},{step:"C",octave:3},{step:"F",octave:2}];
+            var steps = (harmony.fifths || 0) < 0 ? flatSteps : sharpSteps;
+            var count = Math.min(Math.abs(harmony.fifths || 0), steps.length);
             for (var keyIndex = 0; keyIndex < count; keyIndex++) {
-                var keyNote = sharpSteps[keyIndex];
+                var keyNote = steps[keyIndex];
                 var accidental = el("text", {
-                    x: left + 47 + keyIndex * staffGap * 1.4,
+                    x: (showClef ? left + CLEF_WIDTH : left + 2) + keyIndex * 8,
                     y: noteY(keyNote, top, clef) + staffGap * 0.55,
-                    "font-size": staffGap * 2.0,
+                    "font-size": staffGap * 2.2,
                     "font-family": "Georgia, serif",
                     fill: "#16110a"
                 });
-                accidental.textContent = "\u266F";
+                accidental.textContent = (harmony.fifths || 0) < 0 ? "\u266D" : "\u266F";
                 svg.appendChild(accidental);
             }
         }
@@ -453,24 +652,45 @@
             return top + 4 * staffGap - (diatonic(note.step, note.octave) - bottomReference) * staffGap / 2;
         }
 
-        function drawHarmonyNote(note, x, top, clef, stemUp, playbackId) {
-            if (!note || note.rest) return;
-            var y = noteY(note, top, clef);
-            var topLine = top;
-            var bottomLine = top + 4 * staffGap;
-            var ledgerHalf = staffGap * 0.9;
-            for (var ledger = topLine - staffGap; ledger >= y - staffGap / 2; ledger -= staffGap) {
-                svg.appendChild(el("line", { x1: x - ledgerHalf, y1: ledger, x2: x + ledgerHalf, y2: ledger, stroke: "#16110a" }));
-            }
-            for (ledger = bottomLine + staffGap; ledger <= y + staffGap / 2; ledger += staffGap) {
-                svg.appendChild(el("line", { x1: x - ledgerHalf, y1: ledger, x2: x + ledgerHalf, y2: ledger, stroke: "#16110a" }));
-            }
+        function needsHarmonyAccidental(note, accidentalState) {
+            if (!note || note.rest) return false;
             var keyAlter = keyAlterForStep(note.step, harmony.fifths || 0);
             var alter = note.alter == null ? 0 : note.alter;
-            if (alter !== keyAlter) {
+            var accidentalKey = note.step + note.octave;
+            var previousAlter = Object.prototype.hasOwnProperty.call(accidentalState, accidentalKey)
+                ? accidentalState[accidentalKey] : keyAlter;
+            return alter !== keyAlter || alter !== previousAlter;
+        }
+
+        function drawHarmonyNote(note, x, top, clef, stemUp, playbackId, accidentalState, accidentalX) {
+            if (!note) return;
+            if (note.rest) {
+                if (stemUp) {
+                    var rest = el("text", { x: x, y: top + staffGap * 2.8, "font-size": staffGap * 2.3, "text-anchor": "middle", "font-family": "Bravura, 'Noto Music', serif" });
+                    rest.textContent = note.type === "whole" ? "\uD834\uDD3B" : note.type === "half" ? "\uD834\uDD3C" : note.type === "eighth" ? "\uD834\uDD3E" : "\uD834\uDD3D";
+                    svg.appendChild(rest);
+                }
+                return;
+            }
+            var y = noteY(note, top, clef);
+            var ledgerHalf = staffGap * 0.9;
+            var bottomReference = clef === "G" ? 30 : 18;
+            var notePosition = diatonic(note.step, note.octave);
+            for (var ledger = bottomReference + 10; ledger <= notePosition; ledger += 2) {
+                var ledgerY = top + 4 * staffGap - (ledger - bottomReference) * staffGap / 2;
+                svg.appendChild(el("line", { x1: x - ledgerHalf, y1: ledgerY, x2: x + ledgerHalf, y2: ledgerY, stroke: "#16110a" }));
+            }
+            for (ledger = bottomReference - 2; ledger >= notePosition; ledger -= 2) {
+                ledgerY = top + 4 * staffGap - (ledger - bottomReference) * staffGap / 2;
+                svg.appendChild(el("line", { x1: x - ledgerHalf, y1: ledgerY, x2: x + ledgerHalf, y2: ledgerY, stroke: "#16110a" }));
+            }
+            var alter = note.alter == null ? 0 : note.alter;
+            var accidentalKey = note.step + note.octave;
+            if (needsHarmonyAccidental(note, accidentalState)) {
                 var glyph = alter > 0 ? "\u266F" : (alter < 0 ? "\u266D" : "\u266E");
                 var accidental = el("text", {
-                    x: x - staffGap * 1.25, y: y + staffGap * 0.5, "font-size": staffGap * 1.6,
+                    x: accidentalX, y: y + staffGap * 0.5, "font-size": staffGap * 1.6,
+                    "text-anchor": "end",
                     "font-family": "Georgia, serif",
                     fill: "#16110a",
                     "class": playbackId ? "playback-note-filled" : "",
@@ -479,6 +699,7 @@
                 accidental.textContent = glyph;
                 svg.appendChild(accidental);
             }
+            accidentalState[accidentalKey] = alter;
             var open = note.type === "half" || note.type === "whole";
             svg.appendChild(el("ellipse", {
                 cx: x, cy: y, rx: staffGap * 0.6, ry: staffGap * 0.46,
@@ -488,6 +709,12 @@
                 "class": playbackId ? (open ? "playback-note" : "playback-note playback-note-filled") : "",
                 "data-playback-id": playbackId || ""
             }));
+            if (note.dot) {
+                svg.appendChild(el("circle", {
+                    cx: x + staffGap, cy: y - staffGap * 0.15, r: staffGap * 0.16, fill: "#16110a",
+                    "class": playbackId ? "playback-note-filled" : "", "data-playback-id": playbackId || ""
+                }));
+            }
             if (note.type !== "whole") {
                 var stemX = stemUp ? x + staffGap * 0.56 : x - staffGap * 0.56;
                 var stemEnd = stemUp ? y - staffGap * 3.0 : y + staffGap * 3.0;
@@ -497,46 +724,107 @@
                     "class": playbackId ? "playback-note" : "",
                     "data-playback-id": playbackId || ""
                 }));
+                if (note.type === "eighth" || note.type === "16th") {
+                    var direction = stemUp ? 1 : -1;
+                    var flags = note.type === "16th" ? 2 : 1;
+                    for (var flag = 0; flag < flags; flag++) {
+                        var fy = stemEnd + direction * staffGap * 0.65 * flag;
+                        svg.appendChild(el("path", {
+                            d: "M " + stemX + " " + fy + " q " + (staffGap * 1.3) + " " + (direction * staffGap) + " " + (staffGap * 0.7) + " " + (direction * staffGap * 2),
+                            fill: "none", stroke: "#16110a", "stroke-width": staffGap * 0.25,
+                            "class": playbackId ? "playback-note" : "", "data-playback-id": playbackId || ""
+                        }));
+                    }
+                }
             }
         }
 
         // Two voices per staff: upper stem up, lower stem down; offset noteheads a
         // second/unison apart so they do not collide (standard chorale engraving).
-        function drawChoralePair(upper, lower, x, top, clef, upperPlaybackId) {
+        function drawChoralePair(upper, lower, x, top, clef, playbackId, accidentalState) {
             var collide = upper && lower && !upper.rest && !lower.rest &&
                 Math.abs(diatonic(upper.step, upper.octave) - diatonic(lower.step, lower.octave)) <= 1;
-            drawHarmonyNote(upper, x, top, clef, true, upperPlaybackId);
-            drawHarmonyNote(lower, collide ? x - staffGap * 1.15 : x, top, clef, false, "");
+            var lowerX = collide ? x - staffGap * 1.15 : x;
+            var accidentalX = Math.min(x, lowerX) - staffGap * 0.62 - Math.max(2, staffGap * 0.4);
+            var adjacentAccidentals = needsHarmonyAccidental(upper, accidentalState) &&
+                needsHarmonyAccidental(lower, accidentalState) &&
+                Math.abs(noteY(upper, top, clef) - noteY(lower, top, clef)) < staffGap * 2;
+            drawHarmonyNote(upper, x, top, clef, true, playbackId, accidentalState, accidentalX);
+            drawHarmonyNote(lower, lowerX, top, clef, false, playbackId, accidentalState,
+                adjacentAccidentals ? accidentalX - Math.max(staffGap * 1.25, 10) : accidentalX);
         }
 
-        for (var lineIndex = 0; lineIndex < lineCount; lineIndex++) {
-            var systemTop = 8 + lineIndex * systemGap;
-            var trebleTop = systemTop + staffGap * 1.8;
-            var bassTop = systemTop + staffGap * 9.6;
+        var verseRanges = [], activeVerseTop = null;
+        var trebleAccidentals = {}, bassAccidentals = {};
+        for (var rowIndex = 0; rowIndex < rows.length; rowIndex++) {
+            var row = rows[rowIndex], lineIndex = row.line;
+            if (row.start === 0) { trebleAccidentals = {}; bassAccidentals = {}; }
+            var systemTop = row.top;
+            var trebleTop = row.trebleTop;
+            var bassTop = row.bassTop;
+            var meta = harmony.lineMeta[lineIndex] || {};
+            if (meta.verseStart && row.start === 0) activeVerseTop = systemTop;
+            if (harmony.multiVerse && meta.verseStart && row.start === 0) {
+                var verseLabel = el("text", { x: left, y: systemTop + staffGap, "font-size": staffGap * 1.4, "font-family": "'Roboto', sans-serif", fill: "#16110a" });
+                verseLabel.textContent = String(meta.verseNumber) + ".";
+                svg.appendChild(verseLabel);
+            }
             drawStaff(trebleTop);
             drawStaff(bassTop);
             svg.appendChild(el("line", { x1: left, y1: trebleTop, x2: left, y2: bassTop + 4 * staffGap, stroke: "#16110a", "stroke-width": 1.5 }));
-            appendGrandTrebleClef(svg, left + 6, trebleTop, staffGap);
-            appendGrandBassClef(svg, left + 8, bassTop, staffGap);
-            drawHarmonyKeySignature(trebleTop, "G");
-            drawHarmonyKeySignature(bassTop, "F");
-
-            var sopranoLine = parts[0].lines[lineIndex] || [];
-            var totalDuration = sopranoLine.reduce(function(sum, note) { return sum + (note.duration || 2); }, 0) || 1;
-            var cursor = 0;
-            var noteStart = left + 96;
-            for (var eventIndex = 0; eventIndex < sopranoLine.length; eventIndex++) {
-                var duration = sopranoLine[eventIndex].duration || 2;
-                var x = noteStart + (right - noteStart - 14) * (cursor + duration / 2) / totalDuration;
-                cursor += duration;
-                var playbackId = sopranoLine[eventIndex].playbackId || "";
-                drawChoralePair(sopranoLine[eventIndex], parts[1].lines[lineIndex][eventIndex], x, trebleTop, "G", playbackId);
-                drawChoralePair(parts[2].lines[lineIndex][eventIndex], parts[3].lines[lineIndex][eventIndex], x, bassTop, "F", "");
+            if (row.showClef) {
+                appendTrebleClef(svg, left + 2, trebleTop, staffGap);
+                appendGrandBassClef(svg, left + 2, bassTop, staffGap);
             }
-            svg.appendChild(el("line", { x1: right, y1: trebleTop, x2: right, y2: trebleTop + 4 * staffGap, stroke: "#16110a", "stroke-width": 2 }));
-            svg.appendChild(el("line", { x1: right, y1: bassTop, x2: right, y2: bassTop + 4 * staffGap, stroke: "#16110a", "stroke-width": 2 }));
+            drawHarmonyKeySignature(trebleTop, "G", row.showClef);
+            drawHarmonyKeySignature(bassTop, "F", row.showClef);
+
+            var sopranoLine = (parts[0].lines[lineIndex] || []).slice(row.start, row.end);
+            var available = Math.max(1, right - staffStart(row.showClef));
+            var rawStretch = available / row.layout.naturalWidth;
+            var shortStretch = maxNat > 0 ? 1 + (SHORT_LINE_STRETCH - 1) * (1 - row.layout.naturalWidth / maxNat) : 1;
+            var stretch = row.cont ? Math.min(1, rawStretch) :
+                (textAlign === 2 ? rawStretch : Math.min(shortStretch, rawStretch));
+            var xOffset = row.cont ? Math.max(0, available - row.layout.naturalWidth * stretch) :
+                (textAlign === 1 ? Math.max(0, (available - row.layout.naturalWidth * stretch) / 2) : 0);
+            var eventIndex = 0;
+            row.layout.items.forEach(function(item) {
+                var plain = item.center - item.wordGapBefore;
+                var center = staffStart(row.showClef) + xOffset + plain * stretch +
+                    item.wordGapBefore * Math.min(stretch, MAX_WORD_GAP_STRETCH);
+                var count = (item.slot.notes || []).length;
+                var step = item.noteStep * stretch;
+                var startX = count > 1 ? center - step * (count - 1) / 2 : center;
+                for (var ni = 0; ni < count; ni++) {
+                    var x = startX + step * ni;
+                    var note = sopranoLine[eventIndex];
+                    var originalIndex = row.start + eventIndex;
+                    drawChoralePair(note, parts[1].lines[lineIndex][originalIndex], x, trebleTop, "G", note.playbackId || "", trebleAccidentals);
+                    drawChoralePair(parts[2].lines[lineIndex][originalIndex], parts[3].lines[lineIndex][originalIndex], x, bassTop, "F", note.playbackId || "", bassAccidentals);
+                    if (note.triplet) {
+                        var triplet = el("text", { x: x, y: trebleTop - staffGap * 1.1, "text-anchor": "middle", "font-size": staffGap, fill: "#16110a" });
+                        triplet.textContent = "3"; svg.appendChild(triplet);
+                    }
+                    eventIndex++;
+                }
+                if (showLyrics && item.slot.text && !item.slot.rest) {
+                    var lyric = el("text", { x: count > 1 ? startX : center, y: row.lyricY, "text-anchor": "middle",
+                        "font-size": lyricFont, "font-style": item.italic ? "italic" : "normal",
+                        "font-family": "'Roboto', sans-serif", fill: "#16110a" });
+                    lyric.textContent = item.slot.text;
+                    svg.appendChild(lyric);
+                }
+            });
+            if (row.end === parts[0].lines[lineIndex].length) {
+                svg.appendChild(el("line", { x1: right, y1: trebleTop, x2: right, y2: trebleTop + 4 * staffGap, stroke: "#16110a", "stroke-width": 2 }));
+                svg.appendChild(el("line", { x1: right, y1: bassTop, x2: right, y2: bassTop + 4 * staffGap, stroke: "#16110a", "stroke-width": 2 }));
+            }
+            if (meta.verseEnd && row.end === parts[0].lines[lineIndex].length) {
+                verseRanges.push({ startY: activeVerseTop == null ? systemTop : activeVerseTop, endY: row.bottom });
+                activeVerseTop = null;
+            }
         }
-        window.__verseRanges = [{ startY: 0, endY: totalHeight }];
+        window.__verseRanges = verseRanges.length ? verseRanges : [{ startY: 0, endY: totalHeight }];
         return true;
     }
 
@@ -565,19 +853,32 @@
         }
 
         var showFourPart = false;
-        var harmony = null;
         try {
             showFourPart = Android.getShowFourPartScore() === true;
             setPlaybackHighlightColor(Android.getPlaybackHighlightColor());
-            if (showFourPart) harmony = JSON.parse(Android.getHarmonyModel());
         } catch (e) {
             showFourPart = false;
+        }
+        var harmony = null;
+        if (showFourPart && model.chordStatus === "suggestion") {
+            var harmonyRests = safeCall(function() { return Android.getShowRests() !== false; }, true);
+            if (modelHasEighthNotes(model)) harmonyRests = true;
+            harmony = buildFourPartModel(Object.assign({}, model, {
+                lines: preprocessRests(model.lines, harmonyRests)
+            }));
+        }
+        if (showFourPart && model.chordStatus === "suggestion" && !harmony) {
+            console.error("Vierstemmig model bevat onvolledige stemmen");
+            model.chordStatus = "unavailable";
         }
         if (showFourPart && harmony && harmony.parts && harmony.parts.length === 4) {
             var harmonyWidth = document.getElementById("root").clientWidth || window.innerWidth || 800;
             var harmonyScale = readNumber(function() { return Android.getScoreVerticalScale(); }, 1);
+            var harmonyTextScale = readNumber(function() { return Android.getLyricTextScale(); }, 1);
+            var harmonyLyrics = safeCall(function() { return Android.getShowLyrics() !== false; }, true);
+            CHORD_TEXT_ONLY = false;
             try { document.documentElement.classList.toggle("dark", Android.getSheetDark() === true); } catch (e) {}
-            if (renderFourPartScore(svg, harmony, harmonyWidth, harmonyScale)) {
+            if (renderFourPartScore(svg, harmony, harmonyWidth, harmonyScale, harmonyTextScale, harmonyLyrics)) {
                 window.__hasModel = true;
                 renderControls();
                 setPlaybackHighlight(ACTIVE_PLAYBACK_ID);
@@ -609,6 +910,7 @@
         var textScale = readNumber(function() { return Android.getLyricTextScale(); }, 1);
         try { ALLOW_WRAP = (Android.getAllowLineWrap() === true); } catch (e) { ALLOW_WRAP = false; }
         try { SHOW_LYRICS = (Android.getShowLyrics() !== false); } catch (e) { SHOW_LYRICS = true; }
+        try { CHORD_TEXT_ONLY = (Android.getTextWithChords() === true); } catch (e) { CHORD_TEXT_ONLY = false; }
         var COMBINE_LINES = false;
         try { COMBINE_LINES = (Android.getCombineLines() === true); } catch (e) { COMBINE_LINES = false; }
         try { document.documentElement.classList.toggle("dark", Android.getSheetDark() === true); } catch (e) {}
@@ -621,6 +923,7 @@
         // Regel 1 heeft de sleutel (meer inspring); regels 2+ schuiven naar links
         // en gebruiken de vrijgekomen ruimte.
         function staffStartXFor(showClef) {
+            if (CHORD_TEXT_ONLY) return LEFT_MARGIN + 4;
             var keysigWidth = Math.abs(fifths) * 8;
             return showClef
                 ? LEFT_MARGIN + CLEF_WIDTH + keysigWidth + 2
@@ -766,11 +1069,15 @@
         }
         var rows = buildRows(baseMetrics);
 
-        var extents = rows.map(function(r) { return lineVerticalExtent({ slots: r.slots }); });
+        var extents = rows.map(function(r) {
+            var extent = CHORD_TEXT_ONLY ? { above: 0, below: 0 } : lineVerticalExtent({ slots: r.slots });
+            if (model.chordStatus === "suggestion") extent.above += FONT_SIZE + 5;
+            return extent;
+        });
         var staffTops = [];
         var rowBounds = [];
         var verseSeparators = [];
-        var y = 4;
+        var y = model.chordStatus ? 28 : 4;
         var VERSE_SEPARATOR_GAP = 14;
         for (var idx = 0; idx < rows.length; idx++) {
             if (rows[idx].verseStart && idx > 0) {
@@ -780,7 +1087,9 @@
             var ext = extents[idx];
             var rowTop = y;
             staffTops.push(y + TOP_PAD + ext.above);
-            var rowHeight = TOP_PAD + ext.above + 4 * S + ext.below + TEXT_GAP + FONT_SIZE + LINE_GAP;
+            var rowHeight = CHORD_TEXT_ONLY
+                ? TOP_PAD + ext.above + FONT_SIZE * 1.8 + LINE_GAP
+                : TOP_PAD + ext.above + 4 * S + ext.below + TEXT_GAP + FONT_SIZE + LINE_GAP;
             y += rowHeight;
             rowBounds.push({ top: rowTop, bottom: y });
         }
@@ -819,6 +1128,13 @@
             x: 0, y: 0, width: width, height: totalHeight,
             fill: "transparent", "pointer-events": "all"
         }));
+
+        if (model.chordStatus) {
+            var noticeText = model.chordStatus === "suggestion"
+                ? "Automatische akkoorden: niet gecontroleerd"
+                : (showFourPart ? "Geen vierstemmige zetting beschikbaar" : "Voor dit lied zijn geen akkoorden beschikbaar");
+            drawHarmonyNotice(svg, LEFT_MARGIN + 4, 17, noticeText);
+        }
 
         verseSeparators.forEach(function(sepY) {
             svg.appendChild(el("line", {
@@ -916,7 +1232,8 @@
                     verseNumber: r.verseNumber,
                     verseEnd: r.verseEnd,
                     showVerseLabel: showVerseLabels,
-                    hyphenEnd: r.hyphenEnd
+                    hyphenEnd: r.hyphenEnd,
+                    chordY: CHORD_TEXT_ONLY ? staffTops[index] : staffTops[index] - extents[index].above + FONT_SIZE
                 },
                 index === rows.length - 1
             );
@@ -982,11 +1299,21 @@
             var italic = isQuarterSlot(slot);
             var textW = slot.text ? measureText(slot.text, italic, metrics.font) : 0;
             var noteCount = (slot.notes || []).length;
+            var firstNotePad = noteCount ? (slot.notes[0].harmonyLeftPad || 0) * S : 0;
+            var laterNotePad = 0;
+            (slot.notes || []).slice(1).forEach(function(note) {
+                laterNotePad = Math.max(laterNotePad, (note.harmonyLeftPad || 0) * S);
+            });
             // renderLine zet per melisma-vervolgnoot een streepje achter de lettergreep.
             if (slot.text && noteCount > 1) {
                 textW += (noteCount - 1) * measureText("\u2009\u2013\u2009", false, metrics.font);
             }
-            var noteSpan = noteCount > 1 ? (noteCount - 1) * NOTE_STEP + S * 1.5 : S * 1.5;
+            var chordWidth = 0;
+            (slot.notes || []).forEach(function(note) {
+                if (note.chord) chordWidth = Math.max(chordWidth, measureText(note.chord, false, metrics.font * 0.8) + metrics.font * 0.4);
+            });
+            var noteStep = Math.max(NOTE_STEP, chordWidth, S * 1.5 + laterNotePad);
+            var noteSpan = (noteCount > 1 ? (noteCount - 1) * noteStep : 0) + Math.max(S * 1.5, chordWidth);
             // Rust = smal, zodat hij weinig horizontale ruimte inneemt (meer plek voor tekst).
             var slotW = isRest ? (S * 0.85) : Math.max(textW, noteSpan, metrics.minSlot);
             if (i > 0) {
@@ -999,10 +1326,11 @@
                 } else {
                     cursor += metrics.sylGap;
                 }
+                cursor += firstNotePad;
             }
             // wordGapBefore: cumulatieve woord-tussenruimte tot nu toe, apart bijgehouden
             // zodat renderLine die later begrensd kan oprekken (zie MAX_WORD_GAP_STRETCH).
-            items.push({ slot: slot, center: cursor + slotW / 2, width: slotW, italic: italic, wordGapBefore: wordGapAccum });
+            items.push({ slot: slot, center: cursor + slotW / 2, width: slotW, italic: italic, wordGapBefore: wordGapAccum, noteStep: noteStep });
             cursor += slotW;
         });
         return { items: items, naturalWidth: cursor || 1 };
@@ -1016,6 +1344,7 @@
             return midY - (dia - STAFF_LINE_MID) * (S / 2);
         }
 
+        if (!CHORD_TEXT_ONLY) {
         // 5 balklijnen over de volle breedte
         for (var i = 0; i < 5; i++) {
             var ly = staffTopY + i * S;
@@ -1057,6 +1386,7 @@
             acc.textContent = accGlyph;
             svg.appendChild(acc);
         });
+        }
 
         // Noten per lettergreep (verspreid over de balk). Eerst alle notenkoppen
         // tekenen en de posities verzamelen, daarna stokken + balken (gebonden achtsten).
@@ -1070,10 +1400,26 @@
             var plain = item.center - item.wordGapBefore;
             item.cx = staffStartX + xOffset + plain * stretch + item.wordGapBefore * wordGapStretch;
         });
+        layout.items.forEach(function(item) {
+            var notes = item.slot.notes || [];
+            var step = item.noteStep * stretch;
+            var start = notes.length > 1 ? item.cx - step * (notes.length - 1) / 2 : item.cx;
+            notes.forEach(function(note, index) {
+                if (!note.chord) return;
+                var chordText = el("text", {
+                    x: start + step * index, y: rowMeta.chordY, "text-anchor": "middle",
+                    "font-size": font * 0.8, "font-weight": "bold",
+                    "font-family": "'Roboto', sans-serif", fill: "#16110a"
+                });
+                chordText.textContent = note.chord;
+                svg.appendChild(chordText);
+            });
+        });
+        if (!CHORD_TEXT_ONLY) {
         layout.items.forEach(function(item, idx) {
             var notes = item.slot.notes || [];
             var cnt = notes.length;
-            var step = NOTE_STEP * stretch;
+            var step = item.noteStep * stretch;
             var melismaStart = cnt > 1 ? item.cx - step * (cnt - 1) / 2 : item.cx;
             notes.forEach(function(note, ni) {
                 // Melisma-noten blijven binnen hun eigen slot: ruim genoeg voor de
@@ -1089,6 +1435,7 @@
             });
         });
         drawStemsAndBeams(svg, lineNotes);
+        }
 
         // Weergave 'noten': geen lettergrepen onder de noten tekenen.
         if (!SHOW_LYRICS) return;
@@ -1294,7 +1641,9 @@
     }
 
     function drawWordText(svg, syllables, cxMid, staffTopY, belowStaff, font) {
-        var textY = staffTopY + 4 * S + belowStaff + TEXT_GAP + font * 0.5;
+        var textY = CHORD_TEXT_ONLY
+            ? staffTopY + font * 1.3
+            : staffTopY + 4 * S + belowStaff + TEXT_GAP + font * 0.5;
         var text = el("text", {
             x: cxMid,
             y: textY,
@@ -1443,7 +1792,7 @@
         var notenRow = stepperRow("Notenbalk", safeCall(function() { return Android.getNoteScaleLabel(); }, ""),
             function() { Android.adjustNoteScale(-0.1); },
             function() { Android.adjustNoteScale(0.1); });
-        top.appendChild(notenRow);
+        if (!CHORD_TEXT_ONLY) top.appendChild(notenRow);
         var tuneLabel = safeCall(function() { return Android.getTuneLabel(); }, "");
         if (tuneLabel) {
             top.appendChild(stepperRow("Melodie", tuneLabel,

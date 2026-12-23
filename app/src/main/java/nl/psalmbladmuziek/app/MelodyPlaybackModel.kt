@@ -11,6 +11,8 @@ data class PlaybackEvent(
     val playbackId: String? = null
 )
 
+internal class FourPartPlaybackUnavailableException : Exception("Geen vierstemmige zetting beschikbaar om af te spelen.")
+
 object MelodyPlaybackModel {
     // Relatieve schuiving: 100 in de UI klinkt als de eerdere 115-instelling.
     private const val BASE_BPM_AT_100_PERCENT = 115.0
@@ -23,13 +25,27 @@ object MelodyPlaybackModel {
     fun buildEvents(
         context: Context,
         verses: List<Verse>,
-        transposeSemitones: Int = 0
+        transposeSemitones: Int = 0,
+        fourPart: Boolean = false,
+        discantPedal: Boolean = false
     ): List<PlaybackEvent> {
-        if (verses.isEmpty()) return emptyList()
+        val models = verses.map { verse ->
+            val model = JSONObject(ScoreBundleRenderer.readScoreModel(context, verse))
+            if (fourPart && !FourPartHarmony.addTo(model, verse.type, fourPart = true, discantPedal = discantPedal)) {
+                throw FourPartPlaybackUnavailableException()
+            }
+            model
+        }
+        return buildEventsFromModels(models, transposeSemitones, fourPart)
+    }
 
+    internal fun buildEventsFromModels(
+        models: List<JSONObject>,
+        transposeSemitones: Int,
+        fourPart: Boolean
+    ): List<PlaybackEvent> {
         val events = ArrayList<PlaybackEvent>()
-        verses.forEach { verse ->
-            val scoreModel = JSONObject(ScoreBundleRenderer.readScoreModel(context, verse))
+        models.forEach { scoreModel ->
             val lines = scoreModel.optJSONArray("lines") ?: return@forEach
             for (lineIndex in 0 until lines.length()) {
                 val slots = lines.optJSONObject(lineIndex)?.optJSONArray("slots") ?: continue
@@ -47,13 +63,22 @@ object MelodyPlaybackModel {
                         val step = note.optString("step")
                         val octave = note.optInt("octave", Int.MIN_VALUE)
                         if (step.isBlank() || octave == Int.MIN_VALUE) {
+                            if (fourPart) throw FourPartPlaybackUnavailableException()
                             events += PlaybackEvent(frequenciesHz = emptyList(), durationBeats = beats)
                             continue
                         }
                         val alter = if (note.isNull("alter")) 0 else note.optInt("alter", 0)
                         val midi = noteToMidi(step, alter, octave) + transposeSemitones
+                        val pitches = mutableListOf(midi)
+                        if (fourPart) {
+                            val voices = note.optJSONArray("voices")
+                            if (voices == null || voices.length() != 3) throw FourPartPlaybackUnavailableException()
+                            for (voiceIndex in 0 until voices.length()) {
+                                pitches += voices.getInt(voiceIndex) + transposeSemitones
+                            }
+                        }
                         events += PlaybackEvent(
-                            frequenciesHz = listOf(midiToFrequencyHz(midi)),
+                            frequenciesHz = pitches.map(::midiToFrequencyHz),
                             durationBeats = beats,
                             playbackId = note.optString("playbackId").ifBlank { null }
                         )
@@ -61,7 +86,7 @@ object MelodyPlaybackModel {
                 }
             }
             // Kleine adempauze tussen verzen bij multi-verse playback.
-            if (verses.size > 1) {
+            if (models.size > 1) {
                 events += PlaybackEvent(frequenciesHz = emptyList(), durationBeats = 0.5)
             }
         }
