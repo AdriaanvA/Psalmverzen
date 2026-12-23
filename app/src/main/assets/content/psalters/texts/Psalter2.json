@@ -1,0 +1,309 @@
+{
+  "book": "psalters",
+  "number": 2,
+  "title": "The Righteous and Unrighteous",
+  "melodyFile": "content/psalters/melodies/Psalter002.json",
+  "tunes": [
+    { "name": "Redeemer", "melodyFile": "content/psalters/melodies/Psalter002.json" },
+    { "name": "Sardis", "melodyFile": "content/psalters/melodies/Psalter002b.json" }
+  ],
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Blest is he who loves God's precepts,",
+          "display": "Blest is he who loves God's precepts,",
+          "tokens": [
+            { "text": "Blest","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "he","syllabic": "single"},
+            { "text": "who","syllabic": "single"},
+            { "text": "loves","syllabic": "single"},
+            { "text": "God's","syllabic": "single"},
+            { "text": "pre","syllabic": "begin"},
+            { "text": "cepts,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Who from sin restrains his feet,",
+          "display": "Who from sin restrains his feet,",
+          "tokens": [
+            { "text": "Who","syllabic": "single"},
+            { "text": "from","syllabic": "single"},
+            { "text": "sin","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "strains","syllabic": "end"},
+            { "text": "his","syllabic": "single"},
+            { "text": "feet,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "He who will not stand with sinners,",
+          "display": "He who will not stand with sinners,",
+          "tokens": [
+            { "text": "He","syllabic": "single"},
+            { "text": "who","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "not","syllabic": "single"},
+            { "text": "stand","syllabic": "single"},
+            { "text": "with","syllabic": "single"},
+            { "text": "sin","syllabic": "begin"},
+            { "text": "ners,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "He who shuns the scorners' seat.",
+          "display": "He who shuns the scorners' seat.",
+          "tokens": [
+            { "text": "He","syllabic": "single"},
+            { "text": "who","syllabic": "single"},
+            { "text": "shuns","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "scorn","syllabic": "begin"},
+            { "text": "ers'","syllabic": "end"},
+            { "text": "seat.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Blest is he who makes the statutes",
+          "display": "Blest is he who makes the statutes",
+          "tokens": [
+            { "text": "Blest","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "he","syllabic": "single"},
+            { "text": "who","syllabic": "single"},
+            { "text": "makes","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "stat","syllabic": "begin"},
+            { "text": "utes","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Of the Lord his chief delight,",
+          "display": "Of the Lord his chief delight,",
+          "tokens": [
+            { "text": "Of","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "his","syllabic": "single"},
+            { "text": "chief","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "light,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "In God's law, divinely perfect,",
+          "display": "In God's law, divinely perfect,",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "God's","syllabic": "single"},
+            { "text": "law,","syllabic": "single"},
+            { "text": "di","syllabic": "begin"},
+            { "text": "vine","syllabic": "middle"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "per","syllabic": "begin"},
+            { "text": "fect,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Meditating day and night.",
+          "display": "Meditating day and night.",
+          "tokens": [
+            { "text": "Med","syllabic": "begin"},
+            { "text": "i","syllabic": "middle"},
+            { "text": "tat","syllabic": "middle"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "day","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "night.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "He is like a tree well planted",
+          "display": "He is like a tree well planted",
+          "tokens": [
+            { "text": "He","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "like","syllabic": "single"},
+            { "text": "a","syllabic": "single"},
+            { "text": "tree","syllabic": "single"},
+            { "text": "well","syllabic": "single"},
+            { "text": "plant","syllabic": "begin"},
+            { "text": "ed","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "By the flowing river's side,",
+          "display": "By the flowing river's side,",
+          "tokens": [
+            { "text": "By","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "flow","syllabic": "begin"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "riv","syllabic": "begin"},
+            { "text": "er's","syllabic": "end"},
+            { "text": "side,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ever green of leaf and fruitful:",
+          "display": "Ever green of leaf and fruitful:",
+          "tokens": [
+            { "text": "Ev","syllabic": "begin"},
+            { "text": "er","syllabic": "end"},
+            { "text": "green","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "leaf","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "fruit","syllabic": "begin"},
+            { "text": "ful:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Thus shall all his works abide.",
+          "display": "Thus shall all his works abide.",
+          "tokens": [
+            { "text": "Thus","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "his","syllabic": "single"},
+            { "text": "works","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "bide.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Like the driven chaff the wicked",
+          "display": "Like the driven chaff the wicked",
+          "tokens": [
+            { "text": "Like","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "driv","syllabic": "begin"},
+            { "text": "en","syllabic": "end"},
+            { "text": "chaff","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "wick","syllabic": "begin"},
+            { "text": "ed","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Shall be swept from off the land;",
+          "display": "Shall be swept from off the land;",
+          "tokens": [
+            { "text": "Shall","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "swept","syllabic": "single"},
+            { "text": "from","syllabic": "single"},
+            { "text": "off","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "land;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "With the just they shall not gather,",
+          "display": "With the just they shall not gather,",
+          "tokens": [
+            { "text": "With","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "just","syllabic": "single"},
+            { "text": "they","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "not","syllabic": "single"},
+            { "text": "gath","syllabic": "begin"},
+            { "text": "er,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Nor shall in the judgment stand.",
+          "display": "Nor shall in the judgment stand.",
+          "tokens": [
+            { "text": "Nor","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "judg","syllabic": "begin"},
+            { "text": "ment","syllabic": "end"},
+            { "text": "stand.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Well the Lord will guard the righteous,",
+          "display": "Well the Lord will guard the righteous,",
+          "tokens": [
+            { "text": "Well","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "guard","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "right","syllabic": "begin"},
+            { "text": "eous,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "For their way to Him is known;",
+          "display": "For their way to Him is known;",
+          "tokens": [
+            { "text": "For","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "way","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "Him","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "known;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "But the way of evildoers",
+          "display": "But the way of evildoers",
+          "tokens": [
+            { "text": "But","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "way","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "e","syllabic": "begin"},
+            { "text": "vil","syllabic": "middle"},
+            { "text": "do","syllabic": "middle"},
+            { "text": "ers","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Shall by Him be overthrown.",
+          "display": "Shall by Him be overthrown.",
+          "tokens": [
+            { "text": "Shall","syllabic": "single"},
+            { "text": "by","syllabic": "single"},
+            { "text": "Him","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "thrown.","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "book": "psalters",
+  "number": 26,
+  "title": "An Ideal Worshiper",
+  "divisions": 12,
+  "fifths": 1,
+  "melody": {
+    "lines": [
+      [
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "F", "alter": 1, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 9, "type": "eighth", "rest": false, "lyricSlot": true, "dot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 5 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 9, "type": "eighth", "rest": false, "lyricSlot": true, "dot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 5 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 24, "type": "half", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "F", "alter": 1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ]
+    ]
+  }
+}

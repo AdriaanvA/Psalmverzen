@@ -1,0 +1,428 @@
+{
+  "book": "liederen",
+  "number": 3,
+  "title": "Alle roem is uitgesloten",
+  "melodyFile": "content/melodies/Lied003.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Alle roem is uitgesloten,",
+          "display": "Alle roem is uitgesloten,",
+          "tokens": [
+            { "text": "Al","syllabic": "begin"},
+            { "text": "le","syllabic": "end"},
+            { "text": "roem","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "uit","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "slo","syllabic": "middle"},
+            { "text": "ten,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "onverdiende zaligheên",
+          "display": "onverdiende zaligheên",
+          "tokens": [
+            { "text": "on","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "dien","syllabic": "middle"},
+            { "text": "de","syllabic": "end"},
+            { "text": "za","syllabic": "begin"},
+            { "text": "lig","syllabic": "middle"},
+            { "text": "heên","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "heb ik van mijn God genoten,",
+          "display": "heb ik van mijn God genoten,",
+          "tokens": [
+            { "text": "heb","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "no","syllabic": "middle"},
+            { "text": "ten,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "'k roem in vrije gunst alleen!",
+          "display": "'k roem in vrije gunst alleen!",
+          "tokens": [
+            { "text": "'k roem","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "vrij","syllabic": "begin"},
+            { "text": "e","syllabic": "end"},
+            { "text": "gunst","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "leen!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Ja, eer ik nog was geboren,",
+          "display": "Ja, eer ik nog was geboren,",
+          "tokens": [
+            { "text": "Ja,","syllabic": "single"},
+            { "text": "eer","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "nog","syllabic": "single"},
+            { "text": "was","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "bo","syllabic": "middle"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "eer Gods hand, die alles schiep,",
+          "display": "eer Gods hand, die alles schiep,",
+          "tokens": [
+            { "text": "eer","syllabic": "single"},
+            { "text": "Gods","syllabic": "single"},
+            { "text": "hand,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "les","syllabic": "end"},
+            { "text": "schiep,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "iets uit niet tot aanzijn riep,",
+          "display": "iets uit niet tot aanzijn riep,",
+          "tokens": [
+            { "text": "iets","syllabic": "single"},
+            { "text": "uit","syllabic": "single"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "aan","syllabic": "begin"},
+            { "text": "zijn","syllabic": "end"},
+            { "text": "riep,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "heeft Zijn liefde mij verkoren:",
+          "display": "heeft Zijn liefde mij verkoren:",
+          "tokens": [
+            { "text": "heeft","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "lief","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "ko","syllabic": "middle"},
+            { "text": "ren:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "God is liefd', o englenstem,",
+          "display": "God is liefd', o englenstem,",
+          "tokens": [
+            { "text": "God","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "liefd',","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "en","syllabic": "begin"},
+            { "text": "glen","syllabic": "middle"},
+            { "text": "stem,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "mensentong verheerlijkt Hem!",
+          "display": "mensentong verheerlijkt Hem!",
+          "tokens": [
+            { "text": "men","syllabic": "begin"},
+            { "text": "sen","syllabic": "middle"},
+            { "text": "tong","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "heer","syllabic": "middle"},
+            { "text": "lijkt","syllabic": "end"},
+            { "text": "Hem!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Alzo lief had God de wereld,",
+          "display": "Alzo lief had God de wereld,",
+          "tokens": [
+            { "text": "Al","syllabic": "begin"},
+            { "text": "zo","syllabic": "end"},
+            { "text": "lief","syllabic": "single"},
+            { "text": "had","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "reld,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "dat Hij Zijn geliefde Zoon",
+          "display": "dat Hij Zijn geliefde Zoon",
+          "tokens": [
+            { "text": "dat","syllabic": "single"},
+            { "text": "Hij","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "lief","syllabic": "middle"},
+            { "text": "de","syllabic": "end"},
+            { "text": "Zoon","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "voor de afgevallen wereld",
+          "display": "voor de afgevallen wereld",
+          "tokens": [
+            { "text": "voor","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "af","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "val","syllabic": "middle"},
+            { "text": "len","syllabic": "end"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "reld","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "overgaf aan smaad en hoon.",
+          "display": "overgaf aan smaad en hoon.",
+          "tokens": [
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "gaf","syllabic": "end"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "smaad","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "hoon.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ja, toen wij nog zondaars waren,",
+          "display": "Ja, toen wij nog zondaars waren,",
+          "tokens": [
+            { "text": "Ja,","syllabic": "single"},
+            { "text": "toen","syllabic": "single"},
+            { "text": "wij","syllabic": "single"},
+            { "text": "nog","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "daars","syllabic": "end"},
+            { "text": "wa","syllabic": "begin"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "schonk de Vader ons gena,",
+          "display": "schonk de Vader ons gena,",
+          "tokens": [
+            { "text": "schonk","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "na,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "leed de Zoon op Golgotha,",
+          "display": "leed de Zoon op Golgotha,",
+          "tokens": [
+            { "text": "leed","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "Zoon","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "Gol","syllabic": "begin"},
+            { "text": "go","syllabic": "middle"},
+            { "text": "tha,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "stierf voor ons, die zondaars waren:",
+          "display": "stierf voor ons, die zondaars waren:",
+          "tokens": [
+            { "text": "stierf","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "ons,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "daars","syllabic": "end"},
+            { "text": "wa","syllabic": "begin"},
+            { "text": "ren:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "God is liefd', o englenstem,",
+          "display": "God is liefd', o englenstem,",
+          "tokens": [
+            { "text": "God","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "liefd',","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "en","syllabic": "begin"},
+            { "text": "glen","syllabic": "middle"},
+            { "text": "stem,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "mensentong verheerlijkt Hem!",
+          "display": "mensentong verheerlijkt Hem!",
+          "tokens": [
+            { "text": "men","syllabic": "begin"},
+            { "text": "sen","syllabic": "middle"},
+            { "text": "tong","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "heer","syllabic": "middle"},
+            { "text": "lijkt","syllabic": "end"},
+            { "text": "Hem!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Dat heet weergalooz' ontferming,",
+          "display": "Dat heet weergalooz' ontferming,",
+          "tokens": [
+            { "text": "Dat","syllabic": "single"},
+            { "text": "heet","syllabic": "single"},
+            { "text": "weer","syllabic": "begin"},
+            { "text": "ga","syllabic": "middle"},
+            { "text": "looz'","syllabic": "end"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "fer","syllabic": "middle"},
+            { "text": "ming,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "dat genade, rijk en vrij!",
+          "display": "dat genade, rijk en vrij!",
+          "tokens": [
+            { "text": "dat","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "na","syllabic": "middle"},
+            { "text": "de,","syllabic": "end"},
+            { "text": "rijk","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "vrij!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "God schenkt redding en bescherming,",
+          "display": "God schenkt redding en bescherming,",
+          "tokens": [
+            { "text": "God","syllabic": "single"},
+            { "text": "schenkt","syllabic": "single"},
+            { "text": "red","syllabic": "begin"},
+            { "text": "ding","syllabic": "end"},
+            { "text": "en","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "scher","syllabic": "middle"},
+            { "text": "ming,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "aan verloornen, ook aan mij.",
+          "display": "aan verloornen, ook aan mij.",
+          "tokens": [
+            { "text": "aan","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "loor","syllabic": "middle"},
+            { "text": "nen,","syllabic": "end"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "mij.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ja, wanneer mijn onvermogen,",
+          "display": "Ja, wanneer mijn onvermogen,",
+          "tokens": [
+            { "text": "Ja,","syllabic": "single"},
+            { "text": "wan","syllabic": "begin"},
+            { "text": "neer","syllabic": "end"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "mo","syllabic": "middle"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en mijn diep bederf mij smart,",
+          "display": "en mijn diep bederf mij smart,",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "diep","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "derf","syllabic": "end"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "smart,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "toont mij 't godlijk Vaderhart",
+          "display": "toont mij 't godlijk Vaderhart",
+          "tokens": [
+            { "text": "toont","syllabic": "single"},
+            { "text": "mij 't","syllabic": "single"},
+            { "text": "god","syllabic": "begin"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der","syllabic": "middle"},
+            { "text": "hart","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Zijn verlossend mededogen:",
+          "display": "Zijn verlossend mededogen:",
+          "tokens": [
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "los","syllabic": "middle"},
+            { "text": "send","syllabic": "end"},
+            { "text": "me","syllabic": "begin"},
+            { "text": "de","syllabic": "middle"},
+            { "text": "do","syllabic": "middle"},
+            { "text": "gen:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "God is liefd', o englenstem,",
+          "display": "God is liefd', o englenstem,",
+          "tokens": [
+            { "text": "God","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "liefd',","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "en","syllabic": "begin"},
+            { "text": "glen","syllabic": "middle"},
+            { "text": "stem,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "mensentong, verheerlijkt Hem!",
+          "display": "mensentong, verheerlijkt Hem!",
+          "tokens": [
+            { "text": "men","syllabic": "begin"},
+            { "text": "sen","syllabic": "middle"},
+            { "text": "tong,","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "heer","syllabic": "middle"},
+            { "text": "lijkt","syllabic": "end"},
+            { "text": "Hem!","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: Jan Scharp (1756-1828). Melodie: J. Schop (1590-1667). Tot Zijn Eer 7."
+}

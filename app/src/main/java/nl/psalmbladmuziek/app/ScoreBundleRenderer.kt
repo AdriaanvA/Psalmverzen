@@ -1,9 +1,11 @@
 package nl.psalmbladmuziek.app
 
 import android.content.Context
+import android.util.Log
 import org.json.JSONArray
 import org.json.JSONException
 import org.json.JSONObject
+import java.io.IOException
 
 object ScoreBundleRenderer {
     private data class ScoreSource(
@@ -20,15 +22,36 @@ object ScoreBundleRenderer {
     fun readScoreModel(context: Context, verse: Verse): String {
         return try {
             val source = readScoreSource(context, verse)
-            transformScoreModel(
+            val model = transformScoreModel(
                 melody = source.melody,
                 text = source.text,
                 verse = verse,
                 useIsometricRhythm = AppSettings.rhythmMode(context) == AppSettings.RHYTHM_ISOMETRIC
-            )?.toString() ?: "{}"
-        } catch (_: Exception) {
-            "{}"
+            )
+            check(model.getJSONArray("lines").length() > 0) { "Geen noten of tekstregels gevonden" }
+            model.toString()
+        } catch (e: IOException) {
+            scoreLoadError(verse, e)
+        } catch (e: JSONException) {
+            scoreLoadError(verse, e)
+        } catch (e: IllegalStateException) {
+            scoreLoadError(verse, e)
         }
+    }
+
+    private fun scoreLoadError(verse: Verse, error: Exception): String {
+        Log.e("ScoreBundleRenderer", "Laden van ${verse.fileName} mislukt", error)
+        return JSONObject().put("error", error.message ?: "onbekende laadfout").toString()
+    }
+
+    private inline fun <T> readOrLog(description: String, fallback: T, read: () -> T): T = try {
+        read()
+    } catch (e: IOException) {
+        Log.e("ScoreBundleRenderer", description, e)
+        fallback
+    } catch (e: JSONException) {
+        Log.e("ScoreBundleRenderer", description, e)
+        fallback
     }
 
     /**
@@ -36,12 +59,10 @@ object ScoreBundleRenderer {
      * Wordt niet in de bladmuziek getoond; bedoeld voor een aparte 'over'-weergave.
      * Geeft null als er geen toelichting is.
      */    fun readAbout(context: Context, type: String, number: Int): String? {
-        return try {
+        return readOrLog("Toelichting voor $type $number laden mislukt", null) {
             val path = textAssetPath(context, type, number)
             val text = JSONObject(ContentStorage.readBundledAsset(context, path))
             text.safeString("about").trim().ifBlank { null }?.let(::enrichMusicalInscription)
-        } catch (_: Exception) {
-            null
         }
     }
 
@@ -60,19 +81,20 @@ object ScoreBundleRenderer {
             "Al-taschith" to "Hebreeuws: אַל־תַּשְׁחֵת; ‘verderf niet’ of ‘breng niet om’",
             "Jonath-elem-rechokim" to "Hebreeuws: עַל־יוֹנַת אֵלֶם רְחֹקִים; betekenis niet zeker",
             "Shushan-eduth" to "Hebreeuws: עַל־שׁוּשַׁן עֵדוּת; ‘lelie van het getuigenis’",
-            "Neginah" to "Hebreeuws: עַל־נְגִינָה; verbonden met muziek, waarschijnlijk in het bijzonder snaarinstrumenten."
+            "Neginah" to "Hebreeuws: עַל־נְגִינָה; verbonden met muziek, waarschijnlijk in het bijzonder snaarinstrumenten"
         )
-        val citationMarker = " De Statenvertaling luidt:"
-        val citationStart = about.indexOf(citationMarker)
-        val descriptivePart = if (citationStart >= 0) about.substring(0, citationStart) else about
-        val citationPart = if (citationStart >= 0) about.substring(citationStart) else ""
-        var result = descriptivePart
-        terms.forEach { (term, explanation) ->
-            if (result.contains(term) && !result.contains("$term (Hebreeuws:")) {
-                result = result.replace(term, "$term ($explanation)")
-            }
-        }
-        return result + citationPart
+        val marker = "Het opschrift noemt "
+        val markerStart = about.indexOf(marker)
+        if (markerStart < 0) return about
+        val termStart = markerStart + marker.length
+        // List order matters: "Mahalath Leannoth" must match before "Mahalath".
+        val (term, explanation) = terms.firstOrNull { about.startsWith(it.first, termStart) } ?: return about
+        val termEnd = termStart + term.length
+        val paragraphEnd = about.indexOf('\n', termEnd).let { if (it < 0) about.length else it }
+        val citationStart = about.indexOf(" De Statenvertaling luidt:", termEnd)
+        // The JSON's own explanation of the term is replaced, so it is not shown twice.
+        val explanationEnd = if (citationStart in termEnd until paragraphEnd) citationStart else paragraphEnd
+        return about.substring(0, termEnd) + " ($explanation)." + about.substring(explanationEnd)
     }
 
     /**
@@ -80,7 +102,7 @@ object ScoreBundleRenderer {
      * Gebruikt voor de zoekindex (om de matchende regel te kunnen tonen).
      */
     fun readVerseLines(context: Context, type: String, number: Int): Map<Int, List<String>> {
-        return try {
+        return readOrLog("Tekstregels voor $type $number laden mislukt", emptyMap()) {
             val texts = when {
                 type == "Psalm" && AppSettings.psalmVersion(context) != AppSettings.PSALM_VERSION_1773 -> listOf(
                     JSONObject(ContentStorage.readBundledAsset(context, textAssetPath(context, type, number))),
@@ -102,38 +124,33 @@ object ScoreBundleRenderer {
                 }
             }
             map
-        } catch (_: Exception) {
-            emptyMap()
         }
     }
 
-    fun readVerseText(context: Context, verse: Verse): String = try {
-        val text = readTextForVerse(context, verse)
-        val verseLines = findVerse(text.safeJSONArray("verses"), verse.verse)
-            ?.safeJSONArray("lines")
-            ?.toRawLines()
-            .orEmpty()
-        val refrainLines = text.safeJSONObject("refrain")
-            ?.safeJSONArray("lines")
-            ?.toRawLines()
-            .orEmpty()
-        (verseLines + refrainLines).joinToString("\n")
-    } catch (_: Exception) {
-        ""
-    }
+    fun readVerseText(context: Context, verse: Verse): String =
+        readOrLog("Tekst voor ${verse.fileName} laden mislukt", "") {
+            val text = readTextForVerse(context, verse)
+            val verseLines = findVerse(text.safeJSONArray("verses"), verse.verse)
+                ?.safeJSONArray("lines")
+                ?.toRawLines()
+                .orEmpty()
+            val refrainLines = text.safeJSONObject("refrain")
+                ?.safeJSONArray("lines")
+                ?.toRawLines()
+                .orEmpty()
+            (verseLines + refrainLines).joinToString("\n")
+        }
 
     /** Metadata uit een gezang-JSON: uitschakel-vlag + korte header-afkorting (max ~10 tekens). */
     data class HymnMeta(val disabled: Boolean, val abbreviation: String?)
 
     fun readHymnMeta(context: Context, number: Int): HymnMeta {
-        return try {
+        return readOrLog("Metadata voor Gezang $number laden mislukt", HymnMeta(disabled = false, abbreviation = null)) {
             val text = JSONObject(ContentStorage.readBundledAsset(context, canonicalTextAssetPath("Gezang", number)))
             HymnMeta(
                 disabled = text.safeBoolean("disabled"),
                 abbreviation = text.safeString("abbreviation").trim().ifBlank { null }
             )
-        } catch (_: Exception) {
-            HymnMeta(disabled = false, abbreviation = null)
         }
     }
 
@@ -142,89 +159,86 @@ object ScoreBundleRenderer {
         text: JSONObject,
         verse: Verse,
         useIsometricRhythm: Boolean
-    ): JSONObject? {
-        return try {
-            val melodyLines = combinedLines(melody.safeJSONObject("melody")?.safeJSONArray("lines"), melody.safeJSONObject("refrain")?.safeJSONArray("lines"))
-            val verseSource = findVerse(text.safeJSONArray("verses"), verse.verse)
-            val lyricLines = combinedLines(verseSource?.safeJSONArray("lines"), text.safeJSONObject("refrain")?.safeJSONArray("lines"))
-            val lineCount = minOf(melodyLines?.length() ?: 0, lyricLines?.length() ?: 0)
-            val partName = when (verse.type) {
-                "Gezang" -> "Gezang"
-                "Psalter" -> "Psalter"
-                else -> "Psalm"
-            }
-            // Sommige liederen (bv. Gezang 26 'Ere zij God') houden hun ritmische notatie,
-            // ongeacht de iso-ritmische instelling. Vlag staat in het lied-JSON zelf.
-            val keepRhythm = text.safeBoolean("keepRhythm")
-            val isometric = useIsometricRhythm && !keepRhythm
+    ): JSONObject {
+        val melodyLines = combinedLines(melody.safeJSONObject("melody")?.safeJSONArray("lines"), melody.safeJSONObject("refrain")?.safeJSONArray("lines"))
+        val verseSource = findVerse(text.safeJSONArray("verses"), verse.verse)
+        val lyricLines = combinedLines(verseSource?.safeJSONArray("lines"), text.safeJSONObject("refrain")?.safeJSONArray("lines"))
+        val lineCount = minOf(melodyLines?.length() ?: 0, lyricLines?.length() ?: 0)
+        val partName = when (verse.type) {
+            "Gezang" -> "Gezang"
+            "Psalter" -> "Psalter"
+            "Lied" -> "Lied"
+            else -> "Psalm"
+        }
+        // Sommige liederen (bv. Gezang 26 'Ere zij God') houden hun ritmische notatie,
+        // ongeacht de iso-ritmische instelling. Vlag staat in het lied-JSON zelf.
+        val keepRhythm = text.safeBoolean("keepRhythm")
+        val isometric = useIsometricRhythm && !keepRhythm
 
-            val linesJson = JSONArray()
-            for (lineIndex in 0 until lineCount) {
-                val notes = melodyLines?.optJSONArray(lineIndex) ?: continue
-                val line = lyricLines?.optJSONObject(lineIndex)
-                val tokens = line?.safeJSONArray("tokens") ?: JSONArray()
-                val slots = JSONArray()
-                var tokenIndex = 0
-                var currentSlot: JSONObject? = null
-                for (noteIndex in 0 until notes.length()) {
-                    val note = notes.safeJSONObject(noteIndex) ?: continue
-                    if (note.safeBoolean("hidden")) continue
-                    val playbackId = "${verse.fileName}:$lineIndex:$noteIndex"
-                    val noteJson = noteJsonModel(note, isometric, playbackId)
-                    val isRest = note.safeBoolean("rest")
-                    val isTrailingVerseRest = isRest && lineIndex == lineCount - 1 && !notes.hasVisibleNoteAfter(noteIndex)
-                    val hasLyric = note.safeBoolean("lyricSlot") && tokenIndex < tokens.length()
-                    when {
-                        isTrailingVerseRest -> {
-                            currentSlot = null
-                        }
-                        isRest -> {
-                            slots.put(
-                                JSONObject()
-                                    .put("text", "")
-                                    .put("syllabic", "")
-                                    .put("rest", true)
-                                    .put("notes", JSONArray().put(noteJson))
-                            )
-                            currentSlot = null
-                        }
-                        hasLyric -> {
-                            val token = tokens.safeJSONObject(tokenIndex++) ?: continue
-                            val slot = JSONObject()
-                                .put("text", token.safeString("text", ""))
-                                .put("syllabic", token.safeString("syllabic", "single"))
+        val linesJson = JSONArray()
+        for (lineIndex in 0 until lineCount) {
+            val notes = melodyLines?.optJSONArray(lineIndex) ?: continue
+            val line = lyricLines?.optJSONObject(lineIndex)
+            val tokens = line?.safeJSONArray("tokens") ?: JSONArray()
+            val slots = JSONArray()
+            var tokenIndex = 0
+            var currentSlot: JSONObject? = null
+            for (noteIndex in 0 until notes.length()) {
+                val note = notes.safeJSONObject(noteIndex) ?: continue
+                if (note.safeBoolean("hidden")) continue
+                val playbackId = "${verse.fileName}:$lineIndex:$noteIndex"
+                val noteJson = noteJsonModel(note, isometric, playbackId)
+                val isRest = note.safeBoolean("rest")
+                val isTrailingVerseRest = isRest && lineIndex == lineCount - 1 && !notes.hasVisibleNoteAfter(noteIndex)
+                val hasLyric = note.safeBoolean("lyricSlot") && tokenIndex < tokens.length()
+                when {
+                    isTrailingVerseRest -> {
+                        currentSlot = null
+                    }
+                    isRest -> {
+                        slots.put(
+                            JSONObject()
+                                .put("text", "")
+                                .put("syllabic", "")
+                                .put("rest", true)
+                                .put("notes", JSONArray().put(noteJson))
+                        )
+                        currentSlot = null
+                    }
+                    hasLyric -> {
+                        val token = tokens.safeJSONObject(tokenIndex++) ?: continue
+                        val slot = JSONObject()
+                            .put("text", token.safeString("text", ""))
+                            .put("syllabic", token.safeString("syllabic", "single"))
+                            .put("rest", false)
+                            .put("notes", JSONArray().put(noteJson))
+                        slots.put(slot)
+                        currentSlot = slot
+                    }
+                    else -> {
+                        val slot = currentSlot
+                        if (slot != null) {
+                            slot.getJSONArray("notes").put(noteJson)
+                        } else {
+                            val newSlot = JSONObject()
+                                .put("text", "")
+                                .put("syllabic", "")
                                 .put("rest", false)
                                 .put("notes", JSONArray().put(noteJson))
-                            slots.put(slot)
-                            currentSlot = slot
-                        }
-                        else -> {
-                            val slot = currentSlot
-                            if (slot != null) {
-                                slot.getJSONArray("notes").put(noteJson)
-                            } else {
-                                val newSlot = JSONObject()
-                                    .put("text", "")
-                                    .put("syllabic", "")
-                                    .put("rest", false)
-                                    .put("notes", JSONArray().put(noteJson))
-                                slots.put(newSlot)
-                                currentSlot = newSlot
-                            }
+                            slots.put(newSlot)
+                            currentSlot = newSlot
                         }
                     }
                 }
-                linesJson.put(JSONObject().put("slots", slots))
             }
-
-            JSONObject()
-                .put("title", "$partName ${verse.number} vers ${verse.verse}")
-                .put("fifths", melody.safeInt("fifths", 0))
-                .put("clef", "G")
-                .put("lines", linesJson)
-        } catch (_: Exception) {
-            null
+            linesJson.put(JSONObject().put("slots", slots))
         }
+
+        return JSONObject()
+            .put("title", "$partName ${verse.number} vers ${verse.verse}")
+            .put("fifths", melody.safeInt("fifths", 0))
+            .put("clef", "G")
+            .put("lines", linesJson)
     }
 
     private fun noteJsonModel(note: JSONObject, isometric: Boolean, playbackId: String): JSONObject {
@@ -238,6 +252,7 @@ object ScoreBundleRenderer {
             .put("octave", note.safeInt("octave"))
             .put("type", type)
             .put("dot", if (isometric && !rest && originalType == "quarter") false else note.safeBoolean("dot"))
+            .put("triplet", note.safeBoolean("triplet"))
             .put("rest", rest)
     }
 
@@ -263,7 +278,8 @@ object ScoreBundleRenderer {
 
     private fun readScoreSource(context: Context, verse: Verse): ScoreSource {
         val text = readTextForVerse(context, verse)
-        val melody = JSONObject(ContentStorage.readBundledAsset(context, melodyFilePath(text, verse)))
+        val tuneIndex = AppSettings.tuneIndex(context, verse.type, verse.number)
+        val melody = JSONObject(ContentStorage.readBundledAsset(context, melodyFilePath(text, verse, tuneIndex)))
         return ScoreSource(melody = melody, text = text)
     }
 
@@ -285,7 +301,7 @@ object ScoreBundleRenderer {
         number: Int,
         verseNumber: Int? = null
     ): String = when (type) {
-        "Gezang" -> canonicalTextAssetPath(type, number)
+        "Gezang", "Lied" -> canonicalTextAssetPath(type, number)
         "Psalter" -> "content/psalters/texts/Psalter${number}.json"
         else -> when (AppSettings.psalmVersion(context)) {
             AppSettings.PSALM_VERSION_DATHEEN -> "content/psalms/datheen/texts/Psalm${pad3(number)}.json"
@@ -298,6 +314,7 @@ object ScoreBundleRenderer {
     private fun canonicalTextAssetPath(type: String, number: Int): String = when (type) {
         "Gezang" -> "content/gezangen/texts/Gezang${pad3(number)}.json"
         "Psalter" -> "content/psalters/texts/Psalter${number}.json"
+        "Lied" -> HymnRepository.textFileFor(type, number) ?: "content/liederen/texts/Lied${pad3(number)}.json"
         else -> "content/psalms/texts/Psalm${pad3(number)}.json"
     }
 
@@ -308,11 +325,24 @@ object ScoreBundleRenderer {
      * "melodyFile" hebben (bijv. Gezang 6, waar vers 1 en vers 2 een andere wijs
      * hebben); anders wordt de algemene "melodyFile" van het lied gebruikt.
      */
-    private fun melodyFilePath(text: JSONObject, verse: Verse): String {
+    private fun melodyFilePath(text: JSONObject, verse: Verse, tuneIndex: Int): String {
         val verseSource = findVerse(text.safeJSONArray("verses"), verse.verse)
         val perVerse = verseSource?.safeString("melodyFile")?.trim()
-        return if (!perVerse.isNullOrEmpty()) perVerse else text.safeString("melodyFile")
+        if (!perVerse.isNullOrEmpty()) return perVerse
+        val tunes = text.safeJSONArray("tunes")
+        if (tunes != null && tunes.length() > 0) {
+            val path = tunes.safeJSONObject(tuneIndex.coerceIn(0, tunes.length() - 1))?.safeString("melodyFile")?.trim()
+            if (!path.isNullOrEmpty()) return path
+        }
+        return text.safeString("melodyFile")
     }
+
+    /** Namen van de wijzen in "tunes"; leeg als het lied maar één melodie heeft. */
+    fun readTuneNames(context: Context, verse: Verse): List<String> =
+        readOrLog("Melodienamen voor ${verse.fileName} laden mislukt", emptyList()) {
+            val tunes = readTextForVerse(context, verse).safeJSONArray("tunes")
+            if (tunes == null) emptyList() else List(tunes.length()) { tunes.safeJSONObject(it)?.safeString("name").orEmpty() }
+        }
 
     private fun findVerse(verses: JSONArray?, verseNumber: Int): JSONObject? {
         if (verses == null) return null

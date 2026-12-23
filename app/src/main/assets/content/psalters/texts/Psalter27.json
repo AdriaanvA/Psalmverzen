@@ -1,0 +1,55 @@
+{
+  "book": "psalters",
+  "number": 27,
+  "title": "God the Highest Good",
+  "melodyFile": "content/psalters/melodies/Psalter027.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "O God, preserve me, for in Thee", "display": "O God, preserve me, for in Thee", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "God,","syllabic": "single"}, { "text": "pre","syllabic": "begin"}, { "text": "serve","syllabic": "end"}, { "text": "me,","syllabic": "single"}, { "text": "for","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "Thee","syllabic": "single"}] },
+        { "raw": "Alone my trust has stood;", "display": "Alone my trust has stood;", "tokens": [{ "text": "A","syllabic": "begin"}, { "text": "lone","syllabic": "end"}, { "text": "my","syllabic": "single"}, { "text": "trust","syllabic": "single"}, { "text": "has","syllabic": "single"}, { "text": "stood;","syllabic": "single"}] },
+        { "raw": "My soul has said, Thou art my Lord,", "display": "My soul has said, Thou art my Lord,", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "soul","syllabic": "single"}, { "text": "has","syllabic": "single"}, { "text": "said,","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "art","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}] },
+        { "raw": "My chief and only good.", "display": "My chief and only good.", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "chief","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "on","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "good.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "I love Thy saints, who fear Thy Name", "display": "I love Thy saints, who fear Thy Name", "tokens": [{ "text": "I","syllabic": "single"}, { "text": "love","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "saints,","syllabic": "single"}, { "text": "who","syllabic": "single"}, { "text": "fear","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "Name","syllabic": "single"}] },
+        { "raw": "And walk as in Thy sight;", "display": "And walk as in Thy sight;", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "walk","syllabic": "single"}, { "text": "as","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "sight;","syllabic": "single"}] },
+        { "raw": "They are the excellent of earth,", "display": "They are the excellent of earth,", "tokens": [{ "text": "They","syllabic": "single"}, { "text": "are","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "ex","syllabic": "begin"}, { "text": "cel","syllabic": "middle"}, { "text": "lent","syllabic": "end"}, { "text": "of","syllabic": "single"}, { "text": "earth,","syllabic": "single"}] },
+        { "raw": "In them is my delight.", "display": "In them is my delight.", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "them","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "light.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "Their sorrows shall be multiplied", "display": "Their sorrows shall be multiplied", "tokens": [{ "text": "Their","syllabic": "single"}, { "text": "sor","syllabic": "begin"}, { "text": "rows","syllabic": "end"}, { "text": "shall","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "mul","syllabic": "begin"}, { "text": "ti","syllabic": "middle"}, { "text": "plied","syllabic": "end"}] },
+        { "raw": "Who worship aught but Thee;", "display": "Who worship aught but Thee;", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "wor","syllabic": "begin"}, { "text": "ship","syllabic": "end"}, { "text": "aught","syllabic": "single"}, { "text": "but","syllabic": "single"}, { "text": "Thee;","syllabic": "single"}] },
+        { "raw": "I share not in their offerings,", "display": "I share not in their offerings,", "tokens": [{ "text": "I","syllabic": "single"}, { "text": "share","syllabic": "single"}, { "text": "not","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "of","syllabic": "begin"}, { "text": "fer","syllabic": "middle"}, { "text": "ings,","syllabic": "end"}] },
+        { "raw": "Nor join their company.", "display": "Nor join their company.", "tokens": [{ "text": "Nor","syllabic": "single"}, { "text": "join","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "com","syllabic": "begin"}, { "text": "pa","syllabic": "middle"}, { "text": "ny.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "The Lord is my inheritance,", "display": "The Lord is my inheritance,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "in","syllabic": "begin"}, { "text": "her","syllabic": "middle"}, { "text": "i","syllabic": "middle"}, { "text": "tance,","syllabic": "end"}] },
+        { "raw": "The Lord alone remains", "display": "The Lord alone remains", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "lone","syllabic": "end"}, { "text": "re","syllabic": "begin"}, { "text": "mains","syllabic": "end"}] },
+        { "raw": "The fulness of my cup of bliss;", "display": "The fulness of my cup of bliss;", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "ful","syllabic": "begin"}, { "text": "ness","syllabic": "end"}, { "text": "of","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "cup","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "bliss;","syllabic": "single"}] },
+        { "raw": "The Lord my lot maintains.", "display": "The Lord my lot maintains.", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "lot","syllabic": "single"}, { "text": "main","syllabic": "begin"}, { "text": "tains.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        { "raw": "The lines are fallen unto me", "display": "The lines are fallen unto me", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "lines","syllabic": "single"}, { "text": "are","syllabic": "single"}, { "text": "fall","syllabic": "begin"}, { "text": "en","syllabic": "end"}, { "text": "un","syllabic": "begin"}, { "text": "to","syllabic": "end"}, { "text": "me","syllabic": "single"}] },
+        { "raw": "In places large and fair;", "display": "In places large and fair;", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "pla","syllabic": "begin"}, { "text": "ces","syllabic": "end"}, { "text": "large","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "fair;","syllabic": "single"}] },
+        { "raw": "A goodly heritage is mine,", "display": "A goodly heritage is mine,", "tokens": [{ "text": "A","syllabic": "single"}, { "text": "good","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "her","syllabic": "begin"}, { "text": "i","syllabic": "middle"}, { "text": "tage","syllabic": "end"}, { "text": "is","syllabic": "single"}, { "text": "mine,","syllabic": "single"}] },
+        { "raw": "Marked out with gracious care.", "display": "Marked out with gracious care.", "tokens": [{ "text": "Marked","syllabic": "single"}, { "text": "out","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "gra","syllabic": "begin"}, { "text": "cious","syllabic": "end"}, { "text": "care.","syllabic": "single"}] }
+      ]
+    }
+  ]
+}

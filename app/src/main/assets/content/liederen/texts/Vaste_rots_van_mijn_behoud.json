@@ -1,0 +1,343 @@
+{
+  "book": "liederen",
+  "number": 12,
+  "title": "Vaste rots van mijn behoud",
+  "melodyFile": "content/melodies/Lied012.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Vaste rots van mijn behoud,",
+          "display": "Vaste rots van mijn behoud,",
+          "tokens": [
+            { "text": "Vas","syllabic": "begin"},
+            { "text": "te","syllabic": "end"},
+            { "text": "rots","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "houd,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "als de zonde mij benauwt,",
+          "display": "als de zonde mij benauwt,",
+          "tokens": [
+            { "text": "als","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "nauwt,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "laat mij steunen op Uw trouw,",
+          "display": "laat mij steunen op Uw trouw,",
+          "tokens": [
+            { "text": "laat","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "steu","syllabic": "begin"},
+            { "text": "nen","syllabic": "end"},
+            { "text": "op","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "trouw,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "laat mij rusten in Uw schauw,",
+          "display": "laat mij rusten in Uw schauw,",
+          "tokens": [
+            { "text": "laat","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "rus","syllabic": "begin"},
+            { "text": "ten","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "schauw,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "waar het bloed door U gestort,",
+          "display": "waar het bloed door U gestort,",
+          "tokens": [
+            { "text": "waar","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "bloed","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "stort,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "mij de bron des levens wordt.",
+          "display": "mij de bron des levens wordt.",
+          "tokens": [
+            { "text": "mij","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "bron","syllabic": "single"},
+            { "text": "des","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "vens","syllabic": "end"},
+            { "text": "wordt.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Jezus, niet mijn eigen kracht,",
+          "display": "Jezus, niet mijn eigen kracht,",
+          "tokens": [
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus,","syllabic": "end"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "ei","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "kracht,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "niet het werk door mij volbracht,",
+          "display": "niet het werk door mij volbracht,",
+          "tokens": [
+            { "text": "niet","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "werk","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "vol","syllabic": "begin"},
+            { "text": "bracht,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "niet het offer, dat ik breng,",
+          "display": "niet het offer, dat ik breng,",
+          "tokens": [
+            { "text": "niet","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "of","syllabic": "begin"},
+            { "text": "fer,","syllabic": "end"},
+            { "text": "dat","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "breng,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "niet de tranen, die ik pleng,",
+          "display": "niet de tranen, die ik pleng,",
+          "tokens": [
+            { "text": "niet","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "tra","syllabic": "begin"},
+            { "text": "nen,","syllabic": "end"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "pleng,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "schoon ik ganse nachten ween,",
+          "display": "schoon ik ganse nachten ween,",
+          "tokens": [
+            { "text": "schoon","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "gan","syllabic": "begin"},
+            { "text": "se","syllabic": "end"},
+            { "text": "nach","syllabic": "begin"},
+            { "text": "ten","syllabic": "end"},
+            { "text": "ween,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "kunnen redden, U alleen.",
+          "display": "kunnen redden, U alleen.",
+          "tokens": [
+            { "text": "kun","syllabic": "begin"},
+            { "text": "nen","syllabic": "end"},
+            { "text": "red","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"},
+            { "text": "U","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "leen.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Zie, ik breng voor mijn behoud",
+          "display": "Zie, ik breng voor mijn behoud",
+          "tokens": [
+            { "text": "Zie,","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "breng","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "houd","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "U geen wierook, mirre of goud;",
+          "display": "U geen wierook, mirre of goud;",
+          "tokens": [
+            { "text": "U","syllabic": "single"},
+            { "text": "geen","syllabic": "single"},
+            { "text": "wie","syllabic": "begin"},
+            { "text": "rook,","syllabic": "end"},
+            { "text": "mir","syllabic": "begin"},
+            { "text": "re of","syllabic": "end"},
+            { "text": "goud;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "moede kom ik, arm en naakt,",
+          "display": "moede kom ik, arm en naakt,",
+          "tokens": [
+            { "text": "moe","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "kom","syllabic": "single"},
+            { "text": "ik,","syllabic": "single"},
+            { "text": "arm","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "naakt,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "tot de God, die zalig maakt,",
+          "display": "tot de God, die zalig maakt,",
+          "tokens": [
+            { "text": "tot","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "za","syllabic": "begin"},
+            { "text": "lig","syllabic": "end"},
+            { "text": "maakt,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "die de arme kleedt en voedt,",
+          "display": "die de arme kleedt en voedt,",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "ar","syllabic": "begin"},
+            { "text": "me","syllabic": "end"},
+            { "text": "kleedt","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "voedt,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "die de zondaar leven doet.",
+          "display": "die de zondaar leven doet.",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "daar","syllabic": "end"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "doet.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Eenmaal als de stonde slaat,",
+          "display": "Eenmaal als de stonde slaat,",
+          "tokens": [
+            { "text": "Een","syllabic": "begin"},
+            { "text": "maal","syllabic": "end"},
+            { "text": "als","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "ston","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "slaat,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "dat dit lichaam sterven gaat,",
+          "display": "dat dit lichaam sterven gaat,",
+          "tokens": [
+            { "text": "dat","syllabic": "single"},
+            { "text": "dit","syllabic": "single"},
+            { "text": "li","syllabic": "begin"},
+            { "text": "chaam","syllabic": "end"},
+            { "text": "ster","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "gaat,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "als mijn ziel uit de aardse woon",
+          "display": "als mijn ziel uit de aardse woon",
+          "tokens": [
+            { "text": "als","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "ziel","syllabic": "single"},
+            { "text": "uit","syllabic": "single"},
+            { "text": "de aard","syllabic": "begin"},
+            { "text": "se","syllabic": "end"},
+            { "text": "woon","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "opklimt tot des rechters troon,",
+          "display": "opklimt tot des rechters troon,",
+          "tokens": [
+            { "text": "op","syllabic": "begin"},
+            { "text": "klimt","syllabic": "end"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "des","syllabic": "single"},
+            { "text": "rech","syllabic": "begin"},
+            { "text": "ters","syllabic": "end"},
+            { "text": "troon,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Rots der eeuwen, in Uw schoot",
+          "display": "Rots der eeuwen, in Uw schoot",
+          "tokens": [
+            { "text": "Rots","syllabic": "single"},
+            { "text": "der","syllabic": "single"},
+            { "text": "eeu","syllabic": "begin"},
+            { "text": "wen,","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "schoot","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "berg mijn ziele voor de dood.",
+          "display": "berg mijn ziele voor de dood.",
+          "tokens": [
+            { "text": "berg","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "zie","syllabic": "begin"},
+            { "text": "le","syllabic": "end"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "dood.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: A.M. Toplady (1740-1778), vertaling J. van der Waals (1868-1922). Melodie: Toplady, Th. Hastings (1784-1872). Tot Zijn Eer 101."
+}

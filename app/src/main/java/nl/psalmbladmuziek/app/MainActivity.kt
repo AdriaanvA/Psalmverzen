@@ -53,7 +53,13 @@ class MainActivity : AppCompatActivity() {
     override fun onNewIntent(intent: android.content.Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
+        refreshBookFragments()
         selectInitialBookTab()
+    }
+
+    override fun onResume() {
+        super.onResume()
+        if (::viewPager.isInitialized) refreshBookFragments()
     }
 
     private fun selectInitialBookTab() {
@@ -61,6 +67,7 @@ class MainActivity : AppCompatActivity() {
         val index = when (bookType) {
             "Gezang" -> HymnRepository.bookTitles(this).indexOf(HymnRepository.HYMNS_TITLE)
             "Psalter" -> HymnRepository.bookTitles(this).indexOf(HymnRepository.PSALTERS_TITLE)
+            "Lied" -> HymnRepository.bookTitles(this).indexOf(HymnRepository.LIEDEREN_TITLE)
             else -> HymnRepository.bookTitles(this).indexOf(HymnRepository.PSALMS_TITLE)
         }.coerceAtLeast(0)
         viewPager.setCurrentItem(index, false)
@@ -73,8 +80,9 @@ class MainActivity : AppCompatActivity() {
     private fun refreshBookFragments() {
         val currentTitles = HymnRepository.bookTitles(this)
         if (currentTitles != attachedBookTitles) {
+            val selectedTitle = attachedBookTitles.getOrNull(viewPager.currentItem)
             rebuildBookPager()
-            selectInitialBookTab()
+            viewPager.setCurrentItem(currentTitles.indexOf(selectedTitle).coerceAtLeast(0), false)
         }
         supportFragmentManager.fragments.filterIsInstance<BookFragment>().forEach { it.refresh() }
     }

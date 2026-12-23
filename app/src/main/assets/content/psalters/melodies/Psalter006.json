@@ -1,0 +1,55 @@
+{
+  "book": "psalters",
+  "number": 6,
+  "title": "A Trustful Appeal to God",
+  "divisions": 12,
+  "fifths": -3,
+  "melody": {
+    "lines": [
+      [
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": -1, "octave": 5 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "F", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "A", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "A", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "A", "alter": -1, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": null, "octave": 5 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 5 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 5 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "E", "alter": -1, "octave": 5 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "A", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "E", "alter": -1, "octave": 5 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": -1, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ]
+    ]
+  }
+}

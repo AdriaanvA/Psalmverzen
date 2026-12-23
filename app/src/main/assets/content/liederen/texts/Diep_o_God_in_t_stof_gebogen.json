@@ -1,0 +1,124 @@
+{
+  "book": "liederen",
+  "number": 19,
+  "title": "Diep, o God, in 't stof gebogen",
+  "melodyFile": "content/melodies/Psalm042.json",
+  "disabled": false,
+  "keepRhythm": false,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Diep, o God, in 't stof gebogen,",
+          "display": "Diep, o God, in 't stof gebogen,",
+          "tokens": [
+            { "text": "Diep,","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "in 't","syllabic": "single"},
+            { "text": "stof","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "bo","syllabic": "middle"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "schuldig voor Uw hoog gericht,",
+          "display": "schuldig voor Uw hoog gericht,",
+          "tokens": [
+            { "text": "schul","syllabic": "begin"},
+            { "text": "dig","syllabic": "end"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "hoog","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "richt,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "vloeien tranen uit onz' ogen,",
+          "display": "vloeien tranen uit onz' ogen,",
+          "tokens": [
+            { "text": "vloei","syllabic": "begin"},
+            { "text": "en","syllabic": "end"},
+            { "text": "tra","syllabic": "begin"},
+            { "text": "nen","syllabic": "end"},
+            { "text": "uit","syllabic": "single"},
+            { "text": "onz'","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "dekt de schaamt' ons aangezicht.",
+          "display": "dekt de schaamt' ons aangezicht.",
+          "tokens": [
+            { "text": "dekt","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "schaamt'","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "aan","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "zicht.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "'t Zondig stof ontvangt genâ',",
+          "display": "'t Zondig stof ontvangt genâ',",
+          "tokens": [
+            { "text": "'t Zon","syllabic": "begin"},
+            { "text": "dig","syllabic": "end"},
+            { "text": "stof","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "vangt","syllabic": "end"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "nâ',","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Jezus sterft op Golgotha!",
+          "display": "Jezus sterft op Golgotha!",
+          "tokens": [
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus","syllabic": "end"},
+            { "text": "sterft","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "Gol","syllabic": "begin"},
+            { "text": "go","syllabic": "middle"},
+            { "text": "tha!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Voor een wereld, diep verloren,",
+          "display": "Voor een wereld, diep verloren,",
+          "tokens": [
+            { "text": "Voor","syllabic": "single"},
+            { "text": "een","syllabic": "single"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "reld,","syllabic": "end"},
+            { "text": "diep","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "lo","syllabic": "middle"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "geeft God Zijne Eengeboren'.",
+          "display": "geeft God Zijne Eengeboren'.",
+          "tokens": [
+            { "text": "geeft","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "Zij","syllabic": "begin"},
+            { "text": "ne","syllabic": "end"},
+            { "text": "Een","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "bo","syllabic": "middle"},
+            { "text": "ren'.","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: Rhijnvis Feith (1753-1824), Evangelische Gezangen 1806, Gezang 130. Melodie: Psalm 42 (Loys Bourgeois, Genève 1551). Joh. de Heer 592 (strofe 1)."
+}

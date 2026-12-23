@@ -1,0 +1,337 @@
+{
+  "book": "psalters",
+  "number": 10,
+  "title": "Confident Access to God",
+  "melodyFile": "content/psalters/melodies/Psalter010.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "In the fulness of Thy grace",
+          "display": "In the fulness of Thy grace",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "ful","syllabic": "begin"},
+            { "text": "ness","syllabic": "end"},
+            { "text": "of","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "grace","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "To Thy house I will repair,",
+          "display": "To Thy house I will repair,",
+          "tokens": [
+            { "text": "To","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "house","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "pair,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Bowing toward Thy holy place,",
+          "display": "Bowing toward Thy holy place,",
+          "tokens": [
+            { "text": "Bow","syllabic": "begin"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "toward","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "ho","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "place,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "In Thy fear will worship there.",
+          "display": "In Thy fear will worship there.",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "fear","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "wor","syllabic": "begin"},
+            { "text": "ship","syllabic": "end"},
+            { "text": "there.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Lead me in Thy righteousness,",
+          "display": "Lead me in Thy righteousness,",
+          "tokens": [
+            { "text": "Lead","syllabic": "single"},
+            { "text": "me","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "right","syllabic": "begin"},
+            { "text": "eous","syllabic": "middle"},
+            { "text": "ness,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Let my foes assail in vain;",
+          "display": "Let my foes assail in vain;",
+          "tokens": [
+            { "text": "Let","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "foes","syllabic": "single"},
+            { "text": "as","syllabic": "begin"},
+            { "text": "sail","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "vain;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Lest my feet be turned aside,",
+          "display": "Lest my feet be turned aside,",
+          "tokens": [
+            { "text": "Lest","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "feet","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "turned","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "side,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Make Thy way before me plain.",
+          "display": "Make Thy way before me plain.",
+          "tokens": [
+            { "text": "Make","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "way","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "fore","syllabic": "end"},
+            { "text": "me","syllabic": "single"},
+            { "text": "plain.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "False and faithless are my foes,",
+          "display": "False and faithless are my foes,",
+          "tokens": [
+            { "text": "False","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "faith","syllabic": "begin"},
+            { "text": "less","syllabic": "end"},
+            { "text": "are","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "foes,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "In their mouth no truth is found;",
+          "display": "In their mouth no truth is found;",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "mouth","syllabic": "single"},
+            { "text": "no","syllabic": "single"},
+            { "text": "truth","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "found;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Deadly are the words they speak,",
+          "display": "Deadly are the words they speak,",
+          "tokens": [
+            { "text": "Dead","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "are","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "words","syllabic": "single"},
+            { "text": "they","syllabic": "single"},
+            { "text": "speak,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "All their thoughts with sin abound.",
+          "display": "All their thoughts with sin abound.",
+          "tokens": [
+            { "text": "All","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "thoughts","syllabic": "single"},
+            { "text": "with","syllabic": "single"},
+            { "text": "sin","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "bound.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Bring, O God, their plans to nought,",
+          "display": "Bring, O God, their plans to nought,",
+          "tokens": [
+            { "text": "Bring,","syllabic": "single"},
+            { "text": "O","syllabic": "single"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "plans","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "nought,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Hold them guilty in Thy sight,",
+          "display": "Hold them guilty in Thy sight,",
+          "tokens": [
+            { "text": "Hold","syllabic": "single"},
+            { "text": "them","syllabic": "single"},
+            { "text": "guilt","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "sight,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "For against Thee and Thy law",
+          "display": "For against Thee and Thy law",
+          "tokens": [
+            { "text": "For","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "gainst","syllabic": "end"},
+            { "text": "Thee","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "law","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "They have set themselves to fight.",
+          "display": "They have set themselves to fight.",
+          "tokens": [
+            { "text": "They","syllabic": "single"},
+            { "text": "have","syllabic": "single"},
+            { "text": "set","syllabic": "single"},
+            { "text": "them","syllabic": "begin"},
+            { "text": "selves","syllabic": "end"},
+            { "text": "to","syllabic": "single"},
+            { "text": "fight.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "O let all that trust Thy care",
+          "display": "O let all that trust Thy care",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "let","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "that","syllabic": "single"},
+            { "text": "trust","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "care","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ever glad and joyful be;",
+          "display": "Ever glad and joyful be;",
+          "tokens": [
+            { "text": "Ev","syllabic": "begin"},
+            { "text": "er","syllabic": "end"},
+            { "text": "glad","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "joy","syllabic": "begin"},
+            { "text": "ful","syllabic": "end"},
+            { "text": "be;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Let them joy who love Thy Name,",
+          "display": "Let them joy who love Thy Name,",
+          "tokens": [
+            { "text": "Let","syllabic": "single"},
+            { "text": "them","syllabic": "single"},
+            { "text": "joy","syllabic": "single"},
+            { "text": "who","syllabic": "single"},
+            { "text": "love","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "Name,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Safely guarded, Lord, by Thee.",
+          "display": "Safely guarded, Lord, by Thee.",
+          "tokens": [
+            { "text": "Safe","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "guard","syllabic": "begin"},
+            { "text": "ed,","syllabic": "end"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "by","syllabic": "single"},
+            { "text": "Thee.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "For a blessing from Thy store",
+          "display": "For a blessing from Thy store",
+          "tokens": [
+            { "text": "For","syllabic": "single"},
+            { "text": "a","syllabic": "single"},
+            { "text": "bless","syllabic": "begin"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "from","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "store","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "To the righteous Thou wilt yield;",
+          "display": "To the righteous Thou wilt yield;",
+          "tokens": [
+            { "text": "To","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "right","syllabic": "begin"},
+            { "text": "eous","syllabic": "end"},
+            { "text": "Thou","syllabic": "single"},
+            { "text": "wilt","syllabic": "single"},
+            { "text": "yield;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Thou wilt compass him about",
+          "display": "Thou wilt compass him about",
+          "tokens": [
+            { "text": "Thou","syllabic": "single"},
+            { "text": "wilt","syllabic": "single"},
+            { "text": "com","syllabic": "begin"},
+            { "text": "pass","syllabic": "end"},
+            { "text": "him","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "bout","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "With Thy favor as a shield.",
+          "display": "With Thy favor as a shield.",
+          "tokens": [
+            { "text": "With","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "fa","syllabic": "begin"},
+            { "text": "vor","syllabic": "end"},
+            { "text": "as","syllabic": "single"},
+            { "text": "a","syllabic": "single"},
+            { "text": "shield.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ]
+}

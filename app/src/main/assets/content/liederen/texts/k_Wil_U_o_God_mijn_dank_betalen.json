@@ -1,0 +1,616 @@
+{
+  "book": "liederen",
+  "number": 31,
+  "title": "'k Wil U, o God, mijn dank betalen",
+  "melodyFile": "content/melodies/Lied031.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "'k Wil U, o God, mijn dank betalen,",
+          "display": "'k Wil U, o God, mijn dank betalen,",
+          "tokens": [
+            { "text": "'k Wil","syllabic": "single"},
+            { "text": "U,","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "dank","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "ta","syllabic": "middle"},
+            { "text": "len,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "U prijzen in mijn avondlied.",
+          "display": "U prijzen in mijn avondlied.",
+          "tokens": [
+            { "text": "U","syllabic": "single"},
+            { "text": "prij","syllabic": "begin"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "vond","syllabic": "middle"},
+            { "text": "lied.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Het zonlicht moge nederdalen,",
+          "display": "Het zonlicht moge nederdalen,",
+          "tokens": [
+            { "text": "Het","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "licht","syllabic": "end"},
+            { "text": "mo","syllabic": "begin"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "ne","syllabic": "begin"},
+            { "text": "der","syllabic": "middle"},
+            { "text": "da","syllabic": "middle"},
+            { "text": "len,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "maar Gij, mijn Licht, begeef mij niet.",
+          "display": "maar Gij, mijn Licht, begeef mij niet.",
+          "tokens": [
+            { "text": "maar","syllabic": "single"},
+            { "text": "Gij,","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "Licht,","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "geef","syllabic": "end"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "niet.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Gij woudt mij met uw gunst omringen,",
+          "display": "Gij woudt mij met uw gunst omringen,",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "woudt","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "gunst","syllabic": "single"},
+            { "text": "om","syllabic": "begin"},
+            { "text": "rin","syllabic": "middle"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "meer dan een vader zorgdet Gij,",
+          "display": "meer dan een vader zorgdet Gij,",
+          "tokens": [
+            { "text": "meer","syllabic": "single"},
+            { "text": "dan","syllabic": "single"},
+            { "text": "een","syllabic": "single"},
+            { "text": "va","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "zorg","syllabic": "begin"},
+            { "text": "det","syllabic": "end"},
+            { "text": "Gij,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Gij, milde bron van zegeningen;",
+          "display": "Gij, milde bron van zegeningen;",
+          "tokens": [
+            { "text": "Gij,","syllabic": "single"},
+            { "text": "mil","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "bron","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "ze","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "nin","syllabic": "middle"},
+            { "text": "gen;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "zulk een ontfermer waart Gij mij.",
+          "display": "zulk een ontfermer waart Gij mij.",
+          "tokens": [
+            { "text": "zulk","syllabic": "single"},
+            { "text": "een","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "fer","syllabic": "middle"},
+            { "text": "mer","syllabic": "end"},
+            { "text": "waart","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "mij.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Uw trouwe zorg wou mij bewaren,",
+          "display": "Uw trouwe zorg wou mij bewaren,",
+          "tokens": [
+            { "text": "Uw","syllabic": "single"},
+            { "text": "trou","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "zorg","syllabic": "single"},
+            { "text": "wou","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "wa","syllabic": "middle"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "uw hand heeft mij gevoed, geleid;",
+          "display": "uw hand heeft mij gevoed, geleid;",
+          "tokens": [
+            { "text": "uw","syllabic": "single"},
+            { "text": "hand","syllabic": "single"},
+            { "text": "heeft","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "voed,","syllabic": "end"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "leid;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Gij waart nabij in mijn bezwaren,",
+          "display": "Gij waart nabij in mijn bezwaren,",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "waart","syllabic": "single"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "bij","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "zwa","syllabic": "middle"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "nabij in elke moeilijkheid.",
+          "display": "nabij in elke moeilijkheid.",
+          "tokens": [
+            { "text": "na","syllabic": "begin"},
+            { "text": "bij","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "el","syllabic": "begin"},
+            { "text": "ke","syllabic": "end"},
+            { "text": "moei","syllabic": "begin"},
+            { "text": "lijk","syllabic": "middle"},
+            { "text": "heid.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Deez' avond roept mij na mijn zorgen",
+          "display": "Deez' avond roept mij na mijn zorgen",
+          "tokens": [
+            { "text": "Deez'","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "vond","syllabic": "end"},
+            { "text": "roept","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "na","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "zor","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "tot rust voor lichaam en voor geest.",
+          "display": "tot rust voor lichaam en voor geest.",
+          "tokens": [
+            { "text": "tot","syllabic": "single"},
+            { "text": "rust","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "li","syllabic": "begin"},
+            { "text": "chaam","syllabic": "end"},
+            { "text": "en","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "geest.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Heb dank, reeds van de vroege morgen",
+          "display": "Heb dank, reeds van de vroege morgen",
+          "tokens": [
+            { "text": "Heb","syllabic": "single"},
+            { "text": "dank,","syllabic": "single"},
+            { "text": "reeds","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "vroe","syllabic": "begin"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "mor","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "zijt Gij mijn heil en hulp geweest.",
+          "display": "zijt Gij mijn heil en hulp geweest.",
+          "tokens": [
+            { "text": "zijt","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "heil","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "hulp","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "weest.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Dank Vader, dank voor die genade,",
+          "display": "Dank Vader, dank voor die genade,",
+          "tokens": [
+            { "text": "Dank","syllabic": "single"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der,","syllabic": "end"},
+            { "text": "dank","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "na","syllabic": "middle"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "die ik als zondaar niet verdien;",
+          "display": "die ik als zondaar niet verdien;",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "als","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "daar","syllabic": "end"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "dien;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "sloegt Gij naar 't recht mijn zonden gade,",
+          "display": "sloegt Gij naar 't recht mijn zonden gade,",
+          "tokens": [
+            { "text": "sloegt","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "naar 't","syllabic": "single"},
+            { "text": "recht","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "ga","syllabic": "begin"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "waar zou ik uwe toorn ontvlien?",
+          "display": "waar zou ik uwe toorn ontvlien?",
+          "tokens": [
+            { "text": "waar","syllabic": "single"},
+            { "text": "zou","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "u","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "toorn","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "vlien?","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Maar ik behoef niet meer te vrezen:",
+          "display": "Maar ik behoef niet meer te vrezen:",
+          "tokens": [
+            { "text": "Maar","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "hoef","syllabic": "end"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "meer","syllabic": "single"},
+            { "text": "te","syllabic": "single"},
+            { "text": "vre","syllabic": "begin"},
+            { "text": "zen:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Gij spreekt mij vrij om Jezus' bloed;",
+          "display": "Gij spreekt mij vrij om Jezus' bloed;",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "spreekt","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "vrij","syllabic": "single"},
+            { "text": "om","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus'","syllabic": "end"},
+            { "text": "bloed;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "dit zal 't verslagen hart genezen,",
+          "display": "dit zal 't verslagen hart genezen,",
+          "tokens": [
+            { "text": "dit","syllabic": "single"},
+            { "text": "zal 't","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "sla","syllabic": "middle"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "hart","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "ne","syllabic": "middle"},
+            { "text": "zen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en vrede schenken aan 't gemoed.",
+          "display": "en vrede schenken aan 't gemoed.",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "vre","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "schen","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "aan 't","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "moed.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Laat uwe hand mij nu ook dekken,",
+          "display": "Laat uwe hand mij nu ook dekken,",
+          "tokens": [
+            { "text": "Laat","syllabic": "single"},
+            { "text": "u","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "hand","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "nu","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "dek","syllabic": "begin"},
+            { "text": "ken,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "'k verlaat m' op U, ook in de nacht.",
+          "display": "'k verlaat m' op U, ook in de nacht.",
+          "tokens": [
+            { "text": "'k ver","syllabic": "begin"},
+            { "text": "laat","syllabic": "end"},
+            { "text": "m' op","syllabic": "single"},
+            { "text": "U,","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "nacht.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "U word', als Gij mij weer zult wekken,",
+          "display": "U word', als Gij mij weer zult wekken,",
+          "tokens": [
+            { "text": "U","syllabic": "single"},
+            { "text": "word',","syllabic": "single"},
+            { "text": "als","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "weer","syllabic": "single"},
+            { "text": "zult","syllabic": "single"},
+            { "text": "wek","syllabic": "begin"},
+            { "text": "ken,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "opnieuw mijn lofzang toegebracht.",
+          "display": "opnieuw mijn lofzang toegebracht.",
+          "tokens": [
+            { "text": "op","syllabic": "begin"},
+            { "text": "nieuw","syllabic": "end"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "lof","syllabic": "begin"},
+            { "text": "zang","syllabic": "end"},
+            { "text": "toe","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "bracht.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "En zo ik nooit weer mocht ontwaken,",
+          "display": "En zo ik nooit weer mocht ontwaken,",
+          "tokens": [
+            { "text": "En","syllabic": "single"},
+            { "text": "zo","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "nooit","syllabic": "single"},
+            { "text": "weer","syllabic": "single"},
+            { "text": "mocht","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "wa","syllabic": "middle"},
+            { "text": "ken,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "aan U beveel ik dan mijn geest,",
+          "display": "aan U beveel ik dan mijn geest,",
+          "tokens": [
+            { "text": "aan","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "veel","syllabic": "end"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "dan","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "geest,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "om voor uw troon die rust te smaken,",
+          "display": "om voor uw troon die rust te smaken,",
+          "tokens": [
+            { "text": "om","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "troon","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "rust","syllabic": "single"},
+            { "text": "te","syllabic": "single"},
+            { "text": "sma","syllabic": "begin"},
+            { "text": "ken,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "die hier mijn uitzicht is geweest.",
+          "display": "die hier mijn uitzicht is geweest.",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "hier","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "uit","syllabic": "begin"},
+            { "text": "zicht","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "weest.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Ik weet, aan wien ik mij vertrouwe,",
+          "display": "Ik weet, aan wien ik mij vertrouwe,",
+          "tokens": [
+            { "text": "Ik","syllabic": "single"},
+            { "text": "weet,","syllabic": "single"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "wien","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "trou","syllabic": "middle"},
+            { "text": "we,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "al wisselen ook dag en nacht.",
+          "display": "al wisselen ook dag en nacht.",
+          "tokens": [
+            { "text": "al","syllabic": "single"},
+            { "text": "wis","syllabic": "begin"},
+            { "text": "se","syllabic": "middle"},
+            { "text": "len","syllabic": "end"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "dag","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "nacht.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ik ken de rots waarop ik bouwe;",
+          "display": "Ik ken de rots waarop ik bouwe;",
+          "tokens": [
+            { "text": "Ik","syllabic": "single"},
+            { "text": "ken","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "rots","syllabic": "single"},
+            { "text": "waar","syllabic": "begin"},
+            { "text": "op","syllabic": "end"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "bou","syllabic": "begin"},
+            { "text": "we;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "hij faalt niet, die uw heil verwacht.",
+          "display": "hij faalt niet, die uw heil verwacht.",
+          "tokens": [
+            { "text": "hij","syllabic": "single"},
+            { "text": "faalt","syllabic": "single"},
+            { "text": "niet,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "heil","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "wacht.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Eens aan de avond van mijn leven",
+          "display": "Eens aan de avond van mijn leven",
+          "tokens": [
+            { "text": "Eens","syllabic": "single"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "vond","syllabic": "end"},
+            { "text": "van","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "breng ik, van zorg en strijden moe,",
+          "display": "breng ik, van zorg en strijden moe,",
+          "tokens": [
+            { "text": "breng","syllabic": "single"},
+            { "text": "ik,","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "zorg","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "strij","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "moe,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "voor elke dag, mij hier gegeven,",
+          "display": "voor elke dag, mij hier gegeven,",
+          "tokens": [
+            { "text": "voor","syllabic": "single"},
+            { "text": "el","syllabic": "begin"},
+            { "text": "ke","syllabic": "end"},
+            { "text": "dag,","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "hier","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "ven,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "U hoger, reiner loflied toe.",
+          "display": "U hoger, reiner loflied toe.",
+          "tokens": [
+            { "text": "U","syllabic": "single"},
+            { "text": "ho","syllabic": "begin"},
+            { "text": "ger,","syllabic": "end"},
+            { "text": "rei","syllabic": "begin"},
+            { "text": "ner","syllabic": "end"},
+            { "text": "lof","syllabic": "begin"},
+            { "text": "lied","syllabic": "end"},
+            { "text": "toe.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Avondzang. Tekst: Herman Adriaan Bruining (1738-1811). Melodie: Halle 1704, Die Tugend wird durchs Kreuz geübet. Hervormde Bundel 1938 nr. 280."
+}

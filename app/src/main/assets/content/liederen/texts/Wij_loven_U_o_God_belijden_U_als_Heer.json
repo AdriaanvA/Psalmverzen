@@ -1,0 +1,713 @@
+{
+  "book": "liederen",
+  "number": 21,
+  "title": "Wij loven U, o God, belijden U als Heer",
+  "melodyFile": "content/melodies/Psalm089.json",
+  "disabled": false,
+  "keepRhythm": false,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Wij loven U, o God, belijden U als Heer.",
+          "display": "Wij loven U, o God, belijden U als Heer.",
+          "tokens": [
+            { "text": "Wij","syllabic": "single"},
+            { "text": "lo","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "U,","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "lij","syllabic": "middle"},
+            { "text": "den","syllabic": "end"},
+            { "text": "U","syllabic": "single"},
+            { "text": "als","syllabic": "single"},
+            { "text": "Heer.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Eeuwige Vader, U geeft heel de wereld eer.",
+          "display": "Eeuwige Vader, U geeft heel de wereld eer.",
+          "tokens": [
+            { "text": "Eeu","syllabic": "begin"},
+            { "text": "wi","syllabic": "middle"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der,","syllabic": "end"},
+            { "text": "U","syllabic": "single"},
+            { "text": "geeft","syllabic": "single"},
+            { "text": "heel","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "reld","syllabic": "end"},
+            { "text": "eer.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "U zingen alle heem'len, serafs, machten, tronen,",
+          "display": "U zingen alle heem'len, serafs, machten, tronen,",
+          "tokens": [
+            { "text": "U","syllabic": "single"},
+            { "text": "zin","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "le","syllabic": "end"},
+            { "text": "heem'","syllabic": "begin"},
+            { "text": "len,","syllabic": "end"},
+            { "text": "se","syllabic": "begin"},
+            { "text": "rafs,","syllabic": "end"},
+            { "text": "mach","syllabic": "begin"},
+            { "text": "ten,","syllabic": "end"},
+            { "text": "tro","syllabic": "begin"},
+            { "text": "nen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "onafgebroken rijst hun lied op hoge tonen:",
+          "display": "onafgebroken rijst hun lied op hoge tonen:",
+          "tokens": [
+            { "text": "on","syllabic": "begin"},
+            { "text": "af","syllabic": "middle"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "bro","syllabic": "middle"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "rijst","syllabic": "single"},
+            { "text": "hun","syllabic": "single"},
+            { "text": "lied","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "ho","syllabic": "begin"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "to","syllabic": "begin"},
+            { "text": "nen:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Gij, driemaal heilig zijt Gij, God der legerscharen,",
+          "display": "Gij, driemaal heilig zijt Gij, God der legerscharen,",
+          "tokens": [
+            { "text": "Gij,","syllabic": "single"},
+            { "text": "drie","syllabic": "begin"},
+            { "text": "maal","syllabic": "end"},
+            { "text": "hei","syllabic": "begin"},
+            { "text": "lig","syllabic": "end"},
+            { "text": "zijt","syllabic": "single"},
+            { "text": "Gij,","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "der","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ger","syllabic": "middle"},
+            { "text": "scha","syllabic": "middle"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "wiens grootheid aard' en hemel heerlijk openbaren!",
+          "display": "wiens grootheid aard' en hemel heerlijk openbaren!",
+          "tokens": [
+            { "text": "wiens","syllabic": "single"},
+            { "text": "groot","syllabic": "begin"},
+            { "text": "heid","syllabic": "end"},
+            { "text": "aard'","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "he","syllabic": "begin"},
+            { "text": "mel","syllabic": "end"},
+            { "text": "heer","syllabic": "begin"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "pen","syllabic": "middle"},
+            { "text": "ba","syllabic": "middle"},
+            { "text": "ren!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "U looft d' apostelschaar in heerlijkheid, o Heer,",
+          "display": "U looft d' apostelschaar in heerlijkheid, o Heer,",
+          "tokens": [
+            { "text": "U","syllabic": "single"},
+            { "text": "looft","syllabic": "single"},
+            { "text": "d' a","syllabic": "begin"},
+            { "text": "pos","syllabic": "middle"},
+            { "text": "tel","syllabic": "middle"},
+            { "text": "schaar","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "heer","syllabic": "begin"},
+            { "text": "lijk","syllabic": "middle"},
+            { "text": "heid,","syllabic": "end"},
+            { "text": "o","syllabic": "single"},
+            { "text": "Heer,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "profeten, martelaars vermelden daar uw eer.",
+          "display": "profeten, martelaars vermelden daar uw eer.",
+          "tokens": [
+            { "text": "pro","syllabic": "begin"},
+            { "text": "fe","syllabic": "middle"},
+            { "text": "ten,","syllabic": "end"},
+            { "text": "mar","syllabic": "begin"},
+            { "text": "te","syllabic": "middle"},
+            { "text": "laars","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "mel","syllabic": "middle"},
+            { "text": "den","syllabic": "end"},
+            { "text": "daar","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "eer.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Door heel uw kerk wordt steeds, daar boven, hier beneden,",
+          "display": "Door heel uw kerk wordt steeds, daar boven, hier beneden,",
+          "tokens": [
+            { "text": "Door","syllabic": "single"},
+            { "text": "heel","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "kerk","syllabic": "single"},
+            { "text": "wordt","syllabic": "single"},
+            { "text": "steeds,","syllabic": "single"},
+            { "text": "daar","syllabic": "single"},
+            { "text": "bo","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"},
+            { "text": "hier","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "ne","syllabic": "middle"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "in strijd en zegepraal, uw grote naam beleden.",
+          "display": "in strijd en zegepraal, uw grote naam beleden.",
+          "tokens": [
+            { "text": "in","syllabic": "single"},
+            { "text": "strijd","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "ze","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "praal,","syllabic": "end"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "gro","syllabic": "begin"},
+            { "text": "te","syllabic": "end"},
+            { "text": "naam","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "den.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Zij looft, o Vader, U, oneindig in vermogen,",
+          "display": "Zij looft, o Vader, U, oneindig in vermogen,",
+          "tokens": [
+            { "text": "Zij","syllabic": "single"},
+            { "text": "looft,","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der,","syllabic": "end"},
+            { "text": "U,","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ein","syllabic": "middle"},
+            { "text": "dig","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "mo","syllabic": "middle"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "onpeilbaar in verstand, onmeetbaar in meedogen!",
+          "display": "onpeilbaar in verstand, onmeetbaar in meedogen!",
+          "tokens": [
+            { "text": "on","syllabic": "begin"},
+            { "text": "peil","syllabic": "middle"},
+            { "text": "baar","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "stand,","syllabic": "end"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "meet","syllabic": "middle"},
+            { "text": "baar","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mee","syllabic": "begin"},
+            { "text": "do","syllabic": "middle"},
+            { "text": "gen!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "U, Vader, U zij lof op een verhoogde toon!",
+          "display": "U, Vader, U zij lof op een verhoogde toon!",
+          "tokens": [
+            { "text": "U,","syllabic": "single"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der,","syllabic": "end"},
+            { "text": "U","syllabic": "single"},
+            { "text": "zij","syllabic": "single"},
+            { "text": "lof","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "een","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "hoog","syllabic": "middle"},
+            { "text": "de","syllabic": "end"},
+            { "text": "toon!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Lof en aanbidding zij uw eengeboren Zoon.",
+          "display": "Lof en aanbidding zij uw eengeboren Zoon.",
+          "tokens": [
+            { "text": "Lof","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "aan","syllabic": "begin"},
+            { "text": "bid","syllabic": "middle"},
+            { "text": "ding","syllabic": "end"},
+            { "text": "zij","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "een","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "bo","syllabic": "middle"},
+            { "text": "ren","syllabic": "end"},
+            { "text": "Zoon.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Lof zij uw Geest, die ons ten Trooster is gegeven,",
+          "display": "Lof zij uw Geest, die ons ten Trooster is gegeven,",
+          "tokens": [
+            { "text": "Lof","syllabic": "single"},
+            { "text": "zij","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "Geest,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "ten","syllabic": "single"},
+            { "text": "Troos","syllabic": "begin"},
+            { "text": "ter","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "ven,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "ons in de waarheid leidt, de weg van eeuwig leven.",
+          "display": "ons in de waarheid leidt, de weg van eeuwig leven.",
+          "tokens": [
+            { "text": "ons","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "waar","syllabic": "begin"},
+            { "text": "heid","syllabic": "end"},
+            { "text": "leidt,","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "weg","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "U looft uw kerk alom, waar Gij die ook vergaarde;",
+          "display": "U looft uw kerk alom, waar Gij die ook vergaarde;",
+          "tokens": [
+            { "text": "U","syllabic": "single"},
+            { "text": "looft","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "kerk","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "lom,","syllabic": "end"},
+            { "text": "waar","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "gaar","syllabic": "middle"},
+            { "text": "de;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "U looft wat loven kan, in hemel en op aarde!",
+          "display": "U looft wat loven kan, in hemel en op aarde!",
+          "tokens": [
+            { "text": "U","syllabic": "single"},
+            { "text": "looft","syllabic": "single"},
+            { "text": "wat","syllabic": "single"},
+            { "text": "lo","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "kan,","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "he","syllabic": "begin"},
+            { "text": "mel","syllabic": "end"},
+            { "text": "en","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "aar","syllabic": "begin"},
+            { "text": "de!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "U, Christus, onze Heer, bekleed met majesteit,",
+          "display": "U, Christus, onze Heer, bekleed met majesteit,",
+          "tokens": [
+            { "text": "U,","syllabic": "single"},
+            { "text": "Chris","syllabic": "begin"},
+            { "text": "tus,","syllabic": "end"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ze","syllabic": "end"},
+            { "text": "Heer,","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "kleed","syllabic": "end"},
+            { "text": "met","syllabic": "single"},
+            { "text": "ma","syllabic": "begin"},
+            { "text": "jes","syllabic": "middle"},
+            { "text": "teit,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "des Vaders een'ge Zoon, zij lof in eeuwigheid!",
+          "display": "des Vaders een'ge Zoon, zij lof in eeuwigheid!",
+          "tokens": [
+            { "text": "des","syllabic": "single"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "ders","syllabic": "end"},
+            { "text": "een'","syllabic": "begin"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "Zoon,","syllabic": "single"},
+            { "text": "zij","syllabic": "single"},
+            { "text": "lof","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "middle"},
+            { "text": "heid!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "De mensheid lag in schuld en vloek voor God verloren:",
+          "display": "De mensheid lag in schuld en vloek voor God verloren:",
+          "tokens": [
+            { "text": "De","syllabic": "single"},
+            { "text": "mens","syllabic": "begin"},
+            { "text": "heid","syllabic": "end"},
+            { "text": "lag","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "schuld","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "vloek","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "lo","syllabic": "middle"},
+            { "text": "ren:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Gij hebt, de mens tot heil, de schoot der maagd verkoren.",
+          "display": "Gij hebt, de mens tot heil, de schoot der maagd verkoren.",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "hebt,","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "mens","syllabic": "single"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "heil,","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "schoot","syllabic": "single"},
+            { "text": "der","syllabic": "single"},
+            { "text": "maagd","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "ko","syllabic": "middle"},
+            { "text": "ren.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Gij hebt aan 't kruis voor ons de dood zijn macht ontnomen",
+          "display": "Gij hebt aan 't kruis voor ons de dood zijn macht ontnomen",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "hebt","syllabic": "single"},
+            { "text": "aan 't","syllabic": "single"},
+            { "text": "kruis","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "dood","syllabic": "single"},
+            { "text": "zijn","syllabic": "single"},
+            { "text": "macht","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "no","syllabic": "middle"},
+            { "text": "men","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en ons de weg gebaand om tot Gods rijk te komen.",
+          "display": "en ons de weg gebaand om tot Gods rijk te komen.",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "weg","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "baand","syllabic": "end"},
+            { "text": "om","syllabic": "single"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "Gods","syllabic": "single"},
+            { "text": "rijk","syllabic": "single"},
+            { "text": "te","syllabic": "single"},
+            { "text": "ko","syllabic": "begin"},
+            { "text": "men.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Gij zit in heerlijkheid aan 's Vaders rechterhand,",
+          "display": "Gij zit in heerlijkheid aan 's Vaders rechterhand,",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "zit","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "heer","syllabic": "begin"},
+            { "text": "lijk","syllabic": "middle"},
+            { "text": "heid","syllabic": "end"},
+            { "text": "aan 's","syllabic": "single"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "ders","syllabic": "end"},
+            { "text": "rech","syllabic": "begin"},
+            { "text": "ter","syllabic": "middle"},
+            { "text": "hand,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "tot Gij als Rechter eens de laatste vierschaar spant.",
+          "display": "tot Gij als Rechter eens de laatste vierschaar spant.",
+          "tokens": [
+            { "text": "tot","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "als","syllabic": "single"},
+            { "text": "Rech","syllabic": "begin"},
+            { "text": "ter","syllabic": "end"},
+            { "text": "eens","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "laat","syllabic": "begin"},
+            { "text": "ste","syllabic": "end"},
+            { "text": "vier","syllabic": "begin"},
+            { "text": "schaar","syllabic": "end"},
+            { "text": "spant.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Laat nimmer in de nood uw bijstand ons ontberen,",
+          "display": "Laat nimmer in de nood uw bijstand ons ontberen,",
+          "tokens": [
+            { "text": "Laat","syllabic": "single"},
+            { "text": "nim","syllabic": "begin"},
+            { "text": "mer","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "nood","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "bij","syllabic": "begin"},
+            { "text": "stand","syllabic": "end"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "be","syllabic": "middle"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Gij kocht ons met uw bloed, blijf, Heiland, ons regeren,",
+          "display": "Gij kocht ons met uw bloed, blijf, Heiland, ons regeren,",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "kocht","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "bloed,","syllabic": "single"},
+            { "text": "blijf,","syllabic": "single"},
+            { "text": "Hei","syllabic": "begin"},
+            { "text": "land,","syllabic": "end"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "wil door uw koningsmacht uw erfdeel trouw bewaren,",
+          "display": "wil door uw koningsmacht uw erfdeel trouw bewaren,",
+          "tokens": [
+            { "text": "wil","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "ko","syllabic": "begin"},
+            { "text": "nings","syllabic": "middle"},
+            { "text": "macht","syllabic": "end"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "erf","syllabic": "begin"},
+            { "text": "deel","syllabic": "end"},
+            { "text": "trouw","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "wa","syllabic": "middle"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en met uw heilig volk ons voor uw troon vergaren.",
+          "display": "en met uw heilig volk ons voor uw troon vergaren.",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "hei","syllabic": "begin"},
+            { "text": "lig","syllabic": "end"},
+            { "text": "volk","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "troon","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "ga","syllabic": "middle"},
+            { "text": "ren.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "raw": "Wij zegenen, o Heer, uw goedheid al den dag!",
+          "display": "Wij zegenen, o Heer, uw goedheid al den dag!",
+          "tokens": [
+            { "text": "Wij","syllabic": "single"},
+            { "text": "ze","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "nen,","syllabic": "end"},
+            { "text": "o","syllabic": "single"},
+            { "text": "Heer,","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "goed","syllabic": "begin"},
+            { "text": "heid","syllabic": "end"},
+            { "text": "al","syllabic": "single"},
+            { "text": "den","syllabic": "single"},
+            { "text": "dag!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Geef dat eeuw in eeuw uit, ons lied U loven mag,",
+          "display": "Geef dat eeuw in eeuw uit, ons lied U loven mag,",
+          "tokens": [
+            { "text": "Geef","syllabic": "single"},
+            { "text": "dat","syllabic": "single"},
+            { "text": "eeuw","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "eeuw","syllabic": "single"},
+            { "text": "uit,","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "lied","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "lo","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "mag,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "geef, dat wij bij uw komst onstraf'lijk wezen mogen:",
+          "display": "geef, dat wij bij uw komst onstraf'lijk wezen mogen:",
+          "tokens": [
+            { "text": "geef,","syllabic": "single"},
+            { "text": "dat","syllabic": "single"},
+            { "text": "wij","syllabic": "single"},
+            { "text": "bij","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "komst","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "straf'","syllabic": "middle"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "mo","syllabic": "begin"},
+            { "text": "gen:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "ontferm, ontferm U, Heer, toon ons uw mededogen!",
+          "display": "ontferm, ontferm U, Heer, toon ons uw mededogen!",
+          "tokens": [
+            { "text": "ont","syllabic": "begin"},
+            { "text": "ferm,","syllabic": "end"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "ferm","syllabic": "end"},
+            { "text": "U,","syllabic": "single"},
+            { "text": "Heer,","syllabic": "single"},
+            { "text": "toon","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "me","syllabic": "begin"},
+            { "text": "de","syllabic": "middle"},
+            { "text": "do","syllabic": "middle"},
+            { "text": "gen!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Op U steunt onze hoop, o God van ons vertrouwen:",
+          "display": "Op U steunt onze hoop, o God van ons vertrouwen:",
+          "tokens": [
+            { "text": "Op","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "steunt","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ze","syllabic": "end"},
+            { "text": "hoop,","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "trou","syllabic": "middle"},
+            { "text": "wen:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "zij worden nooit beschaamd, die op uw goedheid bouwen.",
+          "display": "zij worden nooit beschaamd, die op uw goedheid bouwen.",
+          "tokens": [
+            { "text": "zij","syllabic": "single"},
+            { "text": "wor","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "nooit","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "schaamd,","syllabic": "end"},
+            { "text": "die","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "goed","syllabic": "begin"},
+            { "text": "heid","syllabic": "end"},
+            { "text": "bou","syllabic": "begin"},
+            { "text": "wen.","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: Ahasverus van den Berg (1733-1807), berijming van het Te Deum. Melodie: Psalm 89 (Genève 1562)."
+}

@@ -1,0 +1,350 @@
+{
+  "book": "liederen",
+  "number": 23,
+  "title": "'t Oog omhoog, het hart naar boven",
+  "melodyFile": "content/melodies/Psalm042.json",
+  "disabled": false,
+  "keepRhythm": false,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "'t Oog omhoog, het hart naar boven,",
+          "display": "'t Oog omhoog, het hart naar boven,",
+          "tokens": [
+            { "text": "'t Oog","syllabic": "single"},
+            { "text": "om","syllabic": "begin"},
+            { "text": "hoog,","syllabic": "end"},
+            { "text": "het","syllabic": "single"},
+            { "text": "hart","syllabic": "single"},
+            { "text": "naar","syllabic": "single"},
+            { "text": "bo","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "hier beneden is het niet!",
+          "display": "hier beneden is het niet!",
+          "tokens": [
+            { "text": "hier","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "ne","syllabic": "middle"},
+            { "text": "den","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "niet!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "'t Ware leven, lieven, loven",
+          "display": "'t Ware leven, lieven, loven",
+          "tokens": [
+            { "text": "'t Wa","syllabic": "begin"},
+            { "text": "re","syllabic": "end"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"},
+            { "text": "lie","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"},
+            { "text": "lo","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "is maar, waar men Jezus ziet.",
+          "display": "is maar, waar men Jezus ziet.",
+          "tokens": [
+            { "text": "is","syllabic": "single"},
+            { "text": "maar,","syllabic": "single"},
+            { "text": "waar","syllabic": "single"},
+            { "text": "men","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus","syllabic": "end"},
+            { "text": "ziet.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Wat men hoort of ziet op aard'",
+          "display": "Wat men hoort of ziet op aard'",
+          "tokens": [
+            { "text": "Wat","syllabic": "single"},
+            { "text": "men","syllabic": "single"},
+            { "text": "hoort","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "ziet","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "aard'","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "is ons kost'lijk hart niet waard;",
+          "display": "is ons kost'lijk hart niet waard;",
+          "tokens": [
+            { "text": "is","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "kost'","syllabic": "begin"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "hart","syllabic": "single"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "waard;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "wil men leven, lieven, loven:",
+          "display": "wil men leven, lieven, loven:",
+          "tokens": [
+            { "text": "wil","syllabic": "single"},
+            { "text": "men","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"},
+            { "text": "lie","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"},
+            { "text": "lo","syllabic": "begin"},
+            { "text": "ven:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "'t oog omhoog, het hart naar boven!",
+          "display": "'t oog omhoog, het hart naar boven!",
+          "tokens": [
+            { "text": "'t oog","syllabic": "single"},
+            { "text": "om","syllabic": "begin"},
+            { "text": "hoog,","syllabic": "end"},
+            { "text": "het","syllabic": "single"},
+            { "text": "hart","syllabic": "single"},
+            { "text": "naar","syllabic": "single"},
+            { "text": "bo","syllabic": "begin"},
+            { "text": "ven!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Jezus, bron dier hemelvreugde,",
+          "display": "Jezus, bron dier hemelvreugde,",
+          "tokens": [
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus,","syllabic": "end"},
+            { "text": "bron","syllabic": "single"},
+            { "text": "dier","syllabic": "single"},
+            { "text": "he","syllabic": "begin"},
+            { "text": "mel","syllabic": "middle"},
+            { "text": "vreug","syllabic": "middle"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "die ons hart eens smaken zal,",
+          "display": "die ons hart eens smaken zal,",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "hart","syllabic": "single"},
+            { "text": "eens","syllabic": "single"},
+            { "text": "sma","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "zal,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "wat ons ooit op aard' verheugde,",
+          "display": "wat ons ooit op aard' verheugde,",
+          "tokens": [
+            { "text": "wat","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "ooit","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "aard'","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "heug","syllabic": "middle"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Gij verheugt ons boven al;",
+          "display": "Gij verheugt ons boven al;",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "heugt","syllabic": "end"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "bo","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "al;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "daar Gij ons reeds hier bereidt",
+          "display": "daar Gij ons reeds hier bereidt",
+          "tokens": [
+            { "text": "daar","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "reeds","syllabic": "single"},
+            { "text": "hier","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "reidt","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "voor des hemels heerlijkheid,",
+          "display": "voor des hemels heerlijkheid,",
+          "tokens": [
+            { "text": "voor","syllabic": "single"},
+            { "text": "des","syllabic": "single"},
+            { "text": "he","syllabic": "begin"},
+            { "text": "mels","syllabic": "end"},
+            { "text": "heer","syllabic": "begin"},
+            { "text": "lijk","syllabic": "middle"},
+            { "text": "heid,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "waar w' U eeuwig lieven, loven:",
+          "display": "waar w' U eeuwig lieven, loven:",
+          "tokens": [
+            { "text": "waar","syllabic": "single"},
+            { "text": "w' U","syllabic": "single"},
+            { "text": "eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "lie","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"},
+            { "text": "lo","syllabic": "begin"},
+            { "text": "ven:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Jezus, trek ons hart naar boven!",
+          "display": "Jezus, trek ons hart naar boven!",
+          "tokens": [
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus,","syllabic": "end"},
+            { "text": "trek","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "hart","syllabic": "single"},
+            { "text": "naar","syllabic": "single"},
+            { "text": "bo","syllabic": "begin"},
+            { "text": "ven!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Och, dat aller mensen tongen,",
+          "display": "Och, dat aller mensen tongen,",
+          "tokens": [
+            { "text": "Och,","syllabic": "single"},
+            { "text": "dat","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "ler","syllabic": "end"},
+            { "text": "men","syllabic": "begin"},
+            { "text": "sen","syllabic": "end"},
+            { "text": "ton","syllabic": "begin"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "aller eng'len zang, o Heer,",
+          "display": "aller eng'len zang, o Heer,",
+          "tokens": [
+            { "text": "al","syllabic": "begin"},
+            { "text": "ler","syllabic": "end"},
+            { "text": "eng'","syllabic": "begin"},
+            { "text": "len","syllabic": "end"},
+            { "text": "zang,","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "Heer,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "samenstemden, samen zongen",
+          "display": "samenstemden, samen zongen",
+          "tokens": [
+            { "text": "sa","syllabic": "begin"},
+            { "text": "men","syllabic": "middle"},
+            { "text": "stem","syllabic": "middle"},
+            { "text": "den,","syllabic": "end"},
+            { "text": "sa","syllabic": "begin"},
+            { "text": "men","syllabic": "end"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "eeuwig tot uw lof en eer!",
+          "display": "eeuwig tot uw lof en eer!",
+          "tokens": [
+            { "text": "eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "lof","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "eer!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Zonder einde geeft uw lof,",
+          "display": "Zonder einde geeft uw lof,",
+          "tokens": [
+            { "text": "Zon","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "ein","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "geeft","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "lof,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Jezus, ons de rijkste stof!",
+          "display": "Jezus, ons de rijkste stof!",
+          "tokens": [
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus,","syllabic": "end"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "rijk","syllabic": "begin"},
+            { "text": "ste","syllabic": "end"},
+            { "text": "stof!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Trek tot U ons hart naar boven,",
+          "display": "Trek tot U ons hart naar boven,",
+          "tokens": [
+            { "text": "Trek","syllabic": "single"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "hart","syllabic": "single"},
+            { "text": "naar","syllabic": "single"},
+            { "text": "bo","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "dat w' U eeuwig lieven, loven.",
+          "display": "dat w' U eeuwig lieven, loven.",
+          "tokens": [
+            { "text": "dat","syllabic": "single"},
+            { "text": "w' U","syllabic": "single"},
+            { "text": "eeuw","syllabic": "begin"},
+            { "text": "ig","syllabic": "end"},
+            { "text": "lie","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"},
+            { "text": "lo","syllabic": "begin"},
+            { "text": "ven.","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: Jodocus van Lodenstein (1620-1677), Hervormde Bundel 1938 nr. 75. Melodie: Geneefse Psalm 42."
+}

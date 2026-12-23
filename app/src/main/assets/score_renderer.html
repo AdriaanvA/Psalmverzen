@@ -22,9 +22,15 @@
         #main {
             display: flex;
             flex-direction: column;
-            min-height: 100vh;
+            /* Onderste knoppen onderaan het zichtbare deel, in beide weergaven. */
+            min-height: calc(100vh - var(--main-top, 0px));
             box-sizing: border-box;
         }
+        /* Afstand van #main tot de schermrand in rustpositie (normaal: onder de bovenbalk). */
+        html { --main-top: calc(var(--rest-normal, 0px) - var(--rest-full, 0px)); }
+        html.fullscreen { --main-top: 0px; }
+        /* Houdt de documenthoogte gelijk, zodat al vanuit normale weergave naar de volledig-schermpositie gescrold kan worden. */
+        #verse-section { padding-bottom: var(--main-top, 0px); }
         #controls-bottom {
             margin-top: auto;
         }
@@ -125,6 +131,9 @@
         .pdf-export #controls-top, .pdf-export #controls-bottom, .pdf-export #verse-section {
             display: none !important;
         }
+        .pdf-export #score {
+            margin-top: 0 !important;
+        }
         @media print {
             @page {
                 size: A4 portrait;
@@ -142,6 +151,7 @@
             }
             #score {
                 width: 100% !important;
+                margin-top: 0 !important;
             }
         }
     </style>
@@ -149,7 +159,6 @@
 <body>
     <div id="root">
         <div id="controls-top"></div>
-        <div id="topInsetSpacer" style="height: 0"></div>
         <div id="main">
             <svg id="score" xmlns="http://www.w3.org/2000/svg"></svg>
             <div id="controls-bottom"></div>
@@ -308,33 +317,25 @@
         document.documentElement.style.setProperty("--playback-highlight", safe);
     }
 
-    // Scrolt voorbij de bovenste knoppen (Tekstgrootte/Notenbalk/Toonsoort) zodat de balk/tekst
-    // bovenaan het scherm staan. Meet de echte rand (bounding rect), dus onafhankelijk van
-    // de eventuele #topInsetSpacer in fullscreen-overlaymodus.
+    // Rustpositie van het blad. Normaal begint het blad direct onder de bovenbalk. In volledig
+    // scherm staat de bovenste notenbalk net onder de camera; de cameraband erboven is leeg
+    // (marge boven het blad), zodat er geen knoppen doorheen schemeren. Android verschuift bij
+    // het wisselen alleen het verschil, in hetzelfde frame als het verbergen van de bovenbalk.
+    var STAFF_CAMERA_GAP = 2;
     function scrollScoreIntoView() {
-        var top = document.getElementById("controls-top");
-        if (!top) return;
-        var target = top.getBoundingClientRect().bottom + (window.scrollY || window.pageYOffset || 0);
-        window.scrollTo(0, target);
-    }
-
-    // Fullscreen-overlaymodus: een lege #topInsetSpacer tussen de knoppen en de balk krijgt
-    // dezelfde hoogte als de statusbalk. Na het scrollen (zie scrollScoreIntoView) staat die
-    // spacer bovenaan het scherm, zichtbaar onder de doorzichtige statusbalk, terwijl de balk/tekst
-    // daaronder op dezelfde plek blijven staan als buiten fullscreen. #controls-top krijgt dezelfde
-    // bovenruimte, zodat de Tekstgrootte/Notenbalk/Toonsoort-knoppen ook bruikbaar blijven wanneer
-    // je verder terugscrolt (helemaal naar boven) en ze anders onder de statusbalk zouden vallen.
-    // Het wijzigen van de WebView-hoogte aan de Android-kant kan de scrollpositie resetten, dus
-    // herstellen we die na de layout.
-    function setTopInsetPx(cssPx) {
-        var px = (cssPx > 0 ? cssPx : 0) + "px";
-        var spacer = document.getElementById("topInsetSpacer");
-        if (spacer) spacer.style.height = px;
-        var top = document.getElementById("controls-top");
-        if (top) top.style.paddingTop = px;
-        window.requestAnimationFrame(function() {
-            window.requestAnimationFrame(scrollScoreIntoView);
-        });
+        var insets = safeCall(function() { return JSON.parse(Android.getTopInsets()); }, [0, 0, false]);
+        var html = document.documentElement;
+        var svg = document.getElementById("score");
+        var staffOffset = window.__firstStaffTop != null ? window.__firstStaffTop : 0;
+        var cameraBand = Math.max(0, insets[1] + STAFF_CAMERA_GAP - staffOffset);
+        document.getElementById("controls-top").style.paddingTop = insets[0] + "px";
+        svg.style.marginTop = cameraBand + "px";
+        html.style.setProperty("--rest-normal", insets[0] + "px");
+        html.style.setProperty("--rest-full", cameraBand + "px");
+        html.classList.toggle("fullscreen", insets[2] === true);
+        var scoreTop = svg.getBoundingClientRect().top + window.scrollY;
+        safeCall(function() { Android.setFullscreenShift(insets[0] - cameraBand); }, null);
+        window.scrollTo(0, scoreTop - (insets[2] === true ? cameraBand : insets[0]));
     }
 
     // Rusten: standaard aan het EIND van de vorige regel (niet vóór een zin). Wanneer
@@ -388,7 +389,7 @@
             for (var j = 0; j < slots.length; j++) {
                 var notes = slots[j].notes || [];
                 for (var k = 0; k < notes.length; k++) {
-                    if (notes[k].type === "eighth") {
+                    if (isBeamable(notes[k].type)) {
                         return true;
                     }
                 }
@@ -541,28 +542,10 @@
 
     function renderScoreInternal(scrollToScore) {
         var previousScroll = window.scrollY || window.pageYOffset || 0;
+        window.__firstStaffTop = null;
         var svg = document.getElementById("score");
         while (svg.firstChild) {
             svg.removeChild(svg.firstChild);
-        }
-
-        // Dubbeltik op notenbalk, tekst of witte ruimte eronder = volledig scherm aan/uit.
-        // Uitgesloten: de navigatieknoppen in controls-bottom.
-        if (!window.__dtapAttached) {
-            window.__dtapAttached = true;
-            var lastTouchEnd = 0;
-            var main = document.getElementById("main");
-            main.addEventListener("touchend", function(ev) {
-                if (ev.target.closest && ev.target.closest("#controls-bottom")) return;
-                var now = Date.now();
-                if (lastTouchEnd && (now - lastTouchEnd) < 350) {
-                    ev.preventDefault();
-                    lastTouchEnd = 0;
-                    try { Android.toggleFullscreen(); } catch (e) {}
-                } else {
-                    lastTouchEnd = now;
-                }
-            }, { passive: false });
         }
 
         var model;
@@ -802,6 +785,7 @@
             rowBounds.push({ top: rowTop, bottom: y });
         }
         var totalHeight = y + 4;
+        window.__firstStaffTop = staffTops.length ? staffTops[0] : null;
 
         var verseRanges = [];
         var activeStart = null;
@@ -998,6 +982,10 @@
             var italic = isQuarterSlot(slot);
             var textW = slot.text ? measureText(slot.text, italic, metrics.font) : 0;
             var noteCount = (slot.notes || []).length;
+            // renderLine zet per melisma-vervolgnoot een streepje achter de lettergreep.
+            if (slot.text && noteCount > 1) {
+                textW += (noteCount - 1) * measureText("\u2009\u2013\u2009", false, metrics.font);
+            }
             var noteSpan = noteCount > 1 ? (noteCount - 1) * NOTE_STEP + S * 1.5 : S * 1.5;
             // Rust = smal, zodat hij weinig horizontale ruimte inneemt (meer plek voor tekst).
             var slotW = isRest ? (S * 0.85) : Math.max(textW, noteSpan, metrics.minSlot);
@@ -1174,16 +1162,20 @@
 
     // Stokken en balken. Opeenvolgende achtste noten (zonder rust ertussen)
     // worden 'gebonden' met een gezamenlijke balk; losse achtsten krijgen een vlag.
+    function isBeamable(type) {
+        return type === "eighth" || type === "16th";
+    }
+
     function drawStemsAndBeams(svg, lineNotes) {
         var i = 0;
         while (i < lineNotes.length) {
             var n = lineNotes[i];
             if (n.rest || !n.note) { i++; continue; }
-            if (n.note.type === "eighth") {
+            if (isBeamable(n.note.type)) {
                 var j = i;
                 while (j + 1 < lineNotes.length &&
                        lineNotes[j + 1].note && !lineNotes[j + 1].rest &&
-                       lineNotes[j + 1].note.type === "eighth") {
+                       isBeamable(lineNotes[j + 1].note.type)) {
                     j++;
                 }
                 if (j > i) {
@@ -1191,7 +1183,7 @@
                     i = j + 1;
                     continue;
                 }
-                drawSingleStem(svg, n, true);
+                drawSingleStem(svg, n, n.note.type === "16th" ? 2 : 1);
                 i++;
                 continue;
             }
@@ -1212,15 +1204,17 @@
             "class": "playback-note",
             "data-playback-id": n.playbackId || ""
         }));
-        // Vlag bij losse achtste noten (rechts van de stok, krult naar de kop toe)
-        if (withFlag) {
+        // Vlag(gen) bij losse achtste/zestiende noten (rechts van de stok, krult naar de kop toe)
+        var flags = withFlag === true ? 1 : (withFlag || 0);
+        for (var f = 0; f < flags; f++) {
             var d = stemUp ? 1 : -1;
+            var fy = stemY2 + d * f * S * 0.9;
             svg.appendChild(el("path", {
-                d: "M " + stemX + " " + stemY2 +
-                   " Q " + (stemX + S * 1.5) + " " + (stemY2 + d * S * 0.8) + " " +
-                           (stemX + S * 0.6) + " " + (stemY2 + d * S * 2.1) +
-                   " Q " + (stemX + S * 1.0) + " " + (stemY2 + d * S * 0.9) + " " +
-                           stemX + " " + (stemY2 + d * S * 0.7) + " Z",
+                d: "M " + stemX + " " + fy +
+                   " Q " + (stemX + S * 1.5) + " " + (fy + d * S * 0.8) + " " +
+                           (stemX + S * 0.6) + " " + (fy + d * S * 2.1) +
+                   " Q " + (stemX + S * 1.0) + " " + (fy + d * S * 0.9) + " " +
+                           stemX + " " + (fy + d * S * 0.7) + " Z",
                 fill: "#16110a",
                 "class": "playback-note-filled",
                 "data-playback-id": n.playbackId || ""
@@ -1263,6 +1257,40 @@
             height: beamThick,
             fill: "#16110a"
         }));
+        // Tweede balk voor zestienden: doorlopend naar een zestiende buur, anders een stompje.
+        var beam2Y = beamY + (stemUp ? 1 : -1) * S * 0.9;
+        for (k = a; k <= b; k++) {
+            if (lineNotes[k].note.type !== "16th") continue;
+            var x0 = xs[k - a];
+            var x1;
+            if (k < b && lineNotes[k + 1].note.type === "16th") {
+                x1 = xs[k - a + 1];
+            } else if (k > a && lineNotes[k - 1].note.type === "16th") {
+                continue;
+            } else {
+                x1 = k === b ? x0 - S * 1.2 : x0 + S * 1.2;
+            }
+            svg.appendChild(el("rect", {
+                x: Math.min(x0, x1),
+                y: beam2Y - beamThick / 2,
+                width: Math.abs(x1 - x0),
+                height: beamThick,
+                fill: "#16110a"
+            }));
+        }
+        if (lineNotes[a].note.triplet) {
+            var tripletText = el("text", {
+                x: (xLeft + xRight) / 2,
+                y: stemUp ? beamY - S * 0.9 : beamY + S * 2.1,
+                "text-anchor": "middle",
+                "font-size": S * 1.6,
+                "font-style": "italic",
+                "font-weight": "bold",
+                fill: "#16110a"
+            });
+            tripletText.textContent = "3";
+            svg.appendChild(tripletText);
+        }
     }
 
     function drawWordText(svg, syllables, cxMid, staffTopY, belowStaff, font) {
@@ -1393,6 +1421,13 @@
         return notes.length === 1 && notes[0].type === "quarter";
     }
 
+    function isFullscreenTapArea(x, y) {
+        var top = document.getElementById("controls-top").getBoundingClientRect();
+        var bottom = document.getElementById("controls-bottom").getBoundingClientRect();
+        return x >= 0 && x < window.innerWidth &&
+            y >= top.bottom + window.scrollY && y < bottom.top + window.scrollY;
+    }
+
     function renderControls() {
         var top = document.getElementById("controls-top");
         var bottom = document.getElementById("controls-bottom");
@@ -1409,6 +1444,12 @@
             function() { Android.adjustNoteScale(-0.1); },
             function() { Android.adjustNoteScale(0.1); });
         top.appendChild(notenRow);
+        var tuneLabel = safeCall(function() { return Android.getTuneLabel(); }, "");
+        if (tuneLabel) {
+            top.appendChild(stepperRow("Melodie", tuneLabel,
+                function() { Android.stepTune(-1); },
+                function() { Android.stepTune(1); }));
+        }
         top.appendChild(stepperRow("Toonsoort", safeCall(function() { return Android.getTranspositionLabel(); }, ""),
             function() { Android.transposeBy(-1); },
             function() { Android.transposeBy(1); }));

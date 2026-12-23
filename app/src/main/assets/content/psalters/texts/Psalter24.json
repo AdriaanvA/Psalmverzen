@@ -1,0 +1,19 @@
+{
+  "book": "psalters",
+  "number": 24,
+  "title": "Tests of Christian Character",
+  "melodyFile": "content/psalters/melodies/Psalter024.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "Who, O Lord, with Thee abiding,", "display": "Who, O Lord, with Thee abiding,", "tokens": [{ "text": "Who,","syllabic": "single"}, { "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "Thee","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "bid","syllabic": "middle"}, { "text": "ing,","syllabic": "end"}] },
+        { "raw": "Thy house shall be Thy guest?", "display": "Thy house shall be Thy guest?", "tokens": [{ "text": "Thy","syllabic": "single"}, { "text": "house","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "guest?","syllabic": "single"}] },
+        { "raw": "Who, his feet to Zion turning,", "display": "Who, his feet to Zion turning,", "tokens": [{ "text": "Who,","syllabic": "single"}, { "text": "his","syllabic": "single"}, { "text": "feet","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "Zi","syllabic": "begin"}, { "text": "on","syllabic": "end"}, { "text": "turn","syllabic": "begin"}, { "text": "ing,","syllabic": "end"}] },
+        { "raw": "In Thy holy hill shall rest?", "display": "In Thy holy hill shall rest?", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "ho","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "hill","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "rest?","syllabic": "single"}] }
+      ]
+    }
+  ]
+}

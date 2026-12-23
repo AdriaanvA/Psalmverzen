@@ -1,0 +1,409 @@
+{
+  "book": "psalters",
+  "number": 14,
+  "title": "The Name of the Lord",
+  "melodyFile": "content/psalters/melodies/Psalter014.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "O Lord, our Lord, in all the earth",
+          "display": "O Lord, our Lord, in all the earth",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "our","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "earth","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "How excellent Thy Name!",
+          "display": "How excellent Thy Name!",
+          "tokens": [
+            { "text": "How","syllabic": "single"},
+            { "text": "ex","syllabic": "begin"},
+            { "text": "cel","syllabic": "middle"},
+            { "text": "lent","syllabic": "end"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "Name!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Thy glory Thou hast spread afar",
+          "display": "Thy glory Thou hast spread afar",
+          "tokens": [
+            { "text": "Thy","syllabic": "single"},
+            { "text": "glo","syllabic": "begin"},
+            { "text": "ry","syllabic": "end"},
+            { "text": "Thou","syllabic": "single"},
+            { "text": "hast","syllabic": "single"},
+            { "text": "spread","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "far","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "In all the starry frame.",
+          "display": "In all the starry frame.",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "star","syllabic": "begin"},
+            { "text": "ry","syllabic": "end"},
+            { "text": "frame.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "From lips of children, Thou, O Lord,",
+          "display": "From lips of children, Thou, O Lord,",
+          "tokens": [
+            { "text": "From","syllabic": "single"},
+            { "text": "lips","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "chil","syllabic": "begin"},
+            { "text": "dren,","syllabic": "end"},
+            { "text": "Thou,","syllabic": "single"},
+            { "text": "O","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Hast mighty strength ordained,",
+          "display": "Hast mighty strength ordained,",
+          "tokens": [
+            { "text": "Hast","syllabic": "single"},
+            { "text": "might","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "strength","syllabic": "single"},
+            { "text": "or","syllabic": "begin"},
+            { "text": "dained,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "That adversaries should be stilled",
+          "display": "That adversaries should be stilled",
+          "tokens": [
+            { "text": "That","syllabic": "single"},
+            { "text": "ad","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "sar","syllabic": "middle"},
+            { "text": "ies","syllabic": "end"},
+            { "text": "should","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "stilled","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And vengeful foes restrained.",
+          "display": "And vengeful foes restrained.",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "venge","syllabic": "begin"},
+            { "text": "ful","syllabic": "end"},
+            { "text": "foes","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "strained.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "When I regard the wondrous heavens,",
+          "display": "When I regard the wondrous heavens,",
+          "tokens": [
+            { "text": "When","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "gard","syllabic": "end"},
+            { "text": "the","syllabic": "single"},
+            { "text": "won","syllabic": "begin"},
+            { "text": "drous","syllabic": "end"},
+            { "text": "heavens,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Thy handiwork on high,",
+          "display": "Thy handiwork on high,",
+          "tokens": [
+            { "text": "Thy","syllabic": "single"},
+            { "text": "hand","syllabic": "begin"},
+            { "text": "i","syllabic": "middle"},
+            { "text": "work","syllabic": "end"},
+            { "text": "on","syllabic": "single"},
+            { "text": "high,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "The moon and stars ordained by Thee,",
+          "display": "The moon and stars ordained by Thee,",
+          "tokens": [
+            { "text": "The","syllabic": "single"},
+            { "text": "moon","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "stars","syllabic": "single"},
+            { "text": "or","syllabic": "begin"},
+            { "text": "dained","syllabic": "end"},
+            { "text": "by","syllabic": "single"},
+            { "text": "Thee,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "O what is man, I cry.",
+          "display": "O what is man, I cry.",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "what","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "man,","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "cry.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "O what is man, in Thy regard",
+          "display": "O what is man, in Thy regard",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "what","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "man,","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "gard","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "To hold so large a place,",
+          "display": "To hold so large a place,",
+          "tokens": [
+            { "text": "To","syllabic": "single"},
+            { "text": "hold","syllabic": "single"},
+            { "text": "so","syllabic": "single"},
+            { "text": "large","syllabic": "single"},
+            { "text": "a","syllabic": "single"},
+            { "text": "place,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And what the son of man, that Thou",
+          "display": "And what the son of man, that Thou",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "what","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "son","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "man,","syllabic": "single"},
+            { "text": "that","syllabic": "single"},
+            { "text": "Thou","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Dost visit him in grace.",
+          "display": "Dost visit him in grace.",
+          "tokens": [
+            { "text": "Dost","syllabic": "single"},
+            { "text": "vis","syllabic": "begin"},
+            { "text": "it","syllabic": "end"},
+            { "text": "him","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "grace.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "On man Thy wisdom hath bestowed",
+          "display": "On man Thy wisdom hath bestowed",
+          "tokens": [
+            { "text": "On","syllabic": "single"},
+            { "text": "man","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "wis","syllabic": "begin"},
+            { "text": "dom","syllabic": "end"},
+            { "text": "hath","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "stowed","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "A power well nigh divine;",
+          "display": "A power well nigh divine;",
+          "tokens": [
+            { "text": "A","syllabic": "single"},
+            { "text": "power","syllabic": "single"},
+            { "text": "well","syllabic": "single"},
+            { "text": "nigh","syllabic": "single"},
+            { "text": "di","syllabic": "begin"},
+            { "text": "vine;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "With honor Thou hast crowned his head",
+          "display": "With honor Thou hast crowned his head",
+          "tokens": [
+            { "text": "With","syllabic": "single"},
+            { "text": "hon","syllabic": "begin"},
+            { "text": "or","syllabic": "end"},
+            { "text": "Thou","syllabic": "single"},
+            { "text": "hast","syllabic": "single"},
+            { "text": "crowned","syllabic": "single"},
+            { "text": "his","syllabic": "single"},
+            { "text": "head","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "With glory like to Thine.",
+          "display": "With glory like to Thine.",
+          "tokens": [
+            { "text": "With","syllabic": "single"},
+            { "text": "glo","syllabic": "begin"},
+            { "text": "ry","syllabic": "end"},
+            { "text": "like","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "Thine.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "raw": "Thou hast subjected all to him,",
+          "display": "Thou hast subjected all to him,",
+          "tokens": [
+            { "text": "Thou","syllabic": "single"},
+            { "text": "hast","syllabic": "single"},
+            { "text": "sub","syllabic": "begin"},
+            { "text": "ject","syllabic": "middle"},
+            { "text": "ed","syllabic": "end"},
+            { "text": "all","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "him,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And lord of all is he,",
+          "display": "And lord of all is he,",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "lord","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "he,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Of flocks and herds, and beasts and birds,",
+          "display": "Of flocks and herds, and beasts and birds,",
+          "tokens": [
+            { "text": "Of","syllabic": "single"},
+            { "text": "flocks","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "herds,","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "beasts","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "birds,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And all within the sea.",
+          "display": "And all within the sea.",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "with","syllabic": "begin"},
+            { "text": "in","syllabic": "end"},
+            { "text": "the","syllabic": "single"},
+            { "text": "sea.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "raw": "Thy mighty works and wondrous grace",
+          "display": "Thy mighty works and wondrous grace",
+          "tokens": [
+            { "text": "Thy","syllabic": "single"},
+            { "text": "might","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "works","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "won","syllabic": "begin"},
+            { "text": "drous","syllabic": "end"},
+            { "text": "grace","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Thy glory, Lord, proclaim.",
+          "display": "Thy glory, Lord, proclaim.",
+          "tokens": [
+            { "text": "Thy","syllabic": "single"},
+            { "text": "glo","syllabic": "begin"},
+            { "text": "ry,","syllabic": "end"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "pro","syllabic": "begin"},
+            { "text": "claim.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "O Lord, our Lord, in all the earth",
+          "display": "O Lord, our Lord, in all the earth",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "our","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "earth","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "How excellent Thy Name.",
+          "display": "How excellent Thy Name.",
+          "tokens": [
+            { "text": "How","syllabic": "single"},
+            { "text": "ex","syllabic": "begin"},
+            { "text": "cel","syllabic": "middle"},
+            { "text": "lent","syllabic": "end"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "Name.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ]
+}

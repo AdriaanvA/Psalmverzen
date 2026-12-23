@@ -1,0 +1,85 @@
+{
+  "book": "liederen",
+  "number": 24,
+  "title": "Holy, holy, holy! Lord God Almighty",
+  "melodyFile": "content/melodies/Lied024.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Holy, Holy, Holy! Lord God Almighty!",
+          "display": "Holy, Holy, Holy! Lord God Almighty!",
+          "tokens": [
+            { "text": "Ho","syllabic": "begin"},
+            { "text": "ly,","syllabic": "end"},
+            { "text": "Ho","syllabic": "begin"},
+            { "text": "ly,","syllabic": "end"},
+            { "text": "Ho","syllabic": "begin"},
+            { "text": "ly!","syllabic": "end"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "Al","syllabic": "begin"},
+            { "text": "migh","syllabic": "middle"},
+            { "text": "ty!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Early in the morning our song shall rise to Thee;",
+          "display": "Early in the morning our song shall rise to Thee;",
+          "tokens": [
+            { "text": "Ear","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "mor","syllabic": "begin"},
+            { "text": "ning","syllabic": "end"},
+            { "text": "our","syllabic": "single"},
+            { "text": "song","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "rise","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "Thee;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Holy, Holy, Holy! merciful and mighty!",
+          "display": "Holy, Holy, Holy! merciful and mighty!",
+          "tokens": [
+            { "text": "Ho","syllabic": "begin"},
+            { "text": "ly,","syllabic": "end"},
+            { "text": "Ho","syllabic": "begin"},
+            { "text": "ly,","syllabic": "end"},
+            { "text": "Ho","syllabic": "begin"},
+            { "text": "ly!","syllabic": "end"},
+            { "text": "mer","syllabic": "begin"},
+            { "text": "ci","syllabic": "middle"},
+            { "text": "ful","syllabic": "end"},
+            { "text": "and","syllabic": "single"},
+            { "text": "migh","syllabic": "begin"},
+            { "text": "ty!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "God in Three Persons, blessed Trinity!",
+          "display": "God in Three Persons, blessed Trinity!",
+          "tokens": [
+            { "text": "God","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Three","syllabic": "single"},
+            { "text": "Per","syllabic": "begin"},
+            { "text": "sons,","syllabic": "end"},
+            { "text": "bless","syllabic": "begin"},
+            { "text": "ed","syllabic": "end"},
+            { "text": "Trin","syllabic": "begin"},
+            { "text": "i","syllabic": "middle"},
+            { "text": "ty!","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Text: Reginald Heber (1783-1826). Tune: Nicaea, John Bacchus Dykes (1823-1876)."
+}

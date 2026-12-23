@@ -1,0 +1,59 @@
+{
+  "book": "psalters",
+  "number": 17,
+  "title": "Whole-Hearted Praise",
+  "melodyFile": "content/psalters/melodies/Psalter017.json",
+  "tunes": [
+    { "name": "Anvern", "melodyFile": "content/psalters/melodies/Psalter017.json" },
+    { "name": "Rivaulx", "melodyFile": "content/psalters/melodies/Psalter017b.json" }
+  ],
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "O Lord Most High, with all my heart", "display": "O Lord Most High, with all my heart", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "Most","syllabic": "single"}, { "text": "High,","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "all","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "heart","syllabic": "single"}] },
+        { "raw": "Thy wondrous works I will proclaim;", "display": "Thy wondrous works I will proclaim;", "tokens": [{ "text": "Thy","syllabic": "single"}, { "text": "won","syllabic": "begin"}, { "text": "drous","syllabic": "end"}, { "text": "works","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "pro","syllabic": "begin"}, { "text": "claim;","syllabic": "end"}] },
+        { "raw": "I will be glad and give Thee thanks", "display": "I will be glad and give Thee thanks", "tokens": [{ "text": "I","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "glad","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "give","syllabic": "single"}, { "text": "Thee","syllabic": "single"}, { "text": "thanks","syllabic": "single"}] },
+        { "raw": "And sing the praises of Thy Name.", "display": "And sing the praises of Thy Name.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "sing","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "prais","syllabic": "begin"}, { "text": "es","syllabic": "end"}, { "text": "of","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "Name.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "The Lord, the everlasting King,", "display": "The Lord, the everlasting King,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "ev","syllabic": "begin"}, { "text": "er","syllabic": "middle"}, { "text": "last","syllabic": "middle"}, { "text": "ing","syllabic": "end"}, { "text": "King,","syllabic": "single"}] },
+        { "raw": "Is seated on His judgment-throne;", "display": "Is seated on His judgment-throne;", "tokens": [{ "text": "Is","syllabic": "single"}, { "text": "seat","syllabic": "begin"}, { "text": "ed","syllabic": "end"}, { "text": "on","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "judg","syllabic": "begin"}, { "text": "ment","syllabic": "end"}, { "text": "throne;","syllabic": "single"}] },
+        { "raw": "The righteous judge of all the world", "display": "The righteous judge of all the world", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "right","syllabic": "begin"}, { "text": "eous","syllabic": "end"}, { "text": "judge","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "all","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "world","syllabic": "single"}] },
+        { "raw": "Will make His perfect justice known.", "display": "Will make His perfect justice known.", "tokens": [{ "text": "Will","syllabic": "single"}, { "text": "make","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "per","syllabic": "begin"}, { "text": "fect","syllabic": "end"}, { "text": "jus","syllabic": "begin"}, { "text": "tice","syllabic": "end"}, { "text": "known.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "Jehovah will a refuge prove,", "display": "Jehovah will a refuge prove,", "tokens": [{ "text": "Je","syllabic": "begin"}, { "text": "ho","syllabic": "middle"}, { "text": "vah","syllabic": "end"}, { "text": "will","syllabic": "single"}, { "text": "a","syllabic": "single"}, { "text": "ref","syllabic": "begin"}, { "text": "uge","syllabic": "end"}, { "text": "prove,","syllabic": "single"}] },
+        { "raw": "A refuge strong for all oppressed,", "display": "A refuge strong for all oppressed,", "tokens": [{ "text": "A","syllabic": "single"}, { "text": "ref","syllabic": "begin"}, { "text": "uge","syllabic": "end"}, { "text": "strong","syllabic": "single"}, { "text": "for","syllabic": "single"}, { "text": "all","syllabic": "single"}, { "text": "op","syllabic": "begin"}, { "text": "pressed,","syllabic": "end"}] },
+        { "raw": "A safe retreat, where weary souls", "display": "A safe retreat, where weary souls", "tokens": [{ "text": "A","syllabic": "single"}, { "text": "safe","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "treat,","syllabic": "end"}, { "text": "where","syllabic": "single"}, { "text": "wea","syllabic": "begin"}, { "text": "ry","syllabic": "end"}, { "text": "souls","syllabic": "single"}] },
+        { "raw": "In troublous times may surely rest.", "display": "In troublous times may surely rest.", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "trou","syllabic": "begin"}, { "text": "blous","syllabic": "end"}, { "text": "times","syllabic": "single"}, { "text": "may","syllabic": "single"}, { "text": "sure","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "rest.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "All they, O Lord, that know Thy Name", "display": "All they, O Lord, that know Thy Name", "tokens": [{ "text": "All","syllabic": "single"}, { "text": "they,","syllabic": "single"}, { "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "know","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "Name","syllabic": "single"}] },
+        { "raw": "Their confidence in Thee will place,", "display": "Their confidence in Thee will place,", "tokens": [{ "text": "Their","syllabic": "single"}, { "text": "con","syllabic": "begin"}, { "text": "fi","syllabic": "middle"}, { "text": "dence","syllabic": "end"}, { "text": "in","syllabic": "single"}, { "text": "Thee","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "place,","syllabic": "single"}] },
+        { "raw": "For Thou hast ne'er forsaken them", "display": "For Thou hast ne'er forsaken them", "tokens": [{ "text": "For","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "hast","syllabic": "single"}, { "text": "ne'er","syllabic": "single"}, { "text": "for","syllabic": "begin"}, { "text": "sa","syllabic": "middle"}, { "text": "ken","syllabic": "end"}, { "text": "them","syllabic": "single"}] },
+        { "raw": "Who earnestly have sought Thy face.", "display": "Who earnestly have sought Thy face.", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "ear","syllabic": "begin"}, { "text": "nest","syllabic": "middle"}, { "text": "ly","syllabic": "end"}, { "text": "have","syllabic": "single"}, { "text": "sought","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "face.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        { "raw": "Sing praises to the Lord Most High,", "display": "Sing praises to the Lord Most High,", "tokens": [{ "text": "Sing","syllabic": "single"}, { "text": "prais","syllabic": "begin"}, { "text": "es","syllabic": "end"}, { "text": "to","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "Most","syllabic": "single"}, { "text": "High,","syllabic": "single"}] },
+        { "raw": "To Him Who doth in Zion dwell;", "display": "To Him Who doth in Zion dwell;", "tokens": [{ "text": "To","syllabic": "single"}, { "text": "Him","syllabic": "single"}, { "text": "Who","syllabic": "single"}, { "text": "doth","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "Zi","syllabic": "begin"}, { "text": "on","syllabic": "end"}, { "text": "dwell;","syllabic": "single"}] },
+        { "raw": "Declare His mighty deeds abroad,", "display": "Declare His mighty deeds abroad,", "tokens": [{ "text": "De","syllabic": "begin"}, { "text": "clare","syllabic": "end"}, { "text": "His","syllabic": "single"}, { "text": "might","syllabic": "begin"}, { "text": "y","syllabic": "end"}, { "text": "deeds","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "broad,","syllabic": "end"}] },
+        { "raw": "His deeds among the nations tell.", "display": "His deeds among the nations tell.", "tokens": [{ "text": "His","syllabic": "single"}, { "text": "deeds","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "mong","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "na","syllabic": "begin"}, { "text": "tions","syllabic": "end"}, { "text": "tell.","syllabic": "single"}] }
+      ]
+    }
+  ]
+}

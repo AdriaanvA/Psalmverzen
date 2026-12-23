@@ -1,0 +1,295 @@
+{
+  "book": "psalters",
+  "number": 5,
+  "title": "God Our Guardian",
+  "melodyFile": "content/psalters/melodies/Psalter005.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "O Lord, how are my foes increased!",
+          "display": "O Lord, how are my foes increased!",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "how","syllabic": "single"},
+            { "text": "are","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "foes","syllabic": "single"},
+            { "text": "in","syllabic": "begin"},
+            { "text": "creased!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Against me many rise;",
+          "display": "Against me many rise;",
+          "tokens": [
+            { "text": "A","syllabic": "begin"},
+            { "text": "gainst","syllabic": "end"},
+            { "text": "me","syllabic": "single"},
+            { "text": "man","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "rise;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "How many say, In vain for help",
+          "display": "How many say, In vain for help",
+          "tokens": [
+            { "text": "How","syllabic": "single"},
+            { "text": "man","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "say,","syllabic": "single"},
+            { "text": "In","syllabic": "single"},
+            { "text": "vain","syllabic": "single"},
+            { "text": "for","syllabic": "single"},
+            { "text": "help","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "He on his God relies.",
+          "display": "He on his God relies.",
+          "tokens": [
+            { "text": "He","syllabic": "single"},
+            { "text": "on","syllabic": "single"},
+            { "text": "his","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "lies.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Thou art my shield and glory, Lord,",
+          "display": "Thou art my shield and glory, Lord,",
+          "tokens": [
+            { "text": "Thou","syllabic": "single"},
+            { "text": "art","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "shield","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "glo","syllabic": "begin"},
+            { "text": "ry,","syllabic": "end"},
+            { "text": "Lord,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "My Saviour, O Most High.",
+          "display": "My Saviour, O Most High.",
+          "tokens": [
+            { "text": "My","syllabic": "single"},
+            { "text": "Sav","syllabic": "begin"},
+            { "text": "iour,","syllabic": "end"},
+            { "text": "O","syllabic": "single"},
+            { "text": "Most","syllabic": "single"},
+            { "text": "High.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "The Lord from out His holy hill",
+          "display": "The Lord from out His holy hill",
+          "tokens": [
+            { "text": "The","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "from","syllabic": "single"},
+            { "text": "out","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "ho","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "hill","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Gives answer when I cry.",
+          "display": "Gives answer when I cry.",
+          "tokens": [
+            { "text": "Gives","syllabic": "single"},
+            { "text": "an","syllabic": "begin"},
+            { "text": "swer","syllabic": "end"},
+            { "text": "when","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "cry.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "I laid me down and slept, I waked,",
+          "display": "I laid me down and slept, I waked,",
+          "tokens": [
+            { "text": "I","syllabic": "single"},
+            { "text": "laid","syllabic": "single"},
+            { "text": "me","syllabic": "single"},
+            { "text": "down","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "slept,","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "waked,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Because the Lord sustains;",
+          "display": "Because the Lord sustains;",
+          "tokens": [
+            { "text": "Be","syllabic": "begin"},
+            { "text": "cause","syllabic": "end"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "sus","syllabic": "begin"},
+            { "text": "tains;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Though many thousands compass me,",
+          "display": "Though many thousands compass me,",
+          "tokens": [
+            { "text": "Though","syllabic": "single"},
+            { "text": "man","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "thou","syllabic": "begin"},
+            { "text": "sands","syllabic": "end"},
+            { "text": "com","syllabic": "begin"},
+            { "text": "pass","syllabic": "end"},
+            { "text": "me,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Unmoved my soul remains.",
+          "display": "Unmoved my soul remains.",
+          "tokens": [
+            { "text": "Un","syllabic": "begin"},
+            { "text": "moved","syllabic": "end"},
+            { "text": "my","syllabic": "single"},
+            { "text": "soul","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "mains.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Arise, O Lord; save me, my God;",
+          "display": "Arise, O Lord; save me, my God;",
+          "tokens": [
+            { "text": "A","syllabic": "begin"},
+            { "text": "rise,","syllabic": "end"},
+            { "text": "O","syllabic": "single"},
+            { "text": "Lord;","syllabic": "single"},
+            { "text": "save","syllabic": "single"},
+            { "text": "me,","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "God;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "For Thou hast owned my cause,",
+          "display": "For Thou hast owned my cause,",
+          "tokens": [
+            { "text": "For","syllabic": "single"},
+            { "text": "Thou","syllabic": "single"},
+            { "text": "hast","syllabic": "single"},
+            { "text": "owned","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "cause,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And oft hast beaten down my foes",
+          "display": "And oft hast beaten down my foes",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "oft","syllabic": "single"},
+            { "text": "hast","syllabic": "single"},
+            { "text": "beat","syllabic": "begin"},
+            { "text": "en","syllabic": "end"},
+            { "text": "down","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "foes","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Who scorn Thy righteous laws.",
+          "display": "Who scorn Thy righteous laws.",
+          "tokens": [
+            { "text": "Who","syllabic": "single"},
+            { "text": "scorn","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "right","syllabic": "begin"},
+            { "text": "eous","syllabic": "end"},
+            { "text": "laws.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Salvation to the Lord belongs,",
+          "display": "Salvation to the Lord belongs,",
+          "tokens": [
+            { "text": "Sal","syllabic": "begin"},
+            { "text": "va","syllabic": "middle"},
+            { "text": "tion","syllabic": "end"},
+            { "text": "to","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "longs,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "In Him His saints are blest;",
+          "display": "In Him His saints are blest;",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "Him","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "saints","syllabic": "single"},
+            { "text": "are","syllabic": "single"},
+            { "text": "blest;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "O let Thy blessing evermore",
+          "display": "O let Thy blessing evermore",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "let","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "bless","syllabic": "begin"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "ev","syllabic": "begin"},
+            { "text": "er","syllabic": "middle"},
+            { "text": "more","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Upon Thy people rest.",
+          "display": "Upon Thy people rest.",
+          "tokens": [
+            { "text": "Up","syllabic": "begin"},
+            { "text": "on","syllabic": "end"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "peo","syllabic": "begin"},
+            { "text": "ple","syllabic": "end"},
+            { "text": "rest.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ]
+}

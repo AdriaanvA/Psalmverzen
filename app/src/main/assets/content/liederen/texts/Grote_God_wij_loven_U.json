@@ -1,0 +1,266 @@
+{
+  "book": "liederen",
+  "number": 30,
+  "title": "Grote God, wij loven U",
+  "melodyFile": "content/melodies/Lied030.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Grote God, wij loven U,",
+          "display": "Grote God, wij loven U,",
+          "tokens": [
+            { "text": "Gro","syllabic": "begin"},
+            { "text": "te","syllabic": "end"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "wij","syllabic": "single"},
+            { "text": "lo","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "U,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Heer', o sterkste aller sterken!",
+          "display": "Heer', o sterkste aller sterken!",
+          "tokens": [
+            { "text": "Heer',","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "sterk","syllabic": "begin"},
+            { "text": "ste","syllabic": "end"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "ler","syllabic": "end"},
+            { "text": "ster","syllabic": "begin"},
+            { "text": "ken!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Heel de wereld buigt voor U,",
+          "display": "Heel de wereld buigt voor U,",
+          "tokens": [
+            { "text": "Heel","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "reld","syllabic": "end"},
+            { "text": "buigt","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "U,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "en bewondert Uwe werken.",
+          "display": "en bewondert Uwe werken.",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "won","syllabic": "middle"},
+            { "text": "dert","syllabic": "end"},
+            { "text": "U","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "wer","syllabic": "begin"},
+            { "text": "ken.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Die Gij waart ten allen tijd,",
+          "display": "Die Gij waart ten allen tijd,",
+          "tokens": [
+            { "text": "Die","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "waart","syllabic": "single"},
+            { "text": "ten","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "len","syllabic": "end"},
+            { "text": "tijd,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "blijft Gij ook in eeuwigheid.",
+          "display": "blijft Gij ook in eeuwigheid.",
+          "tokens": [
+            { "text": "blijft","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "middle"},
+            { "text": "heid.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Heer', ontferm U over ons,",
+          "display": "Heer', ontferm U over ons,",
+          "tokens": [
+            { "text": "Heer',","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "ferm","syllabic": "end"},
+            { "text": "U","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "end"},
+            { "text": "ons,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "open Uwe Vaderarmen,",
+          "display": "open Uwe Vaderarmen,",
+          "tokens": [
+            { "text": "o","syllabic": "begin"},
+            { "text": "pen","syllabic": "end"},
+            { "text": "U","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der","syllabic": "middle"},
+            { "text": "ar","syllabic": "middle"},
+            { "text": "men,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "stort Uw zegen over ons,",
+          "display": "stort Uw zegen over ons,",
+          "tokens": [
+            { "text": "stort","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "ze","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "end"},
+            { "text": "ons,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "neem ons op in Uw erbarmen!",
+          "display": "neem ons op in Uw erbarmen!",
+          "tokens": [
+            { "text": "neem","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "er","syllabic": "begin"},
+            { "text": "bar","syllabic": "middle"},
+            { "text": "men!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Eeuwig blijft Uw trouw bestaan,",
+          "display": "Eeuwig blijft Uw trouw bestaan,",
+          "tokens": [
+            { "text": "Eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "blijft","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "trouw","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "staan,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "laat ons niet verloren gaan!",
+          "display": "laat ons niet verloren gaan!",
+          "tokens": [
+            { "text": "laat","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "lo","syllabic": "middle"},
+            { "text": "ren","syllabic": "end"},
+            { "text": "gaan!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Alles wat U prijzen kan,",
+          "display": "Alles wat U prijzen kan,",
+          "tokens": [
+            { "text": "Al","syllabic": "begin"},
+            { "text": "les","syllabic": "end"},
+            { "text": "wat","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "prij","syllabic": "begin"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "kan,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "U, de eeuw'ge, Ongeziene,",
+          "display": "U, de eeuw'ge, Ongeziene,",
+          "tokens": [
+            { "text": "U,","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "eeuw'","syllabic": "begin"},
+            { "text": "ge,","syllabic": "end"},
+            { "text": "On","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "zie","syllabic": "middle"},
+            { "text": "ne,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "looft Uw liefd' en zingt er van!",
+          "display": "looft Uw liefd' en zingt er van!",
+          "tokens": [
+            { "text": "looft","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "liefd'","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "zingt","syllabic": "single"},
+            { "text": "er","syllabic": "single"},
+            { "text": "van!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Alle Eng'len, die U dienen,",
+          "display": "Alle Eng'len, die U dienen,",
+          "tokens": [
+            { "text": "Al","syllabic": "begin"},
+            { "text": "le","syllabic": "end"},
+            { "text": "Eng'","syllabic": "begin"},
+            { "text": "len,","syllabic": "end"},
+            { "text": "die","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "die","syllabic": "begin"},
+            { "text": "nen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "roepen U nooit lovensmoe:",
+          "display": "roepen U nooit lovensmoe:",
+          "tokens": [
+            { "text": "roe","syllabic": "begin"},
+            { "text": "pen","syllabic": "end"},
+            { "text": "U","syllabic": "single"},
+            { "text": "nooit","syllabic": "single"},
+            { "text": "lo","syllabic": "begin"},
+            { "text": "vens","syllabic": "middle"},
+            { "text": "moe:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "\"Heilig, heilig, heilig\" toe!",
+          "display": "\"Heilig, heilig, heilig\" toe!",
+          "tokens": [
+            { "text": "\"Hei","syllabic": "begin"},
+            { "text": "lig,","syllabic": "end"},
+            { "text": "hei","syllabic": "begin"},
+            { "text": "lig,","syllabic": "end"},
+            { "text": "hei","syllabic": "begin"},
+            { "text": "lig\"","syllabic": "end"},
+            { "text": "toe!","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: Hélène Swarth (1859-1941), naar 'Großer Gott, wir loben dich' van Ignaz Franz (1719-1790). Melodie: Wenen 1776."
+}

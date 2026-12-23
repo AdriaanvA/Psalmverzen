@@ -1,0 +1,296 @@
+{
+  "book": "liederen",
+  "number": 4,
+  "title": "Amazing grace",
+  "melodyFile": "content/melodies/Lied004.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Amazing grace! how sweet the sound,",
+          "display": "Amazing grace! how sweet the sound,",
+          "tokens": [
+            { "text": "A","syllabic": "begin"},
+            { "text": "ma","syllabic": "middle"},
+            { "text": "zing","syllabic": "end"},
+            { "text": "grace!","syllabic": "single"},
+            { "text": "how","syllabic": "single"},
+            { "text": "sweet","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "sound,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "that saved a wretch like me!",
+          "display": "that saved a wretch like me!",
+          "tokens": [
+            { "text": "that","syllabic": "single"},
+            { "text": "saved","syllabic": "single"},
+            { "text": "a","syllabic": "single"},
+            { "text": "wretch","syllabic": "single"},
+            { "text": "like","syllabic": "single"},
+            { "text": "me!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "I once was lost, but now I'm found,",
+          "display": "I once was lost, but now I'm found,",
+          "tokens": [
+            { "text": "I","syllabic": "single"},
+            { "text": "once","syllabic": "single"},
+            { "text": "was","syllabic": "single"},
+            { "text": "lost,","syllabic": "single"},
+            { "text": "but","syllabic": "single"},
+            { "text": "now","syllabic": "single"},
+            { "text": "I'm","syllabic": "single"},
+            { "text": "found,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "was blind, but now I see.",
+          "display": "was blind, but now I see.",
+          "tokens": [
+            { "text": "was","syllabic": "single"},
+            { "text": "blind,","syllabic": "single"},
+            { "text": "but","syllabic": "single"},
+            { "text": "now","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "see.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "'Twas grace that taught my heart to fear,",
+          "display": "'Twas grace that taught my heart to fear,",
+          "tokens": [
+            { "text": "'Twas","syllabic": "single"},
+            { "text": "grace","syllabic": "single"},
+            { "text": "that","syllabic": "single"},
+            { "text": "taught","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "heart","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "fear,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "and grace my fears relieved;",
+          "display": "and grace my fears relieved;",
+          "tokens": [
+            { "text": "and","syllabic": "single"},
+            { "text": "grace","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "fears","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "lieved;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "how precious did that grace appear",
+          "display": "how precious did that grace appear",
+          "tokens": [
+            { "text": "how","syllabic": "single"},
+            { "text": "pre","syllabic": "begin"},
+            { "text": "cious","syllabic": "end"},
+            { "text": "did","syllabic": "single"},
+            { "text": "that","syllabic": "single"},
+            { "text": "grace","syllabic": "single"},
+            { "text": "ap","syllabic": "begin"},
+            { "text": "pear","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "the hour I first believed!",
+          "display": "the hour I first believed!",
+          "tokens": [
+            { "text": "the","syllabic": "single"},
+            { "text": "hour","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "first","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "lieved!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Through many dangers, toils and snares,",
+          "display": "Through many dangers, toils and snares,",
+          "tokens": [
+            { "text": "Through","syllabic": "single"},
+            { "text": "ma","syllabic": "begin"},
+            { "text": "ny","syllabic": "end"},
+            { "text": "dan","syllabic": "begin"},
+            { "text": "gers,","syllabic": "end"},
+            { "text": "toils","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "snares,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "I have already come;",
+          "display": "I have already come;",
+          "tokens": [
+            { "text": "I","syllabic": "single"},
+            { "text": "have","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "rea","syllabic": "middle"},
+            { "text": "dy","syllabic": "end"},
+            { "text": "come;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "'tis grace hath brought me safe thus far,",
+          "display": "'tis grace hath brought me safe thus far,",
+          "tokens": [
+            { "text": "'tis","syllabic": "single"},
+            { "text": "grace","syllabic": "single"},
+            { "text": "hath","syllabic": "single"},
+            { "text": "brought","syllabic": "single"},
+            { "text": "me","syllabic": "single"},
+            { "text": "safe","syllabic": "single"},
+            { "text": "thus","syllabic": "single"},
+            { "text": "far,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "and grace will lead me home.",
+          "display": "and grace will lead me home.",
+          "tokens": [
+            { "text": "and","syllabic": "single"},
+            { "text": "grace","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "lead","syllabic": "single"},
+            { "text": "me","syllabic": "single"},
+            { "text": "home.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "The Lord hath promised good to me,",
+          "display": "The Lord hath promised good to me,",
+          "tokens": [
+            { "text": "The","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "hath","syllabic": "single"},
+            { "text": "pro","syllabic": "begin"},
+            { "text": "mised","syllabic": "end"},
+            { "text": "good","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "me,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "His word my hope secures;",
+          "display": "His word my hope secures;",
+          "tokens": [
+            { "text": "His","syllabic": "single"},
+            { "text": "word","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "hope","syllabic": "single"},
+            { "text": "se","syllabic": "begin"},
+            { "text": "cures;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "He will my shield and portion be",
+          "display": "He will my shield and portion be",
+          "tokens": [
+            { "text": "He","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "shield","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "por","syllabic": "begin"},
+            { "text": "tion","syllabic": "end"},
+            { "text": "be","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "as long as life endures.",
+          "display": "as long as life endures.",
+          "tokens": [
+            { "text": "as","syllabic": "single"},
+            { "text": "long","syllabic": "single"},
+            { "text": "as","syllabic": "single"},
+            { "text": "life","syllabic": "single"},
+            { "text": "en","syllabic": "begin"},
+            { "text": "dures.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "When we've been there ten thousand years,",
+          "display": "When we've been there ten thousand years,",
+          "tokens": [
+            { "text": "When","syllabic": "single"},
+            { "text": "we've","syllabic": "single"},
+            { "text": "been","syllabic": "single"},
+            { "text": "there","syllabic": "single"},
+            { "text": "ten","syllabic": "single"},
+            { "text": "thou","syllabic": "begin"},
+            { "text": "sand","syllabic": "end"},
+            { "text": "years,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "bright shining as the sun,",
+          "display": "bright shining as the sun,",
+          "tokens": [
+            { "text": "bright","syllabic": "single"},
+            { "text": "shi","syllabic": "begin"},
+            { "text": "ning","syllabic": "end"},
+            { "text": "as","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "sun,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "we've no less days to sing God's praise",
+          "display": "we've no less days to sing God's praise",
+          "tokens": [
+            { "text": "we've","syllabic": "single"},
+            { "text": "no","syllabic": "single"},
+            { "text": "less","syllabic": "single"},
+            { "text": "days","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "sing","syllabic": "single"},
+            { "text": "God's","syllabic": "single"},
+            { "text": "praise","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "than when we first begun.",
+          "display": "than when we first begun.",
+          "tokens": [
+            { "text": "than","syllabic": "single"},
+            { "text": "when","syllabic": "single"},
+            { "text": "we","syllabic": "single"},
+            { "text": "first","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "gun.","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Text: John Newton (1725-1807). Tune: New Britain (American folk melody). Tot Zijn Eer 10."
+}

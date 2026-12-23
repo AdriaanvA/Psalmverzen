@@ -1,0 +1,49 @@
+{
+  "book": "psalters",
+  "number": 15,
+  "title": "God's Glory in His Works",
+  "melodyFile": "content/psalters/melodies/Psalter015.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "Lord, our Lord, Thy glorious Name", "display": "Lord, our Lord, Thy glorious Name", "tokens": [{ "text": "Lord,","syllabic": "single"}, { "text": "our","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "glo","syllabic": "begin"}, { "text": "rious","syllabic": "end"}, { "text": "Name","syllabic": "single"}] },
+        { "raw": "All Thy wondrous works proclaim;", "display": "All Thy wondrous works proclaim;", "tokens": [{ "text": "All","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "won","syllabic": "begin"}, { "text": "drous","syllabic": "end"}, { "text": "works","syllabic": "single"}, { "text": "pro","syllabic": "begin"}, { "text": "claim;","syllabic": "end"}] },
+        { "raw": "In the heavens with radiant signs", "display": "In the heavens with radiant signs", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "heavens","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "ra","syllabic": "begin"}, { "text": "diant","syllabic": "end"}, { "text": "signs","syllabic": "single"}] },
+        { "raw": "Evermore Thy glory shines.", "display": "Evermore Thy glory shines.", "tokens": [{ "text": "Ev","syllabic": "begin"}, { "text": "er","syllabic": "middle"}, { "text": "more","syllabic": "end"}, { "text": "Thy","syllabic": "single"}, { "text": "glo","syllabic": "begin"}, { "text": "ry","syllabic": "end"}, { "text": "shines.","syllabic": "single"}] },
+        { "raw": "Infant lips Thou dost ordain", "display": "Infant lips Thou dost ordain", "tokens": [{ "text": "In","syllabic": "begin"}, { "text": "fant","syllabic": "end"}, { "text": "lips","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "dost","syllabic": "single"}, { "text": "or","syllabic": "begin"}, { "text": "dain","syllabic": "end"}] },
+        { "raw": "Wrath and vengeance to restrain;", "display": "Wrath and vengeance to restrain;", "tokens": [{ "text": "Wrath","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "ven","syllabic": "begin"}, { "text": "geance","syllabic": "end"}, { "text": "to","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "strain;","syllabic": "end"}] },
+        { "raw": "Weakest means fulfil Thy will,", "display": "Weakest means fulfil Thy will,", "tokens": [{ "text": "Weak","syllabic": "begin"}, { "text": "est","syllabic": "end"}, { "text": "means","syllabic": "single"}, { "text": "ful","syllabic": "begin"}, { "text": "fil","syllabic": "end"}, { "text": "Thy","syllabic": "single"}, { "text": "will,","syllabic": "single"}] },
+        { "raw": "Mighty enemies to still.", "display": "Mighty enemies to still.", "tokens": [{ "text": "Might","syllabic": "begin"}, { "text": "y","syllabic": "end"}, { "text": "en","syllabic": "begin"}, { "text": "e","syllabic": "middle"}, { "text": "mies","syllabic": "end"}, { "text": "to","syllabic": "single"}, { "text": "still.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "Moon and stars in shining height", "display": "Moon and stars in shining height", "tokens": [{ "text": "Moon","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "stars","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "shin","syllabic": "begin"}, { "text": "ing","syllabic": "end"}, { "text": "height","syllabic": "single"}] },
+        { "raw": "Nightly tell their Maker's might;", "display": "Nightly tell their Maker's might;", "tokens": [{ "text": "Night","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "tell","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "Ma","syllabic": "begin"}, { "text": "ker's","syllabic": "end"}, { "text": "might;","syllabic": "single"}] },
+        { "raw": "When Thy wondrous heavens I scan,", "display": "When Thy wondrous heavens I scan,", "tokens": [{ "text": "When","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "won","syllabic": "begin"}, { "text": "drous","syllabic": "end"}, { "text": "heavens","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "scan,","syllabic": "single"}] },
+        { "raw": "Then I know how weak is man.", "display": "Then I know how weak is man.", "tokens": [{ "text": "Then","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "know","syllabic": "single"}, { "text": "how","syllabic": "single"}, { "text": "weak","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "man.","syllabic": "single"}] },
+        { "raw": "What is man that he should be", "display": "What is man that he should be", "tokens": [{ "text": "What","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "man","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "he","syllabic": "single"}, { "text": "should","syllabic": "single"}, { "text": "be","syllabic": "single"}] },
+        { "raw": "Loved and visited by Thee,", "display": "Loved and visited by Thee,", "tokens": [{ "text": "Loved","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "vis","syllabic": "begin"}, { "text": "it","syllabic": "middle"}, { "text": "ed","syllabic": "end"}, { "text": "by","syllabic": "single"}, { "text": "Thee,","syllabic": "single"}] },
+        { "raw": "Raised to an exalted height,", "display": "Raised to an exalted height,", "tokens": [{ "text": "Raised","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "an","syllabic": "single"}, { "text": "ex","syllabic": "begin"}, { "text": "alt","syllabic": "middle"}, { "text": "ed","syllabic": "end"}, { "text": "height,","syllabic": "single"}] },
+        { "raw": "Crowned with honor in Thy sight?", "display": "Crowned with honor in Thy sight?", "tokens": [{ "text": "Crowned","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "hon","syllabic": "begin"}, { "text": "or","syllabic": "end"}, { "text": "in","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "sight?","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "With dominion crowned he stands", "display": "With dominion crowned he stands", "tokens": [{ "text": "With","syllabic": "single"}, { "text": "do","syllabic": "begin"}, { "text": "min","syllabic": "middle"}, { "text": "ion","syllabic": "end"}, { "text": "crowned","syllabic": "single"}, { "text": "he","syllabic": "single"}, { "text": "stands","syllabic": "single"}] },
+        { "raw": "O'er the creatures of Thy hands;", "display": "O'er the creatures of Thy hands;", "tokens": [{ "text": "O'er","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "crea","syllabic": "begin"}, { "text": "tures","syllabic": "end"}, { "text": "of","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "hands;","syllabic": "single"}] },
+        { "raw": "All to him subjection yield", "display": "All to him subjection yield", "tokens": [{ "text": "All","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "him","syllabic": "single"}, { "text": "sub","syllabic": "begin"}, { "text": "jec","syllabic": "middle"}, { "text": "tion","syllabic": "end"}, { "text": "yield","syllabic": "single"}] },
+        { "raw": "In the sea and air and field.", "display": "In the sea and air and field.", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "sea","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "air","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "field.","syllabic": "single"}] },
+        { "raw": "Lord, our Lord, Thy glorious Name", "display": "Lord, our Lord, Thy glorious Name", "tokens": [{ "text": "Lord,","syllabic": "single"}, { "text": "our","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "glo","syllabic": "begin"}, { "text": "rious","syllabic": "end"}, { "text": "Name","syllabic": "single"}] },
+        { "raw": "All Thy wondrous works proclaim;", "display": "All Thy wondrous works proclaim;", "tokens": [{ "text": "All","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "won","syllabic": "begin"}, { "text": "drous","syllabic": "end"}, { "text": "works","syllabic": "single"}, { "text": "pro","syllabic": "begin"}, { "text": "claim;","syllabic": "end"}] },
+        { "raw": "Thine the Name of matchless worth,", "display": "Thine the Name of matchless worth,", "tokens": [{ "text": "Thine","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "Name","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "match","syllabic": "begin"}, { "text": "less","syllabic": "end"}, { "text": "worth,","syllabic": "single"}] },
+        { "raw": "Excellent in all the earth.", "display": "Excellent in all the earth.", "tokens": [{ "text": "Ex","syllabic": "begin"}, { "text": "cel","syllabic": "middle"}, { "text": "lent","syllabic": "end"}, { "text": "in","syllabic": "single"}, { "text": "all","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "earth.","syllabic": "single"}] }
+      ]
+    }
+  ]
+}

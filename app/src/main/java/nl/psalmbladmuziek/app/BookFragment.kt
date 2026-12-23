@@ -114,7 +114,11 @@ class BookFragment : Fragment() {
             return
         }
 
-        val rows = if (bookType == HymnRepository.PSALTERS_TITLE) psalterRows() else gezangRows()
+        val rows = when (bookType) {
+            HymnRepository.PSALTERS_TITLE -> psalterRows()
+            HymnRepository.LIEDEREN_TITLE -> liederenRows()
+            else -> gezangRows()
+        }
         if (rows.isNotEmpty()) {
             emptyTextView.visibility = View.GONE
             gridView.visibility = View.VISIBLE
@@ -137,12 +141,11 @@ class BookFragment : Fragment() {
                     val infoButton = itemView.findViewById<ImageButton>(R.id.hymnInfoTextView)
                     numberTv.text = row.number
                     titleTv.text = row.title
-                    val showInfo = row.kind == KIND_HEADER &&
-                        (row.title == "Schriftliederen" || row.title == "Psalters")
+                    val showInfo = row.kind == KIND_HEADER && row.title == "Schriftliederen"
                     infoButton.visibility = if (showInfo) View.VISIBLE else View.GONE
-                    infoButton.setColorFilter(if (row.title == "Schriftliederen") secondary else primary)
+                    infoButton.setColorFilter(secondary)
                     infoButton.setOnClickListener(if (showInfo) View.OnClickListener {
-                        if (row.title == "Psalters") showPsaltersAbout() else showSchriftliederenAbout()
+                        showSchriftliederenAbout()
                     } else null)
                     when (row.kind) {
                         KIND_HEADER -> {
@@ -178,17 +181,22 @@ class BookFragment : Fragment() {
                     ).show()
                     KIND_HEADER -> {}
                     else -> row.openNumber?.let {
-                        openPsalmOrGezang(if (bookType == HymnRepository.PSALTERS_TITLE) "Psalter" else "Gezang", it)
+                        val type = when (bookType) {
+                            HymnRepository.PSALTERS_TITLE -> "Psalter"
+                            HymnRepository.LIEDEREN_TITLE -> "Lied"
+                            else -> "Gezang"
+                        }
+                        openPsalmOrGezang(type, it)
                     }
                 }
             }
         } else {
             gridView.visibility = View.GONE
             emptyTextView.visibility = View.VISIBLE
-            emptyTextView.text = if (bookType == HymnRepository.PSALTERS_TITLE) {
-                "Nog geen psalters toegevoegd."
-            } else {
-                "Nog geen gezangen toegevoegd."
+            emptyTextView.text = when (bookType) {
+                HymnRepository.PSALTERS_TITLE -> "Nog geen psalters toegevoegd."
+                HymnRepository.LIEDEREN_TITLE -> "Nog geen liederen toegevoegd."
+                else -> "Nog geen gezangen toegevoegd."
             }
         }
     }
@@ -313,7 +321,7 @@ class BookFragment : Fragment() {
     private fun gezangRows(): List<HymnRow> {
         val rows = mutableListOf<HymnRow>()
         HymnRepository.groupsForBook(HymnRepository.HYMNS_TITLE)
-            .filter { (it.verses.firstOrNull()?.number ?: 0) < SCHRIFTLIEDEREN_FROM }
+            .filter { (it.verses.firstOrNull()?.number ?: 0) < HymnRepository.SCHRIFTLIEDEREN_FROM }
             .forEach { g ->
                 val number = g.verses.firstOrNull()?.number ?: return@forEach
                 rows += HymnRow(number.toString(), g.title, KIND_NORMAL, number)
@@ -338,16 +346,19 @@ class BookFragment : Fragment() {
         requireContext().showInfoDialog("Schriftliederen", SCHRIFTLIEDEREN_ABOUT)
     }
 
-    private fun showPsaltersAbout() {
-        requireContext().showInfoDialog("Psalters", PSALTERS_ABOUT)
-    }
-
-    private fun psalterRows(): List<HymnRow> = buildList {
-        add(HymnRow("", "Psalters", KIND_HEADER, null))
-        addAll(HymnRepository.groupsForBook(HymnRepository.PSALTERS_TITLE).mapNotNull { group ->
+    private fun psalterRows(): List<HymnRow> =
+        HymnRepository.groupsForBook(HymnRepository.PSALTERS_TITLE).mapNotNull { group ->
             val number = group.verses.firstOrNull()?.number ?: return@mapNotNull null
             HymnRow(number.toString(), group.title, KIND_NORMAL, number)
-        })
+        }
+
+    private fun liederenRows(): List<HymnRow> {
+        return HymnRepository.groupsForBook(HymnRepository.LIEDEREN_TITLE)
+            .sortedWith(compareBy(HymnRepository.liedTitleComparator) { it.title })
+            .mapNotNull { group ->
+                val number = group.verses.firstOrNull()?.number ?: return@mapNotNull null
+                HymnRow("", group.title, KIND_NORMAL, number)
+            }
     }
 
     private fun openPsalmOrGezang(type: String, number: Int) {
@@ -385,8 +396,6 @@ class BookFragment : Fragment() {
             return fragment
         }
 
-        // Gezang 14 en verder = Schriftliederen (aparte instelling).
-        private const val SCHRIFTLIEDEREN_FROM = 14
         private const val KIND_NORMAL = 0
         private const val KIND_HEADER = 1
         private const val KIND_PLACEHOLDER = 2

@@ -1,0 +1,188 @@
+{
+  "book": "liederen",
+  "number": 10,
+  "title": "Rust, mijn ziel! uw God is Koning",
+  "melodyFile": "content/melodies/Lied010.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Rust, mijn ziel! uw God is Koning,",
+          "display": "Rust, mijn ziel! uw God is Koning,",
+          "tokens": [
+            { "text": "Rust,","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "ziel!","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "Ko","syllabic": "begin"},
+            { "text": "ning,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "heel de wereld Zijn gebied;",
+          "display": "heel de wereld Zijn gebied;",
+          "tokens": [
+            { "text": "heel","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "reld","syllabic": "end"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "bied;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Alles wisselt op Zijn wenken,",
+          "display": "Alles wisselt op Zijn wenken,",
+          "tokens": [
+            { "text": "Al","syllabic": "begin"},
+            { "text": "les","syllabic": "end"},
+            { "text": "wis","syllabic": "begin"},
+            { "text": "selt","syllabic": "end"},
+            { "text": "op","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "wen","syllabic": "begin"},
+            { "text": "ken,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "maar Hij zelf verandert niet.",
+          "display": "maar Hij zelf verandert niet.",
+          "tokens": [
+            { "text": "maar","syllabic": "single"},
+            { "text": "Hij","syllabic": "single"},
+            { "text": "zelf","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "an","syllabic": "middle"},
+            { "text": "dert","syllabic": "end"},
+            { "text": "niet.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Ieder woelt hier om verandring,",
+          "display": "Ieder woelt hier om verandring,",
+          "tokens": [
+            { "text": "Ie","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "woelt","syllabic": "single"},
+            { "text": "hier","syllabic": "single"},
+            { "text": "om","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "and","syllabic": "middle"},
+            { "text": "ring,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en betreurt ze dag aan dag.",
+          "display": "en betreurt ze dag aan dag.",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "treurt","syllabic": "end"},
+            { "text": "ze","syllabic": "single"},
+            { "text": "dag","syllabic": "single"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "dag.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Hunkert naar het geen hij zien zal,",
+          "display": "Hunkert naar het geen hij zien zal,",
+          "tokens": [
+            { "text": "Hun","syllabic": "begin"},
+            { "text": "kert","syllabic": "end"},
+            { "text": "naar","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "geen","syllabic": "single"},
+            { "text": "hij","syllabic": "single"},
+            { "text": "zien","syllabic": "single"},
+            { "text": "zal,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "wenst terug 't geen hij eens zag.",
+          "display": "wenst terug 't geen hij eens zag.",
+          "tokens": [
+            { "text": "wenst","syllabic": "single"},
+            { "text": "te","syllabic": "begin"},
+            { "text": "rug 't","syllabic": "end"},
+            { "text": "geen","syllabic": "single"},
+            { "text": "hij","syllabic": "single"},
+            { "text": "eens","syllabic": "single"},
+            { "text": "zag.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Rust, mijn ziel! uw God is Koning,",
+          "display": "Rust, mijn ziel! uw God is Koning,",
+          "tokens": [
+            { "text": "Rust,","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "ziel!","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "Ko","syllabic": "begin"},
+            { "text": "ning,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "wees tevreden met uw lot;",
+          "display": "wees tevreden met uw lot;",
+          "tokens": [
+            { "text": "wees","syllabic": "single"},
+            { "text": "te","syllabic": "begin"},
+            { "text": "vre","syllabic": "middle"},
+            { "text": "den","syllabic": "end"},
+            { "text": "met","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "lot;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Zie, hoe alles hier verandert,",
+          "display": "Zie, hoe alles hier verandert,",
+          "tokens": [
+            { "text": "Zie,","syllabic": "single"},
+            { "text": "hoe","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "les","syllabic": "end"},
+            { "text": "hier","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "an","syllabic": "middle"},
+            { "text": "dert,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en verlang alleen naar God.",
+          "display": "en verlang alleen naar God.",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "lang","syllabic": "end"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "leen","syllabic": "end"},
+            { "text": "naar","syllabic": "single"},
+            { "text": "God.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: P.L. van de Kasteele (1748-1810). Melodie: Hernhutters, 18e eeuw. Tot Zijn Eer 95."
+}

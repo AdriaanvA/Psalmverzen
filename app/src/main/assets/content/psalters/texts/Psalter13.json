@@ -1,0 +1,521 @@
+{
+  "book": "psalters",
+  "number": 13,
+  "title": "Confidence in Divine Justice",
+  "melodyFile": "content/psalters/melodies/Psalter013.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Jehovah, my God, on Thy help I depend;",
+          "display": "Jehovah, my God, on Thy help I depend;",
+          "tokens": [
+            { "text": "Je","syllabic": "begin"},
+            { "text": "ho","syllabic": "middle"},
+            { "text": "vah,","syllabic": "end"},
+            { "text": "my","syllabic": "single"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "on","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "help","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "pend;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "From all that pursue me, O save and defend;",
+          "display": "From all that pursue me, O save and defend;",
+          "tokens": [
+            { "text": "From","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "that","syllabic": "single"},
+            { "text": "pur","syllabic": "begin"},
+            { "text": "sue","syllabic": "end"},
+            { "text": "me,","syllabic": "single"},
+            { "text": "O","syllabic": "single"},
+            { "text": "save","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "fend;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Lest they like a lion should rend me at will,",
+          "display": "Lest they like a lion should rend me at will,",
+          "tokens": [
+            { "text": "Lest","syllabic": "single"},
+            { "text": "they","syllabic": "single"},
+            { "text": "like","syllabic": "single"},
+            { "text": "a","syllabic": "single"},
+            { "text": "li","syllabic": "begin"},
+            { "text": "on","syllabic": "end"},
+            { "text": "should","syllabic": "single"},
+            { "text": "rend","syllabic": "single"},
+            { "text": "me","syllabic": "single"},
+            { "text": "at","syllabic": "single"},
+            { "text": "will,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "While no one is near me their raging to still.",
+          "display": "While no one is near me their raging to still.",
+          "tokens": [
+            { "text": "While","syllabic": "single"},
+            { "text": "no","syllabic": "single"},
+            { "text": "one","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "near","syllabic": "single"},
+            { "text": "me","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "rag","syllabic": "begin"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "to","syllabic": "single"},
+            { "text": "still.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "When wronged without cause I have kindness returned;",
+          "display": "When wronged without cause I have kindness returned;",
+          "tokens": [
+            { "text": "When","syllabic": "single"},
+            { "text": "wronged","syllabic": "single"},
+            { "text": "with","syllabic": "begin"},
+            { "text": "out","syllabic": "end"},
+            { "text": "cause","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "have","syllabic": "single"},
+            { "text": "kind","syllabic": "begin"},
+            { "text": "ness","syllabic": "end"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "turned;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "But if I my neighbor maltreated and spurned,",
+          "display": "But if I my neighbor maltreated and spurned,",
+          "tokens": [
+            { "text": "But","syllabic": "single"},
+            { "text": "if","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "neigh","syllabic": "begin"},
+            { "text": "bor","syllabic": "end"},
+            { "text": "mal","syllabic": "begin"},
+            { "text": "treat","syllabic": "middle"},
+            { "text": "ed","syllabic": "end"},
+            { "text": "and","syllabic": "single"},
+            { "text": "spurned,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "My soul let the enemy seize for his prey,",
+          "display": "My soul let the enemy seize for his prey,",
+          "tokens": [
+            { "text": "My","syllabic": "single"},
+            { "text": "soul","syllabic": "single"},
+            { "text": "let","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "en","syllabic": "begin"},
+            { "text": "e","syllabic": "middle"},
+            { "text": "my","syllabic": "end"},
+            { "text": "seize","syllabic": "single"},
+            { "text": "for","syllabic": "single"},
+            { "text": "his","syllabic": "single"},
+            { "text": "prey,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "My life and my honor in dust let him lay.",
+          "display": "My life and my honor in dust let him lay.",
+          "tokens": [
+            { "text": "My","syllabic": "single"},
+            { "text": "life","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "hon","syllabic": "begin"},
+            { "text": "or","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "dust","syllabic": "single"},
+            { "text": "let","syllabic": "single"},
+            { "text": "him","syllabic": "single"},
+            { "text": "lay.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "O Lord, in Thy wrath stay the rage of my foes;",
+          "display": "O Lord, in Thy wrath stay the rage of my foes;",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "wrath","syllabic": "single"},
+            { "text": "stay","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "rage","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "foes;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Awake, and Thy judgment ordained interpose.",
+          "display": "Awake, and Thy judgment ordained interpose.",
+          "tokens": [
+            { "text": "A","syllabic": "begin"},
+            { "text": "wake,","syllabic": "end"},
+            { "text": "and","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "judg","syllabic": "begin"},
+            { "text": "ment","syllabic": "end"},
+            { "text": "or","syllabic": "begin"},
+            { "text": "dained","syllabic": "end"},
+            { "text": "in","syllabic": "begin"},
+            { "text": "ter","syllabic": "middle"},
+            { "text": "pose.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Let peoples surround Thee and wait at Thy feet,",
+          "display": "Let peoples surround Thee and wait at Thy feet,",
+          "tokens": [
+            { "text": "Let","syllabic": "single"},
+            { "text": "peo","syllabic": "begin"},
+            { "text": "ples","syllabic": "end"},
+            { "text": "sur","syllabic": "begin"},
+            { "text": "round","syllabic": "end"},
+            { "text": "Thee","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "wait","syllabic": "single"},
+            { "text": "at","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "feet,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "While o'er them for judgment Thou takest Thy seat.",
+          "display": "While o'er them for judgment Thou takest Thy seat.",
+          "tokens": [
+            { "text": "While","syllabic": "single"},
+            { "text": "o'er","syllabic": "single"},
+            { "text": "them","syllabic": "single"},
+            { "text": "for","syllabic": "single"},
+            { "text": "judg","syllabic": "begin"},
+            { "text": "ment","syllabic": "end"},
+            { "text": "Thou","syllabic": "single"},
+            { "text": "tak","syllabic": "begin"},
+            { "text": "est","syllabic": "end"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "seat.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "All nations of men shall be judged by the Lord;",
+          "display": "All nations of men shall be judged by the Lord;",
+          "tokens": [
+            { "text": "All","syllabic": "single"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "tions","syllabic": "end"},
+            { "text": "of","syllabic": "single"},
+            { "text": "men","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "judged","syllabic": "single"},
+            { "text": "by","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "To me, O Jehovah, just judgment accord,",
+          "display": "To me, O Jehovah, just judgment accord,",
+          "tokens": [
+            { "text": "To","syllabic": "single"},
+            { "text": "me,","syllabic": "single"},
+            { "text": "O","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "ho","syllabic": "middle"},
+            { "text": "vah,","syllabic": "end"},
+            { "text": "just","syllabic": "single"},
+            { "text": "judg","syllabic": "begin"},
+            { "text": "ment","syllabic": "end"},
+            { "text": "ac","syllabic": "begin"},
+            { "text": "cord,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "As faithful and righteous in life I have been,",
+          "display": "As faithful and righteous in life I have been,",
+          "tokens": [
+            { "text": "As","syllabic": "single"},
+            { "text": "faith","syllabic": "begin"},
+            { "text": "ful","syllabic": "end"},
+            { "text": "and","syllabic": "single"},
+            { "text": "right","syllabic": "begin"},
+            { "text": "eous","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "life","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "have","syllabic": "single"},
+            { "text": "been,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And ever integrity cherished within.",
+          "display": "And ever integrity cherished within.",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "ev","syllabic": "begin"},
+            { "text": "er","syllabic": "end"},
+            { "text": "in","syllabic": "begin"},
+            { "text": "teg","syllabic": "middle"},
+            { "text": "ri","syllabic": "middle"},
+            { "text": "ty","syllabic": "end"},
+            { "text": "cher","syllabic": "begin"},
+            { "text": "ished","syllabic": "end"},
+            { "text": "with","syllabic": "begin"},
+            { "text": "in.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Establish the righteous, let evil depart,",
+          "display": "Establish the righteous, let evil depart,",
+          "tokens": [
+            { "text": "Es","syllabic": "begin"},
+            { "text": "tab","syllabic": "middle"},
+            { "text": "lish","syllabic": "end"},
+            { "text": "the","syllabic": "single"},
+            { "text": "right","syllabic": "begin"},
+            { "text": "eous,","syllabic": "end"},
+            { "text": "let","syllabic": "single"},
+            { "text": "e","syllabic": "begin"},
+            { "text": "vil","syllabic": "end"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "part,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "For God Who is just tries the thoughts of the heart.",
+          "display": "For God Who is just tries the thoughts of the heart.",
+          "tokens": [
+            { "text": "For","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "Who","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "just","syllabic": "single"},
+            { "text": "tries","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "thoughts","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "heart.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "In God for defense I have placed all my trust;",
+          "display": "In God for defense I have placed all my trust;",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "for","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "fense","syllabic": "end"},
+            { "text": "I","syllabic": "single"},
+            { "text": "have","syllabic": "single"},
+            { "text": "placed","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "trust;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "The upright He saves and He judges the just.",
+          "display": "The upright He saves and He judges the just.",
+          "tokens": [
+            { "text": "The","syllabic": "single"},
+            { "text": "up","syllabic": "begin"},
+            { "text": "right","syllabic": "end"},
+            { "text": "He","syllabic": "single"},
+            { "text": "saves","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "He","syllabic": "single"},
+            { "text": "judg","syllabic": "begin"},
+            { "text": "es","syllabic": "end"},
+            { "text": "the","syllabic": "single"},
+            { "text": "just.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "raw": "The Lord with the wicked is wroth every day,",
+          "display": "The Lord with the wicked is wroth every day,",
+          "tokens": [
+            { "text": "The","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "with","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "wick","syllabic": "begin"},
+            { "text": "ed","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "wroth","syllabic": "single"},
+            { "text": "ev","syllabic": "begin"},
+            { "text": "ery","syllabic": "end"},
+            { "text": "day,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And if they repent not is ready to slay;",
+          "display": "And if they repent not is ready to slay;",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "if","syllabic": "single"},
+            { "text": "they","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "pent","syllabic": "end"},
+            { "text": "not","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "read","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "to","syllabic": "single"},
+            { "text": "slay;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "By manifold ruin for others prepared",
+          "display": "By manifold ruin for others prepared",
+          "tokens": [
+            { "text": "By","syllabic": "single"},
+            { "text": "man","syllabic": "begin"},
+            { "text": "i","syllabic": "middle"},
+            { "text": "fold","syllabic": "end"},
+            { "text": "ru","syllabic": "begin"},
+            { "text": "in","syllabic": "end"},
+            { "text": "for","syllabic": "single"},
+            { "text": "oth","syllabic": "begin"},
+            { "text": "ers","syllabic": "end"},
+            { "text": "pre","syllabic": "begin"},
+            { "text": "pared","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "They surely at last shall themselves be ensnared.",
+          "display": "They surely at last shall themselves be ensnared.",
+          "tokens": [
+            { "text": "They","syllabic": "single"},
+            { "text": "sure","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "at","syllabic": "single"},
+            { "text": "last","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "them","syllabic": "begin"},
+            { "text": "selves","syllabic": "end"},
+            { "text": "be","syllabic": "single"},
+            { "text": "en","syllabic": "begin"},
+            { "text": "snared.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        {
+          "raw": "Because He is righteous His praise I will sing,",
+          "display": "Because He is righteous His praise I will sing,",
+          "tokens": [
+            { "text": "Be","syllabic": "begin"},
+            { "text": "cause","syllabic": "end"},
+            { "text": "He","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "right","syllabic": "begin"},
+            { "text": "eous","syllabic": "end"},
+            { "text": "His","syllabic": "single"},
+            { "text": "praise","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "sing,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Thanksgiving and honor to Him I will bring,",
+          "display": "Thanksgiving and honor to Him I will bring,",
+          "tokens": [
+            { "text": "Thanks","syllabic": "begin"},
+            { "text": "giv","syllabic": "middle"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "and","syllabic": "single"},
+            { "text": "hon","syllabic": "begin"},
+            { "text": "or","syllabic": "end"},
+            { "text": "to","syllabic": "single"},
+            { "text": "Him","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "bring,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Will sing to the Lord on Whose grace I rely,",
+          "display": "Will sing to the Lord on Whose grace I rely,",
+          "tokens": [
+            { "text": "Will","syllabic": "single"},
+            { "text": "sing","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "on","syllabic": "single"},
+            { "text": "Whose","syllabic": "single"},
+            { "text": "grace","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "ly,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Extolling the Name of Jehovah Most High.",
+          "display": "Extolling the Name of Jehovah Most High.",
+          "tokens": [
+            { "text": "Ex","syllabic": "begin"},
+            { "text": "tol","syllabic": "middle"},
+            { "text": "ling","syllabic": "end"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Name","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "ho","syllabic": "middle"},
+            { "text": "vah","syllabic": "end"},
+            { "text": "Most","syllabic": "single"},
+            { "text": "High.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ]
+}

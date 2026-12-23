@@ -19,6 +19,9 @@ object AppSettings {
     private const val KEY_KEEP_SCREEN_ON = "keep_screen_on"
     private const val KEY_SHOW_SCHRIFTLIEDEREN = "show_schriftliederen"
     private const val KEY_SHOW_PSALTERS = "show_psalters"
+    private const val KEY_SHOW_LIEDEREN = "show_liederen"
+    private const val KEY_LIEDEREN_UNLOCKED = "liederen_unlocked"
+    private const val KEY_BETA_CONTENT = "beta_content"
     private const val KEY_PSALM_GRID_COLUMNS = "psalm_grid_columns"
     private const val KEY_ALLOW_LINE_WRAP = "allow_line_wrap"
     private const val KEY_DARK_SHEET = "dark_sheet"
@@ -167,20 +170,66 @@ object AppSettings {
         prefs(context).edit { putBoolean(KEY_KEEP_SCREEN_ON, value) }
     }
 
-    /** Schriftliederen (Gezang 13 en verder) tonen in de lijst met enige gezangen. */
-    fun showSchriftliederen(context: Context): Boolean =
-        prefs(context).getBoolean(KEY_SHOW_SCHRIFTLIEDEREN, false)
-
-    fun setShowSchriftliederen(context: Context, value: Boolean) {
-        prefs(context).edit { putBoolean(KEY_SHOW_SCHRIFTLIEDEREN, value) }
+    /** Bestaande gebruikers behouden hun afzonderlijk ingeschakelde bundels. */
+    fun showBetaContent(context: Context): Boolean {
+        val p = prefs(context)
+        val legacyLiederen = p.getBoolean(KEY_SHOW_LIEDEREN, false)
+        val legacyEnabled = p.getBoolean(KEY_SHOW_SCHRIFTLIEDEREN, false) ||
+            p.getBoolean(KEY_SHOW_PSALTERS, false) ||
+            (legacyLiederen && p.getBoolean(KEY_LIEDEREN_UNLOCKED, legacyLiederen))
+        return p.getBoolean(KEY_BETA_CONTENT, legacyEnabled)
     }
 
-    /** Psalters (1912 en later) tonen als afzonderlijke derde categorie. */
+    fun setShowBetaContent(context: Context, value: Boolean) {
+        prefs(context).edit {
+            putBoolean(KEY_BETA_CONTENT, value)
+            if (!value) {
+                putBoolean(KEY_SHOW_SCHRIFTLIEDEREN, false)
+                putBoolean(KEY_SHOW_PSALTERS, false)
+                putBoolean(KEY_SHOW_LIEDEREN, false)
+            }
+        }
+    }
+
+    fun showSchriftliederen(context: Context): Boolean =
+        showBetaContent(context) && prefs(context).getBoolean(KEY_SHOW_SCHRIFTLIEDEREN, false)
+
+    fun setShowSchriftliederen(context: Context, value: Boolean) {
+        setBetaCollection(context, KEY_SHOW_SCHRIFTLIEDEREN, value)
+    }
+
     fun showPsalters(context: Context): Boolean =
-        prefs(context).getBoolean(KEY_SHOW_PSALTERS, false)
+        showBetaContent(context) && prefs(context).getBoolean(KEY_SHOW_PSALTERS, false)
 
     fun setShowPsalters(context: Context, value: Boolean) {
-        prefs(context).edit { putBoolean(KEY_SHOW_PSALTERS, value) }
+        setBetaCollection(context, KEY_SHOW_PSALTERS, value)
+    }
+
+    fun showLiederen(context: Context): Boolean {
+        val p = prefs(context)
+        val enabled = p.getBoolean(KEY_SHOW_LIEDEREN, false)
+        return showBetaContent(context) && enabled && p.getBoolean(KEY_LIEDEREN_UNLOCKED, enabled)
+    }
+
+    fun setShowLiederen(context: Context, value: Boolean) {
+        setBetaCollection(context, KEY_SHOW_LIEDEREN, value)
+    }
+
+    private fun setBetaCollection(context: Context, key: String, value: Boolean) {
+        val betaEnabled = showBetaContent(context)
+        prefs(context).edit {
+            putBoolean(KEY_BETA_CONTENT, betaEnabled)
+            putBoolean(key, value && betaEnabled)
+            if (key == KEY_SHOW_LIEDEREN) putBoolean(KEY_LIEDEREN_UNLOCKED, true)
+        }
+    }
+
+    /** Gekozen melodie (index in "tunes") voor een lied met meerdere wijzen, bv. Psalter 2. */
+    fun tuneIndex(context: Context, type: String, number: Int): Int =
+        prefs(context).getInt("tune_${type}_$number", 0)
+
+    fun setTuneIndex(context: Context, type: String, number: Int, index: Int) {
+        prefs(context).edit { putInt("tune_${type}_$number", index) }
     }
 
     /** Aantal kolommen in het psalmoverzicht. */

@@ -1,0 +1,103 @@
+{
+  "book": "liederen",
+  "number": 13,
+  "title": "Wat de toekomst brengen moge",
+  "divisions": 6,
+  "fifths": 1,
+  "melody": {
+    "lines": [
+      [
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": 1, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": false, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "half", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 3 },
+        { "duration": 6, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": 1, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": false, "step": "F", "alter": 1, "octave": 4 },
+        { "duration": 12, "type": "half", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": 1, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": true, "step": "F", "alter": 1, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": false, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": -1, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 3 },
+        { "duration": 6, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "half", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": 1, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 3, "type": "eighth", "rest": false, "lyricSlot": false, "step": "F", "alter": 1, "octave": 4 },
+        { "duration": 12, "type": "half", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ]
+    ]
+  }
+}

@@ -77,7 +77,8 @@ object MelodyPlaybackModel {
             "16th" -> 0.25
             else -> 1.0
         }
-        return if (note.optBoolean("dot")) base * 1.5 else base
+        val dotted = if (note.optBoolean("dot")) base * 1.5 else base
+        return if (note.optBoolean("triplet")) dotted * 2.0 / 3.0 else dotted
     }
 
     private fun noteToMidi(step: String, alter: Int, octave: Int): Int {

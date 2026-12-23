@@ -1,0 +1,246 @@
+{
+  "book": "psalters",
+  "number": 12,
+  "title": "Divine Chastisement",
+  "melodyFile": "content/psalters/melodies/Psalter012.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Lord, rebuke me not in anger;",
+          "display": "Lord, rebuke me not in anger;",
+          "tokens": [
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "buke","syllabic": "end"},
+            { "text": "me","syllabic": "single"},
+            { "text": "not","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "an","syllabic": "begin"},
+            { "text": "ger;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Chastened sore I waste away;",
+          "display": "Chastened sore I waste away;",
+          "tokens": [
+            { "text": "Chas","syllabic": "begin"},
+            { "text": "tened","syllabic": "end"},
+            { "text": "sore","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "waste","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "way;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Pity my distress and hear me;",
+          "display": "Pity my distress and hear me;",
+          "tokens": [
+            { "text": "Pit","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "my","syllabic": "single"},
+            { "text": "dis","syllabic": "begin"},
+            { "text": "tress","syllabic": "end"},
+            { "text": "and","syllabic": "single"},
+            { "text": "hear","syllabic": "single"},
+            { "text": "me;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Lord, how long wilt Thou delay?",
+          "display": "Lord, how long wilt Thou delay?",
+          "tokens": [
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "how","syllabic": "single"},
+            { "text": "long","syllabic": "single"},
+            { "text": "wilt","syllabic": "single"},
+            { "text": "Thou","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "lay?","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Come, O Lord, my soul deliver,",
+          "display": "Come, O Lord, my soul deliver,",
+          "tokens": [
+            { "text": "Come,","syllabic": "single"},
+            { "text": "O","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "soul","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "liv","syllabic": "middle"},
+            { "text": "er,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "In Thy loving-kindness save.",
+          "display": "In Thy loving-kindness save.",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "lov","syllabic": "begin"},
+            { "text": "ing","syllabic": "middle"},
+            { "text": "kind","syllabic": "middle"},
+            { "text": "ness","syllabic": "end"},
+            { "text": "save.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Shall the dead Thy Name remember?",
+          "display": "Shall the dead Thy Name remember?",
+          "tokens": [
+            { "text": "Shall","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "dead","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "Name","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "mem","syllabic": "middle"},
+            { "text": "ber?","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Who shall praise Thee in the grave?",
+          "display": "Who shall praise Thee in the grave?",
+          "tokens": [
+            { "text": "Who","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "praise","syllabic": "single"},
+            { "text": "Thee","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "grave?","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Pity, Lord, my sad condition;",
+          "display": "Pity, Lord, my sad condition;",
+          "tokens": [
+            { "text": "Pit","syllabic": "begin"},
+            { "text": "y,","syllabic": "end"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "sad","syllabic": "single"},
+            { "text": "con","syllabic": "begin"},
+            { "text": "di","syllabic": "middle"},
+            { "text": "tion;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "I am weary and distressed;",
+          "display": "I am weary and distressed;",
+          "tokens": [
+            { "text": "I","syllabic": "single"},
+            { "text": "am","syllabic": "single"},
+            { "text": "wea","syllabic": "begin"},
+            { "text": "ry","syllabic": "end"},
+            { "text": "and","syllabic": "single"},
+            { "text": "dis","syllabic": "begin"},
+            { "text": "tressed;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Many adversaries vex me,",
+          "display": "Many adversaries vex me,",
+          "tokens": [
+            { "text": "Man","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "ad","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "sa","syllabic": "middle"},
+            { "text": "ries","syllabic": "end"},
+            { "text": "vex","syllabic": "single"},
+            { "text": "me,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Weeping, I can find no rest.",
+          "display": "Weeping, I can find no rest.",
+          "tokens": [
+            { "text": "Weep","syllabic": "begin"},
+            { "text": "ing,","syllabic": "end"},
+            { "text": "I","syllabic": "single"},
+            { "text": "can","syllabic": "single"},
+            { "text": "find","syllabic": "single"},
+            { "text": "no","syllabic": "single"},
+            { "text": "rest.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Now the foes that seek to harm me,",
+          "display": "Now the foes that seek to harm me,",
+          "tokens": [
+            { "text": "Now","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "foes","syllabic": "single"},
+            { "text": "that","syllabic": "single"},
+            { "text": "seek","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "harm","syllabic": "single"},
+            { "text": "me,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Quickly put to shame, shall flee,",
+          "display": "Quickly put to shame, shall flee,",
+          "tokens": [
+            { "text": "Quick","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "put","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "shame,","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "flee,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "For the Lord hath heard my weeping,",
+          "display": "For the Lord hath heard my weeping,",
+          "tokens": [
+            { "text": "For","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "hath","syllabic": "single"},
+            { "text": "heard","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "weep","syllabic": "begin"},
+            { "text": "ing,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "And He will regard my plea.",
+          "display": "And He will regard my plea.",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "He","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "gard","syllabic": "end"},
+            { "text": "my","syllabic": "single"},
+            { "text": "plea.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ]
+}

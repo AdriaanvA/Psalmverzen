@@ -1,0 +1,341 @@
+{
+  "book": "liederen",
+  "number": 2,
+  "title": "Ach, blijf met Uw genade",
+  "melodyFile": "content/melodies/Lied002.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Ach, blijf met Uw genade,",
+          "display": "Ach, blijf met Uw genade,",
+          "tokens": [
+            { "text": "Ach,","syllabic": "single"},
+            { "text": "blijf","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "na","syllabic": "middle"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Heer' Jezus, ons nabij,",
+          "display": "Heer' Jezus, ons nabij,",
+          "tokens": [
+            { "text": "Heer'","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus,","syllabic": "end"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "bij,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "opdat ons nimmer schade",
+          "display": "opdat ons nimmer schade",
+          "tokens": [
+            { "text": "op","syllabic": "begin"},
+            { "text": "dat","syllabic": "end"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "nim","syllabic": "begin"},
+            { "text": "mer","syllabic": "end"},
+            { "text": "scha","syllabic": "begin"},
+            { "text": "de","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "des bozen heerschappij!",
+          "display": "des bozen heerschappij!",
+          "tokens": [
+            { "text": "des","syllabic": "single"},
+            { "text": "bo","syllabic": "begin"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "heer","syllabic": "begin"},
+            { "text": "schap","syllabic": "middle"},
+            { "text": "pij!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Woon met Uw levenswoorden,",
+          "display": "Woon met Uw levenswoorden,",
+          "tokens": [
+            { "text": "Woon","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "vens","syllabic": "middle"},
+            { "text": "woor","syllabic": "middle"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Verlosser, bij ons in,",
+          "display": "Verlosser, bij ons in,",
+          "tokens": [
+            { "text": "Ver","syllabic": "begin"},
+            { "text": "los","syllabic": "middle"},
+            { "text": "ser,","syllabic": "end"},
+            { "text": "bij","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "in,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "en trek ons met de koorden",
+          "display": "en trek ons met de koorden",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "trek","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "koor","syllabic": "begin"},
+            { "text": "den","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "van Uwe zondaarsmin!",
+          "display": "van Uwe zondaarsmin!",
+          "tokens": [
+            { "text": "van","syllabic": "single"},
+            { "text": "U","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "daars","syllabic": "middle"},
+            { "text": "min!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Ach, licht ons met Uw stralen,",
+          "display": "Ach, licht ons met Uw stralen,",
+          "tokens": [
+            { "text": "Ach,","syllabic": "single"},
+            { "text": "licht","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "stra","syllabic": "begin"},
+            { "text": "len,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Gij, Licht der wereld, voor,",
+          "display": "Gij, Licht der wereld, voor,",
+          "tokens": [
+            { "text": "Gij,","syllabic": "single"},
+            { "text": "Licht","syllabic": "single"},
+            { "text": "der","syllabic": "single"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "reld,","syllabic": "end"},
+            { "text": "voor,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "opdat wij niet verdwalen",
+          "display": "opdat wij niet verdwalen",
+          "tokens": [
+            { "text": "op","syllabic": "begin"},
+            { "text": "dat","syllabic": "end"},
+            { "text": "wij","syllabic": "single"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "dwa","syllabic": "middle"},
+            { "text": "len","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "of struik'len op ons spoor!",
+          "display": "of struik'len op ons spoor!",
+          "tokens": [
+            { "text": "of","syllabic": "single"},
+            { "text": "struik'","syllabic": "begin"},
+            { "text": "len","syllabic": "end"},
+            { "text": "op","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "spoor!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Vervul met Uwe zegen",
+          "display": "Vervul met Uwe zegen",
+          "tokens": [
+            { "text": "Ver","syllabic": "begin"},
+            { "text": "vul","syllabic": "end"},
+            { "text": "met","syllabic": "single"},
+            { "text": "U","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "ze","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "onz' armoe, rijke Heer',",
+          "display": "onz' armoe, rijke Heer',",
+          "tokens": [
+            { "text": "onz'","syllabic": "single"},
+            { "text": "ar","syllabic": "begin"},
+            { "text": "moe,","syllabic": "end"},
+            { "text": "rij","syllabic": "begin"},
+            { "text": "ke","syllabic": "end"},
+            { "text": "Heer',","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "en zend op onze wegen",
+          "display": "en zend op onze wegen",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "zend","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ze","syllabic": "end"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Uw kracht en goedheid neer!",
+          "display": "Uw kracht en goedheid neer!",
+          "tokens": [
+            { "text": "Uw","syllabic": "single"},
+            { "text": "kracht","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "goed","syllabic": "begin"},
+            { "text": "heid","syllabic": "end"},
+            { "text": "neer!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Ach, neem ons in Uw hoede,",
+          "display": "Ach, neem ons in Uw hoede,",
+          "tokens": [
+            { "text": "Ach,","syllabic": "single"},
+            { "text": "neem","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "hoe","syllabic": "begin"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Gij onverwinb're Held,",
+          "display": "Gij onverwinb're Held,",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "winb'","syllabic": "middle"},
+            { "text": "re","syllabic": "end"},
+            { "text": "Held,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "en weer des satans woede",
+          "display": "en weer des satans woede",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "weer","syllabic": "single"},
+            { "text": "des","syllabic": "single"},
+            { "text": "sa","syllabic": "begin"},
+            { "text": "tans","syllabic": "end"},
+            { "text": "woe","syllabic": "begin"},
+            { "text": "de","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en 's werelds boos geweld!",
+          "display": "en 's werelds boos geweld!",
+          "tokens": [
+            { "text": "en 's","syllabic": "single"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "relds","syllabic": "end"},
+            { "text": "boos","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "weld!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "raw": "Ach, blijf ons met Uw trouwe",
+          "display": "Ach, blijf ons met Uw trouwe",
+          "tokens": [
+            { "text": "Ach,","syllabic": "single"},
+            { "text": "blijf","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "trou","syllabic": "begin"},
+            { "text": "we","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "nabij, Heer', groot en goed,",
+          "display": "nabij, Heer', groot en goed,",
+          "tokens": [
+            { "text": "na","syllabic": "begin"},
+            { "text": "bij,","syllabic": "end"},
+            { "text": "Heer',","syllabic": "single"},
+            { "text": "groot","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "goed,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "op wien ons harte bouwe",
+          "display": "op wien ons harte bouwe",
+          "tokens": [
+            { "text": "op","syllabic": "single"},
+            { "text": "wien","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "har","syllabic": "begin"},
+            { "text": "te","syllabic": "end"},
+            { "text": "bou","syllabic": "begin"},
+            { "text": "we","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "met onbezweken moed!",
+          "display": "met onbezweken moed!",
+          "tokens": [
+            { "text": "met","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "be","syllabic": "middle"},
+            { "text": "zwe","syllabic": "middle"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "moed!","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: Josua Stegmann (1588-1632), vertaling N. Beets (1814-1903). Melodie: M. Vulpius (1560-1615). Tot Zijn Eer 2."
+}

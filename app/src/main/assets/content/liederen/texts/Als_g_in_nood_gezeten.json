@@ -1,0 +1,213 @@
+{
+  "book": "liederen",
+  "number": 1,
+  "title": "Als g' in nood gezeten",
+  "melodyFile": "content/melodies/Lied001.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Als g' in nood gezeten, geen uitkomst ziet,",
+          "display": "Als g' in nood gezeten, geen uitkomst ziet,",
+          "tokens": [
+            { "text": "Als","syllabic": "single"},
+            { "text": "g' in","syllabic": "single"},
+            { "text": "nood","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "ze","syllabic": "middle"},
+            { "text": "ten,","syllabic": "end"},
+            { "text": "geen","syllabic": "single"},
+            { "text": "uit","syllabic": "begin"},
+            { "text": "komst","syllabic": "end"},
+            { "text": "ziet,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Wil dan nooit vergeten: God verlaat u niet.",
+          "display": "Wil dan nooit vergeten: God verlaat u niet.",
+          "tokens": [
+            { "text": "Wil","syllabic": "single"},
+            { "text": "dan","syllabic": "single"},
+            { "text": "nooit","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "ten:","syllabic": "end"},
+            { "text": "God","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "laat","syllabic": "end"},
+            { "text": "u","syllabic": "single"},
+            { "text": "niet.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Vrees toch geen nood! 's Heeren trouw is groot,",
+          "display": "Vrees toch geen nood! 's Heeren trouw is groot,",
+          "tokens": [
+            { "text": "Vrees","syllabic": "single"},
+            { "text": "toch","syllabic": "single"},
+            { "text": "geen","syllabic": "single"},
+            { "text": "nood!","syllabic": "single"},
+            { "text": "'s Hee","syllabic": "begin"},
+            { "text": "ren","syllabic": "end"},
+            { "text": "trouw","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "groot,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "En op 't nacht'lijk duister, volgt het morgenrood.",
+          "display": "En op 't nacht'lijk duister, volgt het morgenrood.",
+          "tokens": [
+            { "text": "En","syllabic": "single"},
+            { "text": "op 't","syllabic": "single"},
+            { "text": "nacht'","syllabic": "begin"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "duis","syllabic": "begin"},
+            { "text": "ter,","syllabic": "end"},
+            { "text": "volgt","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "mor","syllabic": "begin"},
+            { "text": "gen","syllabic": "middle"},
+            { "text": "rood.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Schoon stormen woeden, ducht toch geen kwaad;",
+          "display": "Schoon stormen woeden, ducht toch geen kwaad;",
+          "tokens": [
+            { "text": "Schoon","syllabic": "single"},
+            { "text": "stor","syllabic": "begin"},
+            { "text": "men","syllabic": "end"},
+            { "text": "woe","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"},
+            { "text": "ducht","syllabic": "single"},
+            { "text": "toch","syllabic": "single"},
+            { "text": "geen","syllabic": "single"},
+            { "text": "kwaad;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "God zal u behoeden, uw toeverlaat.",
+          "display": "God zal u behoeden, uw toeverlaat.",
+          "tokens": [
+            { "text": "God","syllabic": "single"},
+            { "text": "zal","syllabic": "single"},
+            { "text": "u","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "hoe","syllabic": "middle"},
+            { "text": "den,","syllabic": "end"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "toe","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "laat.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "God blijft voor u zorgen; Goed is de Heer',",
+          "display": "God blijft voor u zorgen; Goed is de Heer',",
+          "tokens": [
+            { "text": "God","syllabic": "single"},
+            { "text": "blijft","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "u","syllabic": "single"},
+            { "text": "zor","syllabic": "begin"},
+            { "text": "gen;","syllabic": "end"},
+            { "text": "Goed","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "Heer',","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "En met elken morgen, keert Zijn goedheid weêr.",
+          "display": "En met elken morgen, keert Zijn goedheid weêr.",
+          "tokens": [
+            { "text": "En","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "el","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "mor","syllabic": "begin"},
+            { "text": "gen,","syllabic": "end"},
+            { "text": "keert","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "goed","syllabic": "begin"},
+            { "text": "heid","syllabic": "end"},
+            { "text": "weêr.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Schoon g' in 't verdriet, nergens uitkomst ziet,",
+          "display": "Schoon g' in 't verdriet, nergens uitkomst ziet,",
+          "tokens": [
+            { "text": "Schoon","syllabic": "single"},
+            { "text": "g' in 't","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "driet,","syllabic": "end"},
+            { "text": "ner","syllabic": "begin"},
+            { "text": "gens","syllabic": "end"},
+            { "text": "uit","syllabic": "begin"},
+            { "text": "komst","syllabic": "end"},
+            { "text": "ziet,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Grooter dan de Helper, is de nood toch niet.",
+          "display": "Grooter dan de Helper, is de nood toch niet.",
+          "tokens": [
+            { "text": "Groo","syllabic": "begin"},
+            { "text": "ter","syllabic": "end"},
+            { "text": "dan","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "Hel","syllabic": "begin"},
+            { "text": "per,","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "nood","syllabic": "single"},
+            { "text": "toch","syllabic": "single"},
+            { "text": "niet.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Wat ons ontviele, Redder in nood!",
+          "display": "Wat ons ontviele, Redder in nood!",
+          "tokens": [
+            { "text": "Wat","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "vie","syllabic": "middle"},
+            { "text": "le,","syllabic": "end"},
+            { "text": "Red","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "nood!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Red slechts onze ziele, uit zonde en dood.",
+          "display": "Red slechts onze ziele, uit zonde en dood.",
+          "tokens": [
+            { "text": "Red","syllabic": "single"},
+            { "text": "slechts","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ze","syllabic": "end"},
+            { "text": "zie","syllabic": "begin"},
+            { "text": "le,","syllabic": "end"},
+            { "text": "uit","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "de en","syllabic": "end"},
+            { "text": "dood.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Opgenomen in de Zangbundel van Johannes de Heer (nr. 7)."
+}

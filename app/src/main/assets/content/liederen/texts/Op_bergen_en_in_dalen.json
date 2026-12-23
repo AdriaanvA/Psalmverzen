@@ -1,0 +1,431 @@
+{
+  "book": "liederen",
+  "number": 8,
+  "title": "Op bergen en in dalen",
+  "melodyFile": "content/melodies/Lied008.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Op bergen en in dalen,",
+          "display": "Op bergen en in dalen,",
+          "tokens": [
+            { "text": "Op","syllabic": "single"},
+            { "text": "ber","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "en","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "da","syllabic": "begin"},
+            { "text": "len,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en overal is God!",
+          "display": "en overal is God!",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "al","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "God!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Waar wij ook immer dwalen,",
+          "display": "Waar wij ook immer dwalen,",
+          "tokens": [
+            { "text": "Waar","syllabic": "single"},
+            { "text": "wij","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "im","syllabic": "begin"},
+            { "text": "mer","syllabic": "end"},
+            { "text": "dwa","syllabic": "begin"},
+            { "text": "len,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "of zitten, daar is God;",
+          "display": "of zitten, daar is God;",
+          "tokens": [
+            { "text": "of","syllabic": "single"},
+            { "text": "zit","syllabic": "begin"},
+            { "text": "ten,","syllabic": "end"},
+            { "text": "daar","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "God;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Waar mijn gedachten zweven,",
+          "display": "Waar mijn gedachten zweven,",
+          "tokens": [
+            { "text": "Waar","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "dach","syllabic": "middle"},
+            { "text": "ten","syllabic": "end"},
+            { "text": "zwe","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "of stijgen, daar is God;",
+          "display": "of stijgen, daar is God;",
+          "tokens": [
+            { "text": "of","syllabic": "single"},
+            { "text": "stij","syllabic": "begin"},
+            { "text": "gen,","syllabic": "end"},
+            { "text": "daar","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "God;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Omlaag en hoog verheven,",
+          "display": "Omlaag en hoog verheven,",
+          "tokens": [
+            { "text": "Om","syllabic": "begin"},
+            { "text": "laag","syllabic": "end"},
+            { "text": "en","syllabic": "single"},
+            { "text": "hoog","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "he","syllabic": "middle"},
+            { "text": "ven,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "ja, overal is God!",
+          "display": "ja, overal is God!",
+          "tokens": [
+            { "text": "ja,","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "al","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "God!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Zijn trouwe Vaderogen",
+          "display": "Zijn trouwe Vaderogen",
+          "tokens": [
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "trou","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der","syllabic": "middle"},
+            { "text": "o","syllabic": "middle"},
+            { "text": "gen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "zien alles van nabij;",
+          "display": "zien alles van nabij;",
+          "tokens": [
+            { "text": "zien","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "les","syllabic": "end"},
+            { "text": "van","syllabic": "single"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "bij;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Wie steunt op Zijn vermogen,",
+          "display": "Wie steunt op Zijn vermogen,",
+          "tokens": [
+            { "text": "Wie","syllabic": "single"},
+            { "text": "steunt","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "mo","syllabic": "middle"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "die dekt en zegent Hij:",
+          "display": "die dekt en zegent Hij:",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "dekt","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "ze","syllabic": "begin"},
+            { "text": "gent","syllabic": "end"},
+            { "text": "Hij:","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Hij hoort de jonge raven,",
+          "display": "Hij hoort de jonge raven,",
+          "tokens": [
+            { "text": "Hij","syllabic": "single"},
+            { "text": "hoort","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "jon","syllabic": "begin"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "ra","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "bekleedt met gras het dal;",
+          "display": "bekleedt met gras het dal;",
+          "tokens": [
+            { "text": "be","syllabic": "begin"},
+            { "text": "kleedt","syllabic": "end"},
+            { "text": "met","syllabic": "single"},
+            { "text": "gras","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "dal;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Heeft zelfs voor wormen gaven,",
+          "display": "Heeft zelfs voor wormen gaven,",
+          "tokens": [
+            { "text": "Heeft","syllabic": "single"},
+            { "text": "zelfs","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "wor","syllabic": "begin"},
+            { "text": "men","syllabic": "end"},
+            { "text": "ga","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "ja, zorgt voor 't gans heelal.",
+          "display": "ja, zorgt voor 't gans heelal.",
+          "tokens": [
+            { "text": "ja,","syllabic": "single"},
+            { "text": "zorgt","syllabic": "single"},
+            { "text": "voor 't","syllabic": "single"},
+            { "text": "gans","syllabic": "single"},
+            { "text": "heel","syllabic": "begin"},
+            { "text": "al.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Gij aardrijks woest gewemel,",
+          "display": "Gij aardrijks woest gewemel,",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "aard","syllabic": "begin"},
+            { "text": "rijks","syllabic": "end"},
+            { "text": "woest","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "we","syllabic": "middle"},
+            { "text": "mel,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "gij, die in 't water zweeft,",
+          "display": "gij, die in 't water zweeft,",
+          "tokens": [
+            { "text": "gij,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "in 't","syllabic": "single"},
+            { "text": "wa","syllabic": "begin"},
+            { "text": "ter","syllabic": "end"},
+            { "text": "zweeft,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "of onder Zijnen hemel,",
+          "display": "of onder Zijnen hemel,",
+          "tokens": [
+            { "text": "of","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "Zij","syllabic": "begin"},
+            { "text": "nen","syllabic": "end"},
+            { "text": "he","syllabic": "begin"},
+            { "text": "mel,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "of in Zijn' hemel leeft,",
+          "display": "of in Zijn' hemel leeft,",
+          "tokens": [
+            { "text": "of","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Zijn'","syllabic": "single"},
+            { "text": "he","syllabic": "begin"},
+            { "text": "mel","syllabic": "end"},
+            { "text": "leeft,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "gij alle Zijne werken",
+          "display": "gij alle Zijne werken",
+          "tokens": [
+            { "text": "gij","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "le","syllabic": "end"},
+            { "text": "Zij","syllabic": "begin"},
+            { "text": "ne","syllabic": "end"},
+            { "text": "wer","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "ontdekt bij dag en nacht,",
+          "display": "ontdekt bij dag en nacht,",
+          "tokens": [
+            { "text": "ont","syllabic": "begin"},
+            { "text": "dekt","syllabic": "end"},
+            { "text": "bij","syllabic": "single"},
+            { "text": "dag","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "nacht,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "in 't voeden, hoeden, sterken,",
+          "display": "in 't voeden, hoeden, sterken,",
+          "tokens": [
+            { "text": "in 't","syllabic": "single"},
+            { "text": "voe","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"},
+            { "text": "hoe","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"},
+            { "text": "ster","syllabic": "begin"},
+            { "text": "ken,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "de goedheid Zijner macht.",
+          "display": "de goedheid Zijner macht.",
+          "tokens": [
+            { "text": "de","syllabic": "single"},
+            { "text": "goed","syllabic": "begin"},
+            { "text": "heid","syllabic": "end"},
+            { "text": "Zij","syllabic": "begin"},
+            { "text": "ner","syllabic": "end"},
+            { "text": "macht.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Roem, Christen! aan mijn slinke",
+          "display": "Roem, Christen! aan mijn slinke",
+          "tokens": [
+            { "text": "Roem,","syllabic": "single"},
+            { "text": "Chris","syllabic": "begin"},
+            { "text": "ten!","syllabic": "end"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "slin","syllabic": "begin"},
+            { "text": "ke","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en rechter zijd' is God;",
+          "display": "en rechter zijd' is God;",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "rech","syllabic": "begin"},
+            { "text": "ter","syllabic": "end"},
+            { "text": "zijd'","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "God;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Waar 'k machtloos nederzinke,",
+          "display": "Waar 'k machtloos nederzinke,",
+          "tokens": [
+            { "text": "Waar 'k","syllabic": "single"},
+            { "text": "macht","syllabic": "begin"},
+            { "text": "loos","syllabic": "end"},
+            { "text": "ne","syllabic": "begin"},
+            { "text": "der","syllabic": "middle"},
+            { "text": "zin","syllabic": "middle"},
+            { "text": "ke,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "of bitter lijd', is God:",
+          "display": "of bitter lijd', is God:",
+          "tokens": [
+            { "text": "of","syllabic": "single"},
+            { "text": "bit","syllabic": "begin"},
+            { "text": "ter","syllabic": "end"},
+            { "text": "lijd',","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "God:","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Waar trouwe vriendenhanden",
+          "display": "Waar trouwe vriendenhanden",
+          "tokens": [
+            { "text": "Waar","syllabic": "single"},
+            { "text": "trou","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "vrien","syllabic": "begin"},
+            { "text": "den","syllabic": "middle"},
+            { "text": "han","syllabic": "middle"},
+            { "text": "den","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "niet redden, daar is God;",
+          "display": "niet redden, daar is God;",
+          "tokens": [
+            { "text": "niet","syllabic": "single"},
+            { "text": "red","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"},
+            { "text": "daar","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "God;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "In dood en doodse banden,",
+          "display": "In dood en doodse banden,",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "dood","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "dood","syllabic": "begin"},
+            { "text": "se","syllabic": "end"},
+            { "text": "ban","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "ja, overal is God!",
+          "display": "ja, overal is God!",
+          "tokens": [
+            { "text": "ja,","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "al","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "God!","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: J.A. Cramer (1723-1788), vertaling A. van den Berg (1733-1807). Melodie: C. de Pauw (1739-1803). Tot Zijn Eer 79."
+}

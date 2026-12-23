@@ -1,0 +1,356 @@
+{
+  "book": "liederen",
+  "number": 15,
+  "title": "Blijf bij mij, Heer'",
+  "melodyFile": "content/melodies/Lied015.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Blijf bij mij, Heer', want d' avond is nabij.",
+          "display": "Blijf bij mij, Heer', want d' avond is nabij.",
+          "tokens": [
+            { "text": "Blijf","syllabic": "single"},
+            { "text": "bij","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"},
+            { "text": "Heer',","syllabic": "single"},
+            { "text": "want","syllabic": "single"},
+            { "text": "d' a","syllabic": "begin"},
+            { "text": "vond","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "bij.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "De dag verduistert, Heere, blijf bij mij!",
+          "display": "De dag verduistert, Heere, blijf bij mij!",
+          "tokens": [
+            { "text": "De","syllabic": "single"},
+            { "text": "dag","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "duis","syllabic": "middle"},
+            { "text": "tert,","syllabic": "end"},
+            { "text": "Hee","syllabic": "begin"},
+            { "text": "re,","syllabic": "end"},
+            { "text": "blijf","syllabic": "single"},
+            { "text": "bij","syllabic": "single"},
+            { "text": "mij!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Als and're hulp m' ontbreekt, geluk m' ontvliedt,",
+          "display": "Als and're hulp m' ontbreekt, geluk m' ontvliedt,",
+          "tokens": [
+            { "text": "Als","syllabic": "single"},
+            { "text": "and'","syllabic": "begin"},
+            { "text": "re","syllabic": "end"},
+            { "text": "hulp","syllabic": "single"},
+            { "text": "m' ont","syllabic": "begin"},
+            { "text": "breekt,","syllabic": "end"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "luk","syllabic": "end"},
+            { "text": "m' ont","syllabic": "begin"},
+            { "text": "vliedt,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "der hulpelozen hulp, verlaat mij niet!",
+          "display": "der hulpelozen hulp, verlaat mij niet!",
+          "tokens": [
+            { "text": "der","syllabic": "single"},
+            { "text": "hul","syllabic": "begin"},
+            { "text": "pe","syllabic": "middle"},
+            { "text": "lo","syllabic": "middle"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "hulp,","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "laat","syllabic": "end"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "niet!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Weldra verloopt des levens kort getij,",
+          "display": "Weldra verloopt des levens kort getij,",
+          "tokens": [
+            { "text": "Wel","syllabic": "begin"},
+            { "text": "dra","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "loopt","syllabic": "end"},
+            { "text": "des","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "vens","syllabic": "end"},
+            { "text": "kort","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "tij,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "vreugde verdoft, de glorie gaat voorbij.",
+          "display": "vreugde verdoft, de glorie gaat voorbij.",
+          "tokens": [
+            { "text": "vreug","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "doft,","syllabic": "end"},
+            { "text": "de","syllabic": "single"},
+            { "text": "glo","syllabic": "begin"},
+            { "text": "rie","syllabic": "end"},
+            { "text": "gaat","syllabic": "single"},
+            { "text": "voor","syllabic": "begin"},
+            { "text": "bij.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Alles verzinkt, waar ik mij henen keer:",
+          "display": "Alles verzinkt, waar ik mij henen keer:",
+          "tokens": [
+            { "text": "Al","syllabic": "begin"},
+            { "text": "les","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "zinkt,","syllabic": "end"},
+            { "text": "waar","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "he","syllabic": "begin"},
+            { "text": "nen","syllabic": "end"},
+            { "text": "keer:","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Gij houdt Uw trouwe, o blijf bij mij, Heer'!",
+          "display": "Gij houdt Uw trouwe, o blijf bij mij, Heer'!",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "houdt","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "trou","syllabic": "begin"},
+            { "text": "we,","syllabic": "end"},
+            { "text": "o","syllabic": "single"},
+            { "text": "blijf","syllabic": "single"},
+            { "text": "bij","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"},
+            { "text": "Heer'!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "'k Heb U altijd van node, dag en nacht,",
+          "display": "'k Heb U altijd van node, dag en nacht,",
+          "tokens": [
+            { "text": "'k Heb","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "tijd","syllabic": "end"},
+            { "text": "van","syllabic": "single"},
+            { "text": "no","syllabic": "begin"},
+            { "text": "de,","syllabic": "end"},
+            { "text": "dag","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "nacht,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "slechts Uw genâ verwint des bozen macht.",
+          "display": "slechts Uw genâ verwint des bozen macht.",
+          "tokens": [
+            { "text": "slechts","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "nâ","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "wint","syllabic": "end"},
+            { "text": "des","syllabic": "single"},
+            { "text": "bo","syllabic": "begin"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "macht.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Wie kan als Gij mijn gids en sterkte zijn?",
+          "display": "Wie kan als Gij mijn gids en sterkte zijn?",
+          "tokens": [
+            { "text": "Wie","syllabic": "single"},
+            { "text": "kan","syllabic": "single"},
+            { "text": "als","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "gids","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "sterk","syllabic": "begin"},
+            { "text": "te","syllabic": "end"},
+            { "text": "zijn?","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Blijf bij mij, Heer', in nacht en zonneschijn!",
+          "display": "Blijf bij mij, Heer', in nacht en zonneschijn!",
+          "tokens": [
+            { "text": "Blijf","syllabic": "single"},
+            { "text": "bij","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"},
+            { "text": "Heer',","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "nacht","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "ne","syllabic": "middle"},
+            { "text": "schijn!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Geen vijand vrees ik, als Gij bij mij zijt,",
+          "display": "Geen vijand vrees ik, als Gij bij mij zijt,",
+          "tokens": [
+            { "text": "Geen","syllabic": "single"},
+            { "text": "vij","syllabic": "begin"},
+            { "text": "and","syllabic": "end"},
+            { "text": "vrees","syllabic": "single"},
+            { "text": "ik,","syllabic": "single"},
+            { "text": "als","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "bij","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "zijt,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "tranen en leed zijn zonder bitterheid.",
+          "display": "tranen en leed zijn zonder bitterheid.",
+          "tokens": [
+            { "text": "tra","syllabic": "begin"},
+            { "text": "nen","syllabic": "end"},
+            { "text": "en","syllabic": "single"},
+            { "text": "leed","syllabic": "single"},
+            { "text": "zijn","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "bit","syllabic": "begin"},
+            { "text": "ter","syllabic": "middle"},
+            { "text": "heid.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Waar is, o dood, uw schrik, graf, waar uw eer?",
+          "display": "Waar is, o dood, uw schrik, graf, waar uw eer?",
+          "tokens": [
+            { "text": "Waar","syllabic": "single"},
+            { "text": "is,","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "dood,","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "schrik,","syllabic": "single"},
+            { "text": "graf,","syllabic": "single"},
+            { "text": "waar","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "eer?","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Meer dan verwinnaar blijf ik in de Heer'.",
+          "display": "Meer dan verwinnaar blijf ik in de Heer'.",
+          "tokens": [
+            { "text": "Meer","syllabic": "single"},
+            { "text": "dan","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "win","syllabic": "middle"},
+            { "text": "naar","syllabic": "end"},
+            { "text": "blijf","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "Heer'.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Houd hoog Uw kruis voor mijn verdonk'rend oog,",
+          "display": "Houd hoog Uw kruis voor mijn verdonk'rend oog,",
+          "tokens": [
+            { "text": "Houd","syllabic": "single"},
+            { "text": "hoog","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "kruis","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "donk'","syllabic": "middle"},
+            { "text": "rend","syllabic": "end"},
+            { "text": "oog,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Licht in den schemer, leid mij naar omhoog!",
+          "display": "Licht in den schemer, leid mij naar omhoog!",
+          "tokens": [
+            { "text": "Licht","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "den","syllabic": "single"},
+            { "text": "sche","syllabic": "begin"},
+            { "text": "mer,","syllabic": "end"},
+            { "text": "leid","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "naar","syllabic": "single"},
+            { "text": "om","syllabic": "begin"},
+            { "text": "hoog!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "De morgen daagt, de schaduw gaat voorbij:",
+          "display": "De morgen daagt, de schaduw gaat voorbij:",
+          "tokens": [
+            { "text": "De","syllabic": "single"},
+            { "text": "mor","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "daagt,","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "scha","syllabic": "begin"},
+            { "text": "duw","syllabic": "end"},
+            { "text": "gaat","syllabic": "single"},
+            { "text": "voor","syllabic": "begin"},
+            { "text": "bij:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "in dood en leven, Heer', blijf mij nabij!",
+          "display": "in dood en leven, Heer', blijf mij nabij!",
+          "tokens": [
+            { "text": "in","syllabic": "single"},
+            { "text": "dood","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"},
+            { "text": "Heer',","syllabic": "single"},
+            { "text": "blijf","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "bij!","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: H.F. Lyte (1793-1847), Nederlandse vertaling meer dan 70 jaar oud. Melodie: Eventide, W.H. Monk (1823-1889). Tot Zijn Eer 13."
+}

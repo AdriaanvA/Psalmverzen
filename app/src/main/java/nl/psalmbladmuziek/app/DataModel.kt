@@ -4,6 +4,8 @@ import android.content.Context
 import android.os.Handler
 import android.os.Looper
 import org.json.JSONObject
+import java.text.Collator
+import java.util.Locale
 
 data class Verse(
     val type: String,
@@ -11,7 +13,8 @@ data class Verse(
     val verse: Int,
     val fileName: String,
     val firstLine: String,
-    val title: String = ""
+    val title: String = "",
+    val textFile: String = ""
 )
 
 data class VerseGroup(
@@ -31,6 +34,8 @@ Waar de oorspronkelijke tekst weinig woorden bevatte, is gebruikgemaakt van herh
 
 Deze berijmingen beogen de bijbelse liederen zo getrouw mogelijk weer te geven binnen de Nederlandse gereformeerde psalm- en gezangtraditie."""
 
+const val LIEDEREN_ABOUT = """Deze categorie bevat enkele bekende christelijke liederen."""
+
 const val PSALTERS_ABOUT = """De Psalter van 1912 (The Psalter 1912) is een invloedrijk Engelstalig psalmboek met berijmde psalmen, oorspronkelijk uitgegeven door Noord-Amerikaanse kerken. Het wordt tot op de dag van vandaag veel gebruikt in orthodox-gereformeerde kerken van Nederlandse afkomst in Noord-Amerika en daarbuiten."""
 
 
@@ -38,10 +43,26 @@ object HymnRepository {
     const val PSALMS_TITLE = "Psalmen"
     const val HYMNS_TITLE = "Enige gezangen"
     const val PSALTERS_TITLE = "Psalters"
+    const val LIEDEREN_TITLE = "Liederen"
+
+    /** Gezang 14 en verder = Schriftliederen (bèta-inhoud). */
+    const val SCHRIFTLIEDEREN_FROM = 14
+
+    fun isHiddenSchriftlied(context: Context, type: String, number: Int): Boolean =
+        type == "Gezang" && number >= SCHRIFTLIEDEREN_FROM && !AppSettings.showSchriftliederen(context)
 
     fun bookTitles(context: Context): List<String> = buildList {
         add(PSALMS_TITLE)
         add(HYMNS_TITLE)
+        if (AppSettings.showPsalters(context)) add(PSALTERS_TITLE)
+        if (AppSettings.showLiederen(context)) add(LIEDEREN_TITLE)
+    }
+
+    private val titleCollator: Collator = Collator.getInstance(Locale.forLanguageTag("nl"))
+
+    /** Liederen staan op titel (zonder voorloop-apostrof, bv. 't Oog omhoog); overzicht en vorige/volgende delen deze volgorde. */
+    val liedTitleComparator: Comparator<String> = Comparator { a, b ->
+        titleCollator.compare(a.trimStart('\'', '’'), b.trimStart('\'', '’'))
     }
 
     @Volatile
@@ -193,30 +214,39 @@ object HymnRepository {
         return versesByTypeNumberCache["$type-$number"].orEmpty()
     }
 
-    /** Beschikbare (niet-uitgeschakelde) nummers van een boektype, oplopend gesorteerd.
-     *  Gebruikt voor de psalm-/gezang-keuzelijst in de bladmuziek. */
+    /** Tekstbestand uit het manifest (bv. liederen op titel), of null voor het standaardpad. */
+    fun textFileFor(type: String, number: Int): String? =
+        versesFor(type, number).firstOrNull { it.textFile.isNotBlank() }?.textFile
+
+    /** Beschikbare (niet-uitgeschakelde) nummers van een boektype in navigatievolgorde
+     *  (oplopend; liederen alfabetisch op titel). */
     fun availableNumbers(type: String): List<Int> = allVerses()
         .filter { it.type == type && !isHymnDisabled(it.type, it.number) }
         .map { it.number }
         .distinct()
-        .sorted()
 
     fun groupsForBook(bookTitle: String): List<VerseGroup> = groupedVersesForBook(bookTitle)
         .filter { it.verses.isNotEmpty() }
 
-    fun nextVerse(currentFileName: String): Verse? = adjacentVerse(currentFileName, offset = 1)
+    fun nextVerse(context: Context, currentFileName: String): Verse? =
+        adjacentVerse(context, currentFileName, offset = 1)
 
-    fun previousVerse(currentFileName: String): Verse? = adjacentVerse(currentFileName, offset = -1)
+    fun previousVerse(context: Context, currentFileName: String): Verse? =
+        adjacentVerse(context, currentFileName, offset = -1)
 
-    private fun adjacentVerse(currentFileName: String, offset: Int): Verse? {
+    private fun adjacentVerse(context: Context, currentFileName: String, offset: Int): Verse? {
         val verses = allVerses()
         val currentIndex = indexByFileNameCache[currentFileName] ?: return null
-        // Sla verzen van uitgeschakelde liederen (bv. Gezang 22) over, zodat je er
-        // via vorige/volgende niet alsnog belandt.
+        // Alleen categorieën met een zichtbaar tabblad; verborgen Liederen/Psalters/Schriftliederen
+        // en uitgeschakelde gezangen (bv. Gezang 22) mogen niet via vorige/volgende opduiken.
+        val visibleTypes = bookTitles(context).map { typeForBook(it) }.toSet()
         var targetIndex = Math.floorMod(currentIndex + offset, verses.size)
         while (targetIndex != currentIndex) {
             val candidate = verses[targetIndex]
-            if (!isHymnDisabled(candidate.type, candidate.number)) return candidate
+            if (candidate.type in visibleTypes &&
+                !isHymnDisabled(candidate.type, candidate.number) &&
+                !isHiddenSchriftlied(context, candidate.type, candidate.number)
+            ) return candidate
             targetIndex = Math.floorMod(targetIndex + offset, verses.size)
         }
         return null
@@ -224,9 +254,17 @@ object HymnRepository {
 
     private fun allVerses(): List<Verse> {
         allVersesCache?.let { return it }
+        val liedTitleOrder = Comparator<Verse> { a, b ->
+            if (a.type == "Lied" && b.type == "Lied") liedTitleComparator.compare(a.title, b.title) else 0
+        }
         val built = bundledVerses
             .distinctBy { "${it.type}-${it.number}-${it.verse}" }
-            .sortedWith(compareBy<Verse> { bookOrder(it.type) }.thenBy { it.number }.thenBy { it.verse })
+            .sortedWith(
+                compareBy<Verse> { bookOrder(it.type) }
+                    .then(liedTitleOrder)
+                    .thenBy { it.number }
+                    .thenBy { it.verse }
+            )
         // built is al gesorteerd op nummer+vers, dus groupBy levert per lied gesorteerde lijsten.
         verseByFileNameCache = built.associateBy { it.fileName }
         versesByTypeNumberCache = built.groupBy { "${it.type}-${it.number}" }
@@ -238,6 +276,7 @@ object HymnRepository {
     private fun bookOrder(type: String): Int = when (type) {
         "Psalm" -> 0
         "Gezang" -> 1
+        "Lied" -> 3
         else -> 2
     }
 
@@ -257,13 +296,15 @@ object HymnRepository {
                 type = when (item.optString("book")) {
                     "hymns", "gezangen" -> "Gezang"
                     "psalters", "psalter" -> "Psalter"
+                    "liederen", "lied" -> "Lied"
                     else -> "Psalm"
                 },
                 number = number,
                 verse = verse,
                 fileName = fileName,
                 firstLine = item.optString("firstLine", ""),
-                title = item.optString("title", "")
+                title = item.optString("title", ""),
+                textFile = item.optString("textFile", "").trim()
             )
         }
         return parsed
@@ -273,6 +314,7 @@ object HymnRepository {
         PSALMS_TITLE -> "Psalm"
         HYMNS_TITLE -> "Gezang"
         PSALTERS_TITLE -> "Psalter"
+        LIEDEREN_TITLE -> "Lied"
         else -> bookTitle.removeSuffix("en")
     }
 

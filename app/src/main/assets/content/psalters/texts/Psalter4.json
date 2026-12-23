@@ -1,0 +1,315 @@
+{
+  "book": "psalters",
+  "number": 4,
+  "title": "Christ's Inheritance",
+  "melodyFile": "content/psalters/melodies/Psalter004.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "O wherefore do the nations rage,",
+          "display": "O wherefore do the nations rage,",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "where","syllabic": "begin"},
+            { "text": "fore","syllabic": "end"},
+            { "text": "do","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "tions","syllabic": "end"},
+            { "text": "rage,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And kings and rulers strive in vain,",
+          "display": "And kings and rulers strive in vain,",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "kings","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "rul","syllabic": "begin"},
+            { "text": "ers","syllabic": "end"},
+            { "text": "strive","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "vain,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Against the Lord of earth and heaven",
+          "display": "Against the Lord of earth and heaven",
+          "tokens": [
+            { "text": "A","syllabic": "begin"},
+            { "text": "gainst","syllabic": "end"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "earth","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "heaven","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "To overthrow Messiah's reign?",
+          "display": "To overthrow Messiah's reign?",
+          "tokens": [
+            { "text": "To","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "throw","syllabic": "end"},
+            { "text": "Mes","syllabic": "begin"},
+            { "text": "si","syllabic": "middle"},
+            { "text": "ah's","syllabic": "end"},
+            { "text": "reign?","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Their strength is weakness in the sight",
+          "display": "Their strength is weakness in the sight",
+          "tokens": [
+            { "text": "Their","syllabic": "single"},
+            { "text": "strength","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "weak","syllabic": "begin"},
+            { "text": "ness","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "sight","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Of Him Who sits enthroned above;",
+          "display": "Of Him Who sits enthroned above;",
+          "tokens": [
+            { "text": "Of","syllabic": "single"},
+            { "text": "Him","syllabic": "single"},
+            { "text": "Who","syllabic": "single"},
+            { "text": "sits","syllabic": "single"},
+            { "text": "en","syllabic": "begin"},
+            { "text": "throned","syllabic": "end"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "bove;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "He speaks, and judgments fall on them",
+          "display": "He speaks, and judgments fall on them",
+          "tokens": [
+            { "text": "He","syllabic": "single"},
+            { "text": "speaks,","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "judg","syllabic": "begin"},
+            { "text": "ments","syllabic": "end"},
+            { "text": "fall","syllabic": "single"},
+            { "text": "on","syllabic": "single"},
+            { "text": "them","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Who tempt His wrath and scorn His love.",
+          "display": "Who tempt His wrath and scorn His love.",
+          "tokens": [
+            { "text": "Who","syllabic": "single"},
+            { "text": "tempt","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "wrath","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "scorn","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "love.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "By God's decree His Son receives",
+          "display": "By God's decree His Son receives",
+          "tokens": [
+            { "text": "By","syllabic": "single"},
+            { "text": "God's","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "cree","syllabic": "end"},
+            { "text": "His","syllabic": "single"},
+            { "text": "Son","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "ceives","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "The nations for His heritage;",
+          "display": "The nations for His heritage;",
+          "tokens": [
+            { "text": "The","syllabic": "single"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "tions","syllabic": "end"},
+            { "text": "for","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "her","syllabic": "begin"},
+            { "text": "i","syllabic": "middle"},
+            { "text": "tage;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "The conquering Christ supreme shall reign",
+          "display": "The conquering Christ supreme shall reign",
+          "tokens": [
+            { "text": "The","syllabic": "single"},
+            { "text": "con","syllabic": "begin"},
+            { "text": "quering","syllabic": "end"},
+            { "text": "Christ","syllabic": "single"},
+            { "text": "su","syllabic": "begin"},
+            { "text": "preme","syllabic": "end"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "reign","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "As King of kings, from age to age.",
+          "display": "As King of kings, from age to age.",
+          "tokens": [
+            { "text": "As","syllabic": "single"},
+            { "text": "King","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "kings,","syllabic": "single"},
+            { "text": "from","syllabic": "single"},
+            { "text": "age","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "age.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Be wise, ye rulers of the earth,",
+          "display": "Be wise, ye rulers of the earth,",
+          "tokens": [
+            { "text": "Be","syllabic": "single"},
+            { "text": "wise,","syllabic": "single"},
+            { "text": "ye","syllabic": "single"},
+            { "text": "rul","syllabic": "begin"},
+            { "text": "ers","syllabic": "end"},
+            { "text": "of","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "earth,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And serve the Lord with godly fear;",
+          "display": "And serve the Lord with godly fear;",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "serve","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "with","syllabic": "single"},
+            { "text": "god","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "fear;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "With reverent joy confess the Son",
+          "display": "With reverent joy confess the Son",
+          "tokens": [
+            { "text": "With","syllabic": "single"},
+            { "text": "rev","syllabic": "begin"},
+            { "text": "erent","syllabic": "end"},
+            { "text": "joy","syllabic": "single"},
+            { "text": "con","syllabic": "begin"},
+            { "text": "fess","syllabic": "end"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Son","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "While yet in mercy He is near.",
+          "display": "While yet in mercy He is near.",
+          "tokens": [
+            { "text": "While","syllabic": "single"},
+            { "text": "yet","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mer","syllabic": "begin"},
+            { "text": "cy","syllabic": "end"},
+            { "text": "He","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "near.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Delay not, lest His anger rise,",
+          "display": "Delay not, lest His anger rise,",
+          "tokens": [
+            { "text": "De","syllabic": "begin"},
+            { "text": "lay","syllabic": "end"},
+            { "text": "not,","syllabic": "single"},
+            { "text": "lest","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "an","syllabic": "begin"},
+            { "text": "ger","syllabic": "end"},
+            { "text": "rise,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And ye should perish in your way;",
+          "display": "And ye should perish in your way;",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "ye","syllabic": "single"},
+            { "text": "should","syllabic": "single"},
+            { "text": "per","syllabic": "begin"},
+            { "text": "ish","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "your","syllabic": "single"},
+            { "text": "way;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Lo, all that put their trust in Him",
+          "display": "Lo, all that put their trust in Him",
+          "tokens": [
+            { "text": "Lo,","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "that","syllabic": "single"},
+            { "text": "put","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "trust","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Him","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Are blest indeed, and blest for aye.",
+          "display": "Are blest indeed, and blest for aye.",
+          "tokens": [
+            { "text": "Are","syllabic": "single"},
+            { "text": "blest","syllabic": "single"},
+            { "text": "in","syllabic": "begin"},
+            { "text": "deed,","syllabic": "end"},
+            { "text": "and","syllabic": "single"},
+            { "text": "blest","syllabic": "single"},
+            { "text": "for","syllabic": "single"},
+            { "text": "aye.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ]
+}

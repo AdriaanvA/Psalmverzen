@@ -1,0 +1,301 @@
+{
+  "book": "psalters",
+  "number": 7,
+  "title": "Quieting Thoughts",
+  "melodyFile": "content/psalters/melodies/Psalter007.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "On the good and faithful",
+          "display": "On the good and faithful",
+          "tokens": [
+            { "text": "On","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "good","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "faith","syllabic": "begin"},
+            { "text": "ful","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "God has set His love;",
+          "display": "God has set His love;",
+          "tokens": [
+            { "text": "God","syllabic": "single"},
+            { "text": "has","syllabic": "single"},
+            { "text": "set","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "love;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "When they call He sends them",
+          "display": "When they call He sends them",
+          "tokens": [
+            { "text": "When","syllabic": "single"},
+            { "text": "they","syllabic": "single"},
+            { "text": "call","syllabic": "single"},
+            { "text": "He","syllabic": "single"},
+            { "text": "sends","syllabic": "single"},
+            { "text": "them","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Blessings from above.",
+          "display": "Blessings from above.",
+          "tokens": [
+            { "text": "Bless","syllabic": "begin"},
+            { "text": "ings","syllabic": "end"},
+            { "text": "from","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "bove.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Stand in awe, and sin not,",
+          "display": "Stand in awe, and sin not,",
+          "tokens": [
+            { "text": "Stand","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "awe,","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "sin","syllabic": "single"},
+            { "text": "not,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Bid your heart be still;",
+          "display": "Bid your heart be still;",
+          "tokens": [
+            { "text": "Bid","syllabic": "single"},
+            { "text": "your","syllabic": "single"},
+            { "text": "heart","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "still;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Through the silent watches",
+          "display": "Through the silent watches",
+          "tokens": [
+            { "text": "Through","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "si","syllabic": "begin"},
+            { "text": "lent","syllabic": "end"},
+            { "text": "watch","syllabic": "begin"},
+            { "text": "es","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Think upon His will.",
+          "display": "Think upon His will.",
+          "tokens": [
+            { "text": "Think","syllabic": "single"},
+            { "text": "up","syllabic": "begin"},
+            { "text": "on","syllabic": "end"},
+            { "text": "His","syllabic": "single"},
+            { "text": "will.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Lay upon God's altar",
+          "display": "Lay upon God's altar",
+          "tokens": [
+            { "text": "Lay","syllabic": "single"},
+            { "text": "up","syllabic": "begin"},
+            { "text": "on","syllabic": "end"},
+            { "text": "God's","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "tar","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Good and loving deeds,",
+          "display": "Good and loving deeds,",
+          "tokens": [
+            { "text": "Good","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "lov","syllabic": "begin"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "deeds,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And in all things trust Him",
+          "display": "And in all things trust Him",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "things","syllabic": "single"},
+            { "text": "trust","syllabic": "single"},
+            { "text": "Him","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "To supply your needs.",
+          "display": "To supply your needs.",
+          "tokens": [
+            { "text": "To","syllabic": "single"},
+            { "text": "sup","syllabic": "begin"},
+            { "text": "ply","syllabic": "end"},
+            { "text": "your","syllabic": "single"},
+            { "text": "needs.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Anxious and despairing,",
+          "display": "Anxious and despairing,",
+          "tokens": [
+            { "text": "Anx","syllabic": "begin"},
+            { "text": "ious","syllabic": "end"},
+            { "text": "and","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "spair","syllabic": "middle"},
+            { "text": "ing,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Many walk in night;",
+          "display": "Many walk in night;",
+          "tokens": [
+            { "text": "Man","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "walk","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "night;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "But to those that fear Him",
+          "display": "But to those that fear Him",
+          "tokens": [
+            { "text": "But","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "those","syllabic": "single"},
+            { "text": "that","syllabic": "single"},
+            { "text": "fear","syllabic": "single"},
+            { "text": "Him","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "God will send His light.",
+          "display": "God will send His light.",
+          "tokens": [
+            { "text": "God","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "send","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "light.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "In God's love abiding,",
+          "display": "In God's love abiding,",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "God's","syllabic": "single"},
+            { "text": "love","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "bid","syllabic": "middle"},
+            { "text": "ing,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "I have joy and peace",
+          "display": "I have joy and peace",
+          "tokens": [
+            { "text": "I","syllabic": "single"},
+            { "text": "have","syllabic": "single"},
+            { "text": "joy","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "peace","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "More than all the wicked,",
+          "display": "More than all the wicked,",
+          "tokens": [
+            { "text": "More","syllabic": "single"},
+            { "text": "than","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "wick","syllabic": "begin"},
+            { "text": "ed,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Though their wealth increase.",
+          "display": "Though their wealth increase.",
+          "tokens": [
+            { "text": "Though","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "wealth","syllabic": "single"},
+            { "text": "in","syllabic": "begin"},
+            { "text": "crease.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "In His care confiding,",
+          "display": "In His care confiding,",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "care","syllabic": "single"},
+            { "text": "con","syllabic": "begin"},
+            { "text": "fid","syllabic": "middle"},
+            { "text": "ing,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "I will sweetly sleep,",
+          "display": "I will sweetly sleep,",
+          "tokens": [
+            { "text": "I","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "sweet","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "sleep,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "For the Lord, my Saviour,",
+          "display": "For the Lord, my Saviour,",
+          "tokens": [
+            { "text": "For","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "Sav","syllabic": "begin"},
+            { "text": "iour,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Will in safety keep.",
+          "display": "Will in safety keep.",
+          "tokens": [
+            { "text": "Will","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "safe","syllabic": "begin"},
+            { "text": "ty","syllabic": "end"},
+            { "text": "keep.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ]
+}

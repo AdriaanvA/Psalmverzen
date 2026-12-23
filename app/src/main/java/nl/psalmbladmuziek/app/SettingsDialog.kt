@@ -36,11 +36,15 @@ De psalmberijming van Philips van Marnix van Sint Aldegonde (1591) is een Nederl
 
 /**
  * Eén gedeeld instellingen-menu voor zowel het overzicht (MainActivity) als de
- * versweergave (SheetMusicActivity). [onChanged] wordt aangeroepen na elke wijziging
+ * versweergave (SheetMusicActivity). [onSettingsChanged] wordt aangeroepen na elke wijziging
  * zodat het actieve scherm zich direct kan bijwerken (bijv. alleen-tekst/scherm-aan).
  */
-fun AppCompatActivity.showAppSettingsDialog(onChanged: () -> Unit = {}) {
+fun AppCompatActivity.showAppSettingsDialog(onSettingsChanged: () -> Unit = {}): AlertDialog {
     fun dp(value: Int) = dpToPx(value)
+
+    fun onChanged() {
+        onSettingsChanged()
+    }
 
     val root = LinearLayout(this).apply {
         orientation = LinearLayout.VERTICAL
@@ -78,7 +82,7 @@ fun AppCompatActivity.showAppSettingsDialog(onChanged: () -> Unit = {}) {
                 setBackgroundColor(android.graphics.Color.TRANSPARENT)
                 setImageResource(R.drawable.ic_info)
                 setColorFilter(ContextCompat.getColor(this@showAppSettingsDialog, R.color.app_text_secondary))
-                contentDescription = "Informatie over Schriftliederen"
+                contentDescription = "Informatie over $label"
                 setOnClickListener { onInfo() }
             }
             row.addView(info)
@@ -186,15 +190,32 @@ fun AppCompatActivity.showAppSettingsDialog(onChanged: () -> Unit = {}) {
             valueView.text = psalmVersionShortName(AppSettings.psalmVersion(this)); onChanged()
         }
     }
-    toggleRowWithInfo(
-        "Schriftliederen",
-        AppSettings.showSchriftliederen(this),
-        { AppSettings.setShowSchriftliederen(this, it); onChanged() },
-        {
-            showInfoDialog("Schriftliederen", SCHRIFTLIEDEREN_ABOUT)
+    val schriftliederenRow = toggleRowWithInfo("Schriftliederen", AppSettings.showSchriftliederen(this), onToggle = {
+        if (it != AppSettings.showSchriftliederen(this)) {
+            AppSettings.setShowSchriftliederen(this, it); VerseSearchIndex.clear(); onChanged()
         }
-    )
-
+    }, onInfo = { showInfoDialog("Schriftliederen", SCHRIFTLIEDEREN_ABOUT) })
+    val liederenRow = toggleRowWithInfo("Liederen", AppSettings.showLiederen(this), onToggle = {
+        if (it != AppSettings.showLiederen(this)) {
+            AppSettings.setShowLiederen(this, it); VerseSearchIndex.clear(); onChanged()
+        }
+    }, onInfo = { showInfoDialog("Liederen", LIEDEREN_ABOUT) })
+    val psaltersRow = toggleRowWithInfo("Psalters", AppSettings.showPsalters(this), onToggle = {
+        if (it != AppSettings.showPsalters(this)) {
+            AppSettings.setShowPsalters(this, it); VerseSearchIndex.clear(); onChanged()
+        }
+    }, onInfo = { showInfoDialog("Psalters", PSALTERS_ABOUT) })
+    val betaRows = listOf(schriftliederenRow, liederenRow, psaltersRow)
+    fun updateBetaRows(enabled: Boolean) {
+        betaRows.forEach { row ->
+            row.visibility = if (enabled) View.VISIBLE else View.GONE
+            if (!enabled) {
+                val container = row as LinearLayout
+                (container.getChildAt(container.childCount - 1) as SwitchCompat).isChecked = false
+            }
+        }
+    }
+    updateBetaRows(AppSettings.showBetaContent(this))
     // --- Noten en muziek ---
     sectionHeader("Noten en muziek")
     chooserRow("Ritme", { rhythmModeName(AppSettings.rhythmMode(this)) }) { valueView ->
@@ -267,6 +288,12 @@ fun AppCompatActivity.showAppSettingsDialog(onChanged: () -> Unit = {}) {
             startActivity(Intent(Intent.ACTION_VIEW, SUPPORT_URL.toUri()))
         } catch (_: Exception) {}
     }
+    toggleRow("Beta functies", AppSettings.showBetaContent(this)) {
+        AppSettings.setShowBetaContent(this, it)
+        updateBetaRows(it)
+        VerseSearchIndex.clear()
+        onChanged()
+    }
 
     val packageInfo = try {
         packageManager.getPackageInfo(packageName, 0)
@@ -296,11 +323,11 @@ fun AppCompatActivity.showAppSettingsDialog(onChanged: () -> Unit = {}) {
             w.setDimAmount(0.15f)
             w.decorView.alpha = 0.95f
         }
-        // Versienummer als rustig label linksonder (naast Klaar); geen actie bij tik.
+        // Versienummer als rustig, inert label linksonder (tikken sluit het menu niet).
         dialog.getButton(AlertDialog.BUTTON_NEUTRAL)?.apply {
             isAllCaps = false
             setTextColor(ContextCompat.getColor(this@showAppSettingsDialog, R.color.app_text_secondary))
-            setOnClickListener { /* alleen versielabel */ }
+            setOnClickListener { }
         }
         // KLAAR knop uses theme's colorAccent (settings_blue_bright) which is already applied
         dialog.getButton(AlertDialog.BUTTON_POSITIVE)?.apply {
@@ -308,6 +335,7 @@ fun AppCompatActivity.showAppSettingsDialog(onChanged: () -> Unit = {}) {
         }
     }
     dialog.show()
+    return dialog
 }
 
 /** Accentkleur van het instellingenmenu (thema-accent, met fallback). Eén bron. */

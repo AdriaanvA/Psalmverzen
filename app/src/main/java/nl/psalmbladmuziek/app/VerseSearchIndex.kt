@@ -1,8 +1,8 @@
 package nl.psalmbladmuziek.app
 
 import android.content.Context
-import android.os.Handler
-import android.os.Looper
+import java.util.concurrent.CancellationException
+import java.util.concurrent.atomic.AtomicReference
 
 /** Eén zoekresultaat: het vers plus de regel die getoond wordt (de matchende regel). */
 data class SearchResult(val verse: Verse, val displayLine: String)
@@ -14,48 +14,42 @@ data class SearchResult(val verse: Verse, val displayLine: String)
 object VerseSearchIndex {
     private data class Entry(val verse: Verse, val lines: List<String>, val haystack: String)
 
-    @Volatile
-    private var entries: List<Entry>? = null
+    private data class Cache(val generation: Long, val entries: List<Entry>?)
+    private val cache = AtomicReference(Cache(0, null))
 
     private val buildLock = Any()
 
     fun clear() {
-        entries = null
-    }
-
-    /**
-     * Zoekt op een achtergrondthread (de eerste keer bouwt dit de index op via
-     * asset-I/O) en levert het resultaat op de main-thread. Voorkomt jank/ANR in
-     * het zoekscherm.
-     */
-    fun searchAsync(context: Context, query: String, onResult: (List<SearchResult>) -> Unit) {
-        val appContext = context.applicationContext
-        Thread {
-            val result = search(appContext, query)
-            Handler(Looper.getMainLooper()).post { onResult(result) }
-        }.start()
+        cache.updateAndGet { Cache(it.generation + 1, null) }
     }
 
     fun search(context: Context, query: String): List<SearchResult> {
         val index = ensureIndex(context)
         val q = query.trim().lowercase()
-        if (q.isEmpty()) {
-            return index.map { SearchResult(it.verse, it.verse.firstLine) }
-        }
-        return index.filter { it.haystack.contains(q) }.map { entry ->
-            val matchingLine = entry.lines.firstOrNull { it.lowercase().contains(q) }
-                ?: entry.verse.firstLine
-            SearchResult(entry.verse, matchingLine)
+        return index.mapNotNull { entry ->
+            checkCancelled()
+            if (q.isEmpty()) {
+                SearchResult(entry.verse, entry.verse.firstLine)
+            } else if (entry.haystack.contains(q)) {
+                val matchingLine = entry.lines.firstOrNull { it.lowercase().contains(q) }
+                    ?: entry.verse.firstLine
+                SearchResult(entry.verse, matchingLine)
+            } else {
+                null
+            }
         }
     }
 
     private fun ensureIndex(context: Context): List<Entry> {
-        entries?.let { return it }
+        cache.get().entries?.let { return it }
         synchronized(buildLock) {
-            entries?.let { return it }
-            val built = build(context)
-            entries = built
-            return built
+            while (true) {
+                checkCancelled()
+                val current = cache.get()
+                current.entries?.let { return it }
+                val built = build(context)
+                if (cache.compareAndSet(current, Cache(current.generation, built))) return built
+            }
         }
     }
 
@@ -63,9 +57,12 @@ object VerseSearchIndex {
         val result = ArrayList<Entry>()
         HymnRepository.bookTitles(context).forEach { book ->
             HymnRepository.groupsForBook(book).forEach { group ->
+                checkCancelled()
                 val first = group.verses.firstOrNull() ?: return@forEach
+                if (HymnRepository.isHiddenSchriftlied(context, first.type, first.number)) return@forEach
                 val linesByVerse = ScoreBundleRenderer.readVerseLines(context, first.type, first.number)
                 group.verses.forEach { verse ->
+                    checkCancelled()
                     val lines = linesByVerse[verse.verse] ?: listOf(verse.firstLine)
                     val haystack = (verse.firstLine + " " + lines.joinToString(" ")).lowercase()
                     result.add(Entry(verse, lines, haystack))
@@ -73,6 +70,10 @@ object VerseSearchIndex {
             }
         }
         return result
+    }
+
+    private fun checkCancelled() {
+        if (Thread.currentThread().isInterrupted) throw CancellationException("Zoekopdracht geannuleerd")
     }
 }
 

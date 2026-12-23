@@ -1,0 +1,55 @@
+{
+  "book": "psalters",
+  "number": 53,
+  "title": "The Lord Our Shepherd",
+  "melodyFile": "content/psalters/melodies/Psalter053.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "The Lord's my Shepherd, I'll not want;", "display": "The Lord's my Shepherd, I'll not want;", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord's","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "Shep","syllabic": "begin"}, { "text": "herd,","syllabic": "end"}, { "text": "I'll","syllabic": "single"}, { "text": "not","syllabic": "single"}, { "text": "want;","syllabic": "single"}] },
+        { "raw": "He makes me down to lie", "display": "He makes me down to lie", "tokens": [{ "text": "He","syllabic": "single"}, { "text": "makes","syllabic": "single"}, { "text": "me","syllabic": "single"}, { "text": "down","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "lie","syllabic": "single"}] },
+        { "raw": "In pastures green; He leadeth me", "display": "In pastures green; He leadeth me", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "pas","syllabic": "begin"}, { "text": "tures","syllabic": "end"}, { "text": "green;","syllabic": "single"}, { "text": "He","syllabic": "single"}, { "text": "lead","syllabic": "begin"}, { "text": "eth","syllabic": "end"}, { "text": "me","syllabic": "single"}] },
+        { "raw": "The quiet waters by.", "display": "The quiet waters by.", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "qui","syllabic": "begin"}, { "text": "et","syllabic": "end"}, { "text": "wa","syllabic": "begin"}, { "text": "ters","syllabic": "end"}, { "text": "by.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "My soul He doth restore again,", "display": "My soul He doth restore again,", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "soul","syllabic": "single"}, { "text": "He","syllabic": "single"}, { "text": "doth","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "store","syllabic": "end"}, { "text": "a","syllabic": "begin"}, { "text": "gain,","syllabic": "end"}] },
+        { "raw": "And me to walk doth make", "display": "And me to walk doth make", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "me","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "walk","syllabic": "single"}, { "text": "doth","syllabic": "single"}, { "text": "make","syllabic": "single"}] },
+        { "raw": "Within the paths of righteousness,", "display": "Within the paths of righteousness,", "tokens": [{ "text": "With","syllabic": "begin"}, { "text": "in","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "paths","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "right","syllabic": "begin"}, { "text": "eous","syllabic": "end"}, { "text": "ness,","syllabic": "single"}] },
+        { "raw": "E'en for His own Name's sake.", "display": "E'en for His own Name's sake.", "tokens": [{ "text": "E'en","syllabic": "single"}, { "text": "for","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "own","syllabic": "single"}, { "text": "Name's","syllabic": "single"}, { "text": "sake.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "Yea, though I walk through death's dark vale,", "display": "Yea, though I walk through death's dark vale,", "tokens": [{ "text": "Yea,","syllabic": "single"}, { "text": "though","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "walk","syllabic": "single"}, { "text": "through","syllabic": "single"}, { "text": "death's","syllabic": "single"}, { "text": "dark","syllabic": "single"}, { "text": "vale,","syllabic": "single"}] },
+        { "raw": "Yet will I fear no ill,", "display": "Yet will I fear no ill,", "tokens": [{ "text": "Yet","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "fear","syllabic": "single"}, { "text": "no","syllabic": "single"}, { "text": "ill,","syllabic": "single"}] },
+        { "raw": "For Thou art with me, and Thy rod", "display": "For Thou art with me, and Thy rod", "tokens": [{ "text": "For","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "art","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "me,","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "rod","syllabic": "single"}] },
+        { "raw": "And staff me comfort still.", "display": "And staff me comfort still.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "staff","syllabic": "single"}, { "text": "me","syllabic": "single"}, { "text": "com","syllabic": "begin"}, { "text": "fort","syllabic": "end"}, { "text": "still.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "A table Thou hast furnished me", "display": "A table Thou hast furnished me", "tokens": [{ "text": "A","syllabic": "single"}, { "text": "ta","syllabic": "begin"}, { "text": "ble","syllabic": "end"}, { "text": "Thou","syllabic": "single"}, { "text": "hast","syllabic": "single"}, { "text": "fur","syllabic": "begin"}, { "text": "nished","syllabic": "end"}, { "text": "me","syllabic": "single"}] },
+        { "raw": "In presence of my foes;", "display": "In presence of my foes;", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "pres","syllabic": "begin"}, { "text": "ence","syllabic": "end"}, { "text": "of","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "foes;","syllabic": "single"}] },
+        { "raw": "My head Thou dost with oil anoint,", "display": "My head Thou dost with oil anoint,", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "head","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "dost","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "oil","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "noint,","syllabic": "end"}] },
+        { "raw": "And my cup overflows.", "display": "And my cup overflows.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "cup","syllabic": "single"}, { "text": "o","syllabic": "begin"}, { "text": "ver","syllabic": "middle"}, { "text": "flows.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        { "raw": "Goodness and mercy all my life", "display": "Goodness and mercy all my life", "tokens": [{ "text": "Good","syllabic": "begin"}, { "text": "ness","syllabic": "end"}, { "text": "and","syllabic": "single"}, { "text": "mer","syllabic": "begin"}, { "text": "cy","syllabic": "end"}, { "text": "all","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "life","syllabic": "single"}] },
+        { "raw": "Shall surely follow me.", "display": "Shall surely follow me.", "tokens": [{ "text": "Shall","syllabic": "single"}, { "text": "sure","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "fol","syllabic": "begin"}, { "text": "low","syllabic": "end"}, { "text": "me.","syllabic": "single"}] },
+        { "raw": "And in God's house for evermore", "display": "And in God's house for evermore", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "God's","syllabic": "single"}, { "text": "house","syllabic": "single"}, { "text": "for","syllabic": "single"}, { "text": "ev","syllabic": "begin"}, { "text": "er","syllabic": "middle"}, { "text": "more","syllabic": "end"}] },
+        { "raw": "My dwelling-place shall be.", "display": "My dwelling-place shall be.", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "dwell","syllabic": "begin"}, { "text": "ing","syllabic": "end"}, { "text": "place","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "be.","syllabic": "single"}] }
+      ]
+    }
+  ]
+}

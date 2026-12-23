@@ -1,0 +1,91 @@
+{
+  "book": "psalters",
+  "number": 18,
+  "title": "Complaint Against the Wicked",
+  "melodyFile": "content/psalters/melodies/Psalter018.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "Why standest Thou afar, O Lord,", "display": "Why standest Thou afar, O Lord,", "tokens": [{ "text": "Why","syllabic": "single"}, { "text": "stand","syllabic": "begin"}, { "text": "est","syllabic": "end"}, { "text": "Thou","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "far,","syllabic": "end"}, { "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}] },
+        { "raw": "Why art Thou hid in trouble's hour?", "display": "Why art Thou hid in trouble's hour?", "tokens": [{ "text": "Why","syllabic": "single"}, { "text": "art","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "hid","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "trou","syllabic": "begin"}, { "text": "ble's","syllabic": "end"}, { "text": "hour?","syllabic": "single"}] },
+        { "raw": "The wicked persecute the poor", "display": "The wicked persecute the poor", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "wick","syllabic": "begin"}, { "text": "ed","syllabic": "end"}, { "text": "per","syllabic": "begin"}, { "text": "se","syllabic": "middle"}, { "text": "cute","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "poor","syllabic": "single"}] },
+        { "raw": "In haughty pride and reckless power.", "display": "In haughty pride and reckless power.", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "haugh","syllabic": "begin"}, { "text": "ty","syllabic": "end"}, { "text": "pride","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "reck","syllabic": "begin"}, { "text": "less","syllabic": "end"}, { "text": "power.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "Let their devices work their fall,", "display": "Let their devices work their fall,", "tokens": [{ "text": "Let","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "vi","syllabic": "middle"}, { "text": "ces","syllabic": "end"}, { "text": "work","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "fall,","syllabic": "single"}] },
+        { "raw": "For in their shame is all their pride;", "display": "For in their shame is all their pride;", "tokens": [{ "text": "For","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "shame","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "all","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "pride;","syllabic": "single"}] },
+        { "raw": "And while they seek unrighteous gain", "display": "And while they seek unrighteous gain", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "while","syllabic": "single"}, { "text": "they","syllabic": "single"}, { "text": "seek","syllabic": "single"}, { "text": "un","syllabic": "begin"}, { "text": "right","syllabic": "middle"}, { "text": "eous","syllabic": "end"}, { "text": "gain","syllabic": "single"}] },
+        { "raw": "The Lord of justice is defied.", "display": "The Lord of justice is defied.", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "jus","syllabic": "begin"}, { "text": "tice","syllabic": "end"}, { "text": "is","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "fied.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "The wicked thinks, in foolish pride,", "display": "The wicked thinks, in foolish pride,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "wick","syllabic": "begin"}, { "text": "ed","syllabic": "end"}, { "text": "thinks,","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "fool","syllabic": "begin"}, { "text": "ish","syllabic": "end"}, { "text": "pride,","syllabic": "single"}] },
+        { "raw": "There is no God Who will repay;", "display": "There is no God Who will repay;", "tokens": [{ "text": "There","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "no","syllabic": "single"}, { "text": "God","syllabic": "single"}, { "text": "Who","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "pay;","syllabic": "end"}] },
+        { "raw": "He has no fear of God or man", "display": "He has no fear of God or man", "tokens": [{ "text": "He","syllabic": "single"}, { "text": "has","syllabic": "single"}, { "text": "no","syllabic": "single"}, { "text": "fear","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "God","syllabic": "single"}, { "text": "or","syllabic": "single"}, { "text": "man","syllabic": "single"}] },
+        { "raw": "Because God's judgments long delay.", "display": "Because God's judgments long delay.", "tokens": [{ "text": "Be","syllabic": "begin"}, { "text": "cause","syllabic": "end"}, { "text": "God's","syllabic": "single"}, { "text": "judg","syllabic": "begin"}, { "text": "ments","syllabic": "end"}, { "text": "long","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "lay.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "Unmoved by fear of coming doom,", "display": "Unmoved by fear of coming doom,", "tokens": [{ "text": "Un","syllabic": "begin"}, { "text": "moved","syllabic": "end"}, { "text": "by","syllabic": "single"}, { "text": "fear","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "com","syllabic": "begin"}, { "text": "ing","syllabic": "end"}, { "text": "doom,","syllabic": "single"}] },
+        { "raw": "On fraud and wickedness intent,", "display": "On fraud and wickedness intent,", "tokens": [{ "text": "On","syllabic": "single"}, { "text": "fraud","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "wick","syllabic": "begin"}, { "text": "ed","syllabic": "middle"}, { "text": "ness","syllabic": "end"}, { "text": "in","syllabic": "begin"}, { "text": "tent,","syllabic": "end"}] },
+        { "raw": "With craft he lurks and waits to catch", "display": "With craft he lurks and waits to catch", "tokens": [{ "text": "With","syllabic": "single"}, { "text": "craft","syllabic": "single"}, { "text": "he","syllabic": "single"}, { "text": "lurks","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "waits","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "catch","syllabic": "single"}] },
+        { "raw": "The helpless and the innocent.", "display": "The helpless and the innocent.", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "help","syllabic": "begin"}, { "text": "less","syllabic": "end"}, { "text": "and","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "in","syllabic": "begin"}, { "text": "no","syllabic": "middle"}, { "text": "cent.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        { "raw": "A lion crouching for his prey,", "display": "A lion crouching for his prey,", "tokens": [{ "text": "A","syllabic": "single"}, { "text": "li","syllabic": "begin"}, { "text": "on","syllabic": "end"}, { "text": "crouch","syllabic": "begin"}, { "text": "ing","syllabic": "end"}, { "text": "for","syllabic": "single"}, { "text": "his","syllabic": "single"}, { "text": "prey,","syllabic": "single"}] },
+        { "raw": "He waits the poor to overthrow;", "display": "He waits the poor to overthrow;", "tokens": [{ "text": "He","syllabic": "single"}, { "text": "waits","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "poor","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "o","syllabic": "begin"}, { "text": "ver","syllabic": "middle"}, { "text": "throw;","syllabic": "end"}] },
+        { "raw": "He thinks that God remembers not,", "display": "He thinks that God remembers not,", "tokens": [{ "text": "He","syllabic": "single"}, { "text": "thinks","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "God","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "mem","syllabic": "middle"}, { "text": "bers","syllabic": "end"}, { "text": "not,","syllabic": "single"}] },
+        { "raw": "Or hides His face and will not know.", "display": "Or hides His face and will not know.", "tokens": [{ "text": "Or","syllabic": "single"}, { "text": "hides","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "face","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "not","syllabic": "single"}, { "text": "know.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        { "raw": "Arise, O Lord, lift up Thy hand,", "display": "Arise, O Lord, lift up Thy hand,", "tokens": [{ "text": "A","syllabic": "begin"}, { "text": "rise,","syllabic": "end"}, { "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "lift","syllabic": "single"}, { "text": "up","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "hand,","syllabic": "single"}] },
+        { "raw": "O God, protect the poor and meek;", "display": "O God, protect the poor and meek;", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "God,","syllabic": "single"}, { "text": "pro","syllabic": "begin"}, { "text": "tect","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "poor","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "meek;","syllabic": "single"}] },
+        { "raw": "Why should the proud Thy justice doubt,", "display": "Why should the proud Thy justice doubt,", "tokens": [{ "text": "Why","syllabic": "single"}, { "text": "should","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "proud","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "jus","syllabic": "begin"}, { "text": "tice","syllabic": "end"}, { "text": "doubt,","syllabic": "single"}] },
+        { "raw": "And words of bold defiance speak?", "display": "And words of bold defiance speak?", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "words","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "bold","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "fi","syllabic": "middle"}, { "text": "ance","syllabic": "end"}, { "text": "speak?","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        { "raw": "O Lord, Thou wilt indeed requite,", "display": "O Lord, Thou wilt indeed requite,", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "wilt","syllabic": "single"}, { "text": "in","syllabic": "begin"}, { "text": "deed","syllabic": "end"}, { "text": "re","syllabic": "begin"}, { "text": "quite,","syllabic": "end"}] },
+        { "raw": "The sin and sorrow Thou dost see;", "display": "The sin and sorrow Thou dost see;", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "sin","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "sor","syllabic": "begin"}, { "text": "row","syllabic": "end"}, { "text": "Thou","syllabic": "single"}, { "text": "dost","syllabic": "single"}, { "text": "see;","syllabic": "single"}] },
+        { "raw": "The helpless and the fatherless", "display": "The helpless and the fatherless", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "help","syllabic": "begin"}, { "text": "less","syllabic": "end"}, { "text": "and","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "fa","syllabic": "begin"}, { "text": "ther","syllabic": "middle"}, { "text": "less","syllabic": "end"}] },
+        { "raw": "Commit themselves, O Lord, to Thee.", "display": "Commit themselves, O Lord, to Thee.", "tokens": [{ "text": "Com","syllabic": "begin"}, { "text": "mit","syllabic": "end"}, { "text": "them","syllabic": "begin"}, { "text": "selves,","syllabic": "end"}, { "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "Thee.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 8,
+      "lines": [
+        { "raw": "Break Thou the power of wicked men", "display": "Break Thou the power of wicked men", "tokens": [{ "text": "Break","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "power","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "wick","syllabic": "begin"}, { "text": "ed","syllabic": "end"}, { "text": "men","syllabic": "single"}] },
+        { "raw": "And let their works no longer stand;", "display": "And let their works no longer stand;", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "let","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "works","syllabic": "single"}, { "text": "no","syllabic": "single"}, { "text": "long","syllabic": "begin"}, { "text": "er","syllabic": "end"}, { "text": "stand;","syllabic": "single"}] },
+        { "raw": "The Lord is King for evermore,", "display": "The Lord is King for evermore,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "King","syllabic": "single"}, { "text": "for","syllabic": "single"}, { "text": "ev","syllabic": "begin"}, { "text": "er","syllabic": "middle"}, { "text": "more,","syllabic": "end"}] },
+        { "raw": "Who drove the nations from His land.", "display": "Who drove the nations from His land.", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "drove","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "na","syllabic": "begin"}, { "text": "tions","syllabic": "end"}, { "text": "from","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "land.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 9,
+      "lines": [
+        { "raw": "Lord, Thou hast heard the lowly prayer,", "display": "Lord, Thou hast heard the lowly prayer,", "tokens": [{ "text": "Lord,","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "hast","syllabic": "single"}, { "text": "heard","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "low","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "prayer,","syllabic": "single"}] },
+        { "raw": "The fainting heart Thou wilt restore,", "display": "The fainting heart Thou wilt restore,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "faint","syllabic": "begin"}, { "text": "ing","syllabic": "end"}, { "text": "heart","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "wilt","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "store,","syllabic": "end"}] },
+        { "raw": "The helpless cause Thou wilt maintain,", "display": "The helpless cause Thou wilt maintain,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "help","syllabic": "begin"}, { "text": "less","syllabic": "end"}, { "text": "cause","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "wilt","syllabic": "single"}, { "text": "main","syllabic": "begin"}, { "text": "tain,","syllabic": "end"}] },
+        { "raw": "That mortal man may boast no more.", "display": "That mortal man may boast no more.", "tokens": [{ "text": "That","syllabic": "single"}, { "text": "mor","syllabic": "begin"}, { "text": "tal","syllabic": "end"}, { "text": "man","syllabic": "single"}, { "text": "may","syllabic": "single"}, { "text": "boast","syllabic": "single"}, { "text": "no","syllabic": "single"}, { "text": "more.","syllabic": "single"}] }
+      ]
+    }
+  ]
+}

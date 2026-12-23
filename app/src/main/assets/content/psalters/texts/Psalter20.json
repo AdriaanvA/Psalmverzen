@@ -1,0 +1,37 @@
+{
+  "book": "psalters",
+  "number": 20,
+  "title": "Unshaken Faith Amid Danger",
+  "melodyFile": "content/psalters/melodies/Psalter020.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "In God will I trust, though my counselors say,", "display": "In God will I trust, though my counselors say,", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "God","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "trust,","syllabic": "single"}, { "text": "though","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "coun","syllabic": "begin"}, { "text": "sel","syllabic": "middle"}, { "text": "ors","syllabic": "end"}, { "text": "say,","syllabic": "single"}] },
+        { "raw": "O flee as a bird to your mountain away;", "display": "O flee as a bird to your mountain away;", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "flee","syllabic": "single"}, { "text": "as","syllabic": "single"}, { "text": "a","syllabic": "single"}, { "text": "bird","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "your","syllabic": "single"}, { "text": "moun","syllabic": "begin"}, { "text": "tain","syllabic": "end"}, { "text": "a","syllabic": "begin"}, { "text": "way;","syllabic": "end"}] },
+        { "raw": "The wicked are strong and the righteous are weak,", "display": "The wicked are strong and the righteous are weak,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "wick","syllabic": "begin"}, { "text": "ed","syllabic": "end"}, { "text": "are","syllabic": "single"}, { "text": "strong","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "right","syllabic": "begin"}, { "text": "eous","syllabic": "end"}, { "text": "are","syllabic": "single"}, { "text": "weak,","syllabic": "single"}] },
+        { "raw": "Foundations are shaken, yet God will I seek.", "display": "Foundations are shaken, yet God will I seek.", "tokens": [{ "text": "Foun","syllabic": "begin"}, { "text": "da","syllabic": "middle"}, { "text": "tions","syllabic": "end"}, { "text": "are","syllabic": "single"}, { "text": "shak","syllabic": "begin"}, { "text": "en,","syllabic": "end"}, { "text": "yet","syllabic": "single"}, { "text": "God","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "seek.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "The Lord in His temple shall ever abide;", "display": "The Lord in His temple shall ever abide;", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "tem","syllabic": "begin"}, { "text": "ple","syllabic": "end"}, { "text": "shall","syllabic": "single"}, { "text": "ev","syllabic": "begin"}, { "text": "er","syllabic": "end"}, { "text": "a","syllabic": "begin"}, { "text": "bide;","syllabic": "end"}] },
+        { "raw": "His throne is eternal, whatever betide.", "display": "His throne is eternal, whatever betide.", "tokens": [{ "text": "His","syllabic": "single"}, { "text": "throne","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "e","syllabic": "begin"}, { "text": "ter","syllabic": "middle"}, { "text": "nal,","syllabic": "end"}, { "text": "what","syllabic": "begin"}, { "text": "ev","syllabic": "middle"}, { "text": "er","syllabic": "middle"}, { "text": "be","syllabic": "middle"}, { "text": "tide.","syllabic": "end"}] },
+        { "raw": "The children of men He beholds from on high,", "display": "The children of men He beholds from on high,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "chil","syllabic": "begin"}, { "text": "dren","syllabic": "end"}, { "text": "of","syllabic": "single"}, { "text": "men","syllabic": "single"}, { "text": "He","syllabic": "single"}, { "text": "be","syllabic": "begin"}, { "text": "holds","syllabic": "end"}, { "text": "from","syllabic": "single"}, { "text": "on","syllabic": "single"}, { "text": "high,","syllabic": "single"}] },
+        { "raw": "The wicked to punish, the righteous to try.", "display": "The wicked to punish, the righteous to try.", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "wick","syllabic": "begin"}, { "text": "ed","syllabic": "end"}, { "text": "to","syllabic": "single"}, { "text": "pun","syllabic": "begin"}, { "text": "ish,","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "right","syllabic": "begin"}, { "text": "eous","syllabic": "end"}, { "text": "to","syllabic": "single"}, { "text": "try.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "The Lord is most righteous, the Lord loves the right,", "display": "The Lord is most righteous, the Lord loves the right,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "most","syllabic": "single"}, { "text": "right","syllabic": "begin"}, { "text": "eous,","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "loves","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "right,","syllabic": "single"}] },
+        { "raw": "The evil He hates and will surely requite;", "display": "The evil He hates and will surely requite;", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "ev","syllabic": "begin"}, { "text": "il","syllabic": "end"}, { "text": "He","syllabic": "single"}, { "text": "hates","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "sure","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "re","syllabic": "begin"}, { "text": "quite;","syllabic": "end"}] },
+        { "raw": "The wicked His anger will drive from their place,", "display": "The wicked His anger will drive from their place,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "wick","syllabic": "begin"}, { "text": "ed","syllabic": "end"}, { "text": "His","syllabic": "single"}, { "text": "an","syllabic": "begin"}, { "text": "ger","syllabic": "end"}, { "text": "will","syllabic": "single"}, { "text": "drive","syllabic": "single"}, { "text": "from","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "place,","syllabic": "single"}] },
+        { "raw": "The upright in rapture shall gaze on His face.", "display": "The upright in rapture shall gaze on His face.", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "up","syllabic": "begin"}, { "text": "right","syllabic": "end"}, { "text": "in","syllabic": "single"}, { "text": "rap","syllabic": "begin"}, { "text": "ture","syllabic": "end"}, { "text": "shall","syllabic": "single"}, { "text": "gaze","syllabic": "single"}, { "text": "on","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "face.","syllabic": "single"}] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "book": "psalters",
+  "number": 28,
+  "title": "Fellowship with God",
+  "melodyFile": "content/psalters/melodies/Psalter028.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "When in the night I meditate", "display": "When in the night I meditate", "tokens": [{ "text": "When","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "night","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "med","syllabic": "begin"}, { "text": "i","syllabic": "middle"}, { "text": "tate","syllabic": "end"}] },
+        { "raw": "On mercies multiplied,", "display": "On mercies multiplied,", "tokens": [{ "text": "On","syllabic": "single"}, { "text": "mer","syllabic": "begin"}, { "text": "cies","syllabic": "end"}, { "text": "mul","syllabic": "begin"}, { "text": "ti","syllabic": "middle"}, { "text": "plied,","syllabic": "end"}] },
+        { "raw": "My grateful heart inspires my tongue", "display": "My grateful heart inspires my tongue", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "grate","syllabic": "begin"}, { "text": "ful","syllabic": "end"}, { "text": "heart","syllabic": "single"}, { "text": "in","syllabic": "begin"}, { "text": "spires","syllabic": "end"}, { "text": "my","syllabic": "single"}, { "text": "tongue","syllabic": "single"}] },
+        { "raw": "To bless the Lord, my Guide.", "display": "To bless the Lord, my Guide.", "tokens": [{ "text": "To","syllabic": "single"}, { "text": "bless","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "Guide.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "Forever in my thought the Lord", "display": "Forever in my thought the Lord", "tokens": [{ "text": "For","syllabic": "begin"}, { "text": "ev","syllabic": "middle"}, { "text": "er","syllabic": "end"}, { "text": "in","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "thought","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "Lord","syllabic": "single"}] },
+        { "raw": "Before my face shall stand;", "display": "Before my face shall stand;", "tokens": [{ "text": "Be","syllabic": "begin"}, { "text": "fore","syllabic": "end"}, { "text": "my","syllabic": "single"}, { "text": "face","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "stand;","syllabic": "single"}] },
+        { "raw": "Secure, unmoved, I shall remain,", "display": "Secure, unmoved, I shall remain,", "tokens": [{ "text": "Se","syllabic": "begin"}, { "text": "cure,","syllabic": "end"}, { "text": "un","syllabic": "begin"}, { "text": "moved,","syllabic": "end"}, { "text": "I","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "main,","syllabic": "end"}] },
+        { "raw": "With Him at my right hand.", "display": "With Him at my right hand.", "tokens": [{ "text": "With","syllabic": "single"}, { "text": "Him","syllabic": "single"}, { "text": "at","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "right","syllabic": "single"}, { "text": "hand.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "My inmost being thrills with joy", "display": "My inmost being thrills with joy", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "in","syllabic": "begin"}, { "text": "most","syllabic": "end"}, { "text": "be","syllabic": "begin"}, { "text": "ing","syllabic": "end"}, { "text": "thrills","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "joy","syllabic": "single"}] },
+        { "raw": "And gladness fills my breast;", "display": "And gladness fills my breast;", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "glad","syllabic": "begin"}, { "text": "ness","syllabic": "end"}, { "text": "fills","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "breast;","syllabic": "single"}] },
+        { "raw": "Because on Him my trust is stayed,", "display": "Because on Him my trust is stayed,", "tokens": [{ "text": "Be","syllabic": "begin"}, { "text": "cause","syllabic": "end"}, { "text": "on","syllabic": "single"}, { "text": "Him","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "trust","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "stayed,","syllabic": "single"}] },
+        { "raw": "My flesh in hope shall rest.", "display": "My flesh in hope shall rest.", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "flesh","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "hope","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "rest.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "I know that I shall not be left", "display": "I know that I shall not be left", "tokens": [{ "text": "I","syllabic": "single"}, { "text": "know","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "not","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "left","syllabic": "single"}] },
+        { "raw": "Forgotten in the grave.", "display": "Forgotten in the grave.", "tokens": [{ "text": "For","syllabic": "begin"}, { "text": "got","syllabic": "middle"}, { "text": "ten","syllabic": "end"}, { "text": "in","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "grave.","syllabic": "single"}] },
+        { "raw": "And from corruption, Thou, O Lord,", "display": "And from corruption, Thou, O Lord,", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "from","syllabic": "single"}, { "text": "cor","syllabic": "begin"}, { "text": "rup","syllabic": "middle"}, { "text": "tion,","syllabic": "end"}, { "text": "Thou,","syllabic": "single"}, { "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}] },
+        { "raw": "Thy holy one wilt save.", "display": "Thy holy one wilt save.", "tokens": [{ "text": "Thy","syllabic": "single"}, { "text": "ho","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "one","syllabic": "single"}, { "text": "wilt","syllabic": "single"}, { "text": "save.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        { "raw": "The path of life Thou showest me;", "display": "The path of life Thou showest me;", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "path","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "life","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "show","syllabic": "begin"}, { "text": "est","syllabic": "end"}, { "text": "me;","syllabic": "single"}] },
+        { "raw": "Of joy a boundless store", "display": "Of joy a boundless store", "tokens": [{ "text": "Of","syllabic": "single"}, { "text": "joy","syllabic": "single"}, { "text": "a","syllabic": "single"}, { "text": "bound","syllabic": "begin"}, { "text": "less","syllabic": "end"}, { "text": "store","syllabic": "single"}] },
+        { "raw": "Is ever found at Thy right hand,", "display": "Is ever found at Thy right hand,", "tokens": [{ "text": "Is","syllabic": "single"}, { "text": "ev","syllabic": "begin"}, { "text": "er","syllabic": "end"}, { "text": "found","syllabic": "single"}, { "text": "at","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "right","syllabic": "single"}, { "text": "hand,","syllabic": "single"}] },
+        { "raw": "And pleasures evermore.", "display": "And pleasures evermore.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "pleas","syllabic": "begin"}, { "text": "ures","syllabic": "end"}, { "text": "ev","syllabic": "begin"}, { "text": "er","syllabic": "middle"}, { "text": "more.","syllabic": "end"}] }
+      ]
+    }
+  ]
+}

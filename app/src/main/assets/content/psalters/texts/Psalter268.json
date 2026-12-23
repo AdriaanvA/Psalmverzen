@@ -1,0 +1,46 @@
+{
+  "book": "psalters",
+  "number": 268,
+  "title": "Thanksgiving and Praise",
+  "melodyFile": "content/melodies/Psalm100.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "All people that on earth do dwell,", "display": "All people that on earth do dwell,", "tokens": [{ "text": "All","syllabic": "single"}, { "text": "peo","syllabic": "begin"}, { "text": "ple","syllabic": "end"}, { "text": "that","syllabic": "single"}, { "text": "on","syllabic": "single"}, { "text": "earth","syllabic": "single"}, { "text": "do","syllabic": "single"}, { "text": "dwell,","syllabic": "single"}] },
+        { "raw": "Sing to the Lord with cheerful voice;", "display": "Sing to the Lord with cheerful voice;", "tokens": [{ "text": "Sing","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "cheer","syllabic": "begin"}, { "text": "ful","syllabic": "end"}, { "text": "voice;","syllabic": "single"}] },
+        { "raw": "Him serve with mirth, His praise forth tell,", "display": "Him serve with mirth, His praise forth tell,", "tokens": [{ "text": "Him","syllabic": "single"}, { "text": "serve","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "mirth,","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "praise","syllabic": "single"}, { "text": "forth","syllabic": "single"}, { "text": "tell,","syllabic": "single"}] },
+        { "raw": "Come ye before Him and rejoice.", "display": "Come ye before Him and rejoice.", "tokens": [{ "text": "Come","syllabic": "single"}, { "text": "ye","syllabic": "single"}, { "text": "be","syllabic": "begin"}, { "text": "fore","syllabic": "end"}, { "text": "Him","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "joice.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "Know ye that the Lord is God indeed;", "display": "Know ye that the Lord is God indeed;", "tokens": [{ "text": "Know ye","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "God","syllabic": "single"}, { "text": "in","syllabic": "begin"}, { "text": "deed;","syllabic": "end"}] },
+        { "raw": "Without our aid He did us make;", "display": "Without our aid He did us make;", "tokens": [{ "text": "With","syllabic": "begin"}, { "text": "out","syllabic": "end"}, { "text": "our","syllabic": "single"}, { "text": "aid","syllabic": "single"}, { "text": "He","syllabic": "single"}, { "text": "did","syllabic": "single"}, { "text": "us","syllabic": "single"}, { "text": "make;","syllabic": "single"}] },
+        { "raw": "We are His flock, He doth us feed,", "display": "We are His flock, He doth us feed,", "tokens": [{ "text": "We","syllabic": "single"}, { "text": "are","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "flock,","syllabic": "single"}, { "text": "He","syllabic": "single"}, { "text": "doth","syllabic": "single"}, { "text": "us","syllabic": "single"}, { "text": "feed,","syllabic": "single"}] },
+        { "raw": "And for His sheep He doth us take.", "display": "And for His sheep He doth us take.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "for","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "sheep","syllabic": "single"}, { "text": "He","syllabic": "single"}, { "text": "doth","syllabic": "single"}, { "text": "us","syllabic": "single"}, { "text": "take.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "O enter then His gates with joy,", "display": "O enter then His gates with joy,", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "en","syllabic": "begin"}, { "text": "ter","syllabic": "end"}, { "text": "then","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "gates","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "joy,","syllabic": "single"}] },
+        { "raw": "Within His courts His praise proclaim;", "display": "Within His courts His praise proclaim;", "tokens": [{ "text": "With","syllabic": "begin"}, { "text": "in","syllabic": "end"}, { "text": "His","syllabic": "single"}, { "text": "courts","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "praise","syllabic": "single"}, { "text": "pro","syllabic": "begin"}, { "text": "claim;","syllabic": "end"}] },
+        { "raw": "Let thankful songs your tongues employ,", "display": "Let thankful songs your tongues employ,", "tokens": [{ "text": "Let","syllabic": "single"}, { "text": "thank","syllabic": "begin"}, { "text": "ful","syllabic": "end"}, { "text": "songs","syllabic": "single"}, { "text": "your","syllabic": "single"}, { "text": "tongues","syllabic": "single"}, { "text": "em","syllabic": "begin"}, { "text": "ploy,","syllabic": "end"}] },
+        { "raw": "O bless and magnify His Name.", "display": "O bless and magnify His Name.", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "bless","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "mag","syllabic": "begin"}, { "text": "ni","syllabic": "middle"}, { "text": "fy","syllabic": "end"}, { "text": "His","syllabic": "single"}, { "text": "Name.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "Because the Lord our God is good,", "display": "Because the Lord our God is good,", "tokens": [{ "text": "Be","syllabic": "begin"}, { "text": "cause","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "our","syllabic": "single"}, { "text": "God","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "good,","syllabic": "single"}] },
+        { "raw": "His mercy is forever sure;", "display": "His mercy is forever sure;", "tokens": [{ "text": "His","syllabic": "single"}, { "text": "mer","syllabic": "begin"}, { "text": "cy","syllabic": "end"}, { "text": "is","syllabic": "single"}, { "text": "for","syllabic": "begin"}, { "text": "ev","syllabic": "middle"}, { "text": "er","syllabic": "end"}, { "text": "sure;","syllabic": "single"}] },
+        { "raw": "His truth at all times firmly stood,", "display": "His truth at all times firmly stood,", "tokens": [{ "text": "His","syllabic": "single"}, { "text": "truth","syllabic": "single"}, { "text": "at","syllabic": "single"}, { "text": "all","syllabic": "single"}, { "text": "times","syllabic": "single"}, { "text": "firm","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "stood,","syllabic": "single"}] },
+        { "raw": "And shall from age to age endure.", "display": "And shall from age to age endure.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "from","syllabic": "single"}, { "text": "age","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "age","syllabic": "single"}, { "text": "en","syllabic": "begin"}, { "text": "dure.","syllabic": "end"}] }
+      ]
+    }
+  ]
+}

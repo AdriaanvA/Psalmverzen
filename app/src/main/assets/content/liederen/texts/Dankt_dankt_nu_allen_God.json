@@ -1,0 +1,320 @@
+{
+  "book": "liederen",
+  "number": 17,
+  "title": "Dankt, dankt nu allen God",
+  "melodyFile": "content/melodies/Lied017.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Dankt, dankt nu allen God",
+          "display": "Dankt, dankt nu allen God",
+          "tokens": [
+            { "text": "Dankt,","syllabic": "single"},
+            { "text": "dankt","syllabic": "single"},
+            { "text": "nu","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "len","syllabic": "end"},
+            { "text": "God","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "met blijde feestgezangen!",
+          "display": "met blijde feestgezangen!",
+          "tokens": [
+            { "text": "met","syllabic": "single"},
+            { "text": "blij","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "feest","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "zan","syllabic": "middle"},
+            { "text": "gen!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Van Hem is 't heug'lijk lot,",
+          "display": "Van Hem is 't heug'lijk lot,",
+          "tokens": [
+            { "text": "Van","syllabic": "single"},
+            { "text": "Hem","syllabic": "single"},
+            { "text": "is 't","syllabic": "single"},
+            { "text": "heug'","syllabic": "begin"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "lot,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "het heil, dat wij ontvangen.",
+          "display": "het heil, dat wij ontvangen.",
+          "tokens": [
+            { "text": "het","syllabic": "single"},
+            { "text": "heil,","syllabic": "single"},
+            { "text": "dat","syllabic": "single"},
+            { "text": "wij","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "van","syllabic": "middle"},
+            { "text": "gen.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Hij ziet in Christus ons",
+          "display": "Hij ziet in Christus ons",
+          "tokens": [
+            { "text": "Hij","syllabic": "single"},
+            { "text": "ziet","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Chris","syllabic": "begin"},
+            { "text": "tus","syllabic": "end"},
+            { "text": "ons","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "altijd genadig aan,",
+          "display": "altijd genadig aan,",
+          "tokens": [
+            { "text": "al","syllabic": "begin"},
+            { "text": "tijd","syllabic": "end"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "na","syllabic": "middle"},
+            { "text": "dig","syllabic": "end"},
+            { "text": "aan,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "en heeft ons dag aan dag",
+          "display": "en heeft ons dag aan dag",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "heeft","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "dag","syllabic": "single"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "dag","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "met goedheid overlaan.",
+          "display": "met goedheid overlaan.",
+          "tokens": [
+            { "text": "met","syllabic": "single"},
+            { "text": "goed","syllabic": "begin"},
+            { "text": "heid","syllabic": "end"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "laan.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Hij, d' eeuwig rijke God,",
+          "display": "Hij, d' eeuwig rijke God,",
+          "tokens": [
+            { "text": "Hij,","syllabic": "single"},
+            { "text": "d' eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "rij","syllabic": "begin"},
+            { "text": "ke","syllabic": "end"},
+            { "text": "God,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "wil ons reeds in dit leven",
+          "display": "wil ons reeds in dit leven",
+          "tokens": [
+            { "text": "wil","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "reeds","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "dit","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Zijn vreed' en heilgenot,",
+          "display": "Zijn vreed' en heilgenot,",
+          "tokens": [
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "vreed'","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "heil","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "not,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "als aan Zijn kind'ren geven.",
+          "display": "als aan Zijn kind'ren geven.",
+          "tokens": [
+            { "text": "als","syllabic": "single"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "kind'","syllabic": "begin"},
+            { "text": "ren","syllabic": "end"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "ven.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Hij zal ons door Zijn Geest",
+          "display": "Hij zal ons door Zijn Geest",
+          "tokens": [
+            { "text": "Hij","syllabic": "single"},
+            { "text": "zal","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "Geest","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "vermeerd'ren licht en kracht,",
+          "display": "vermeerd'ren licht en kracht,",
+          "tokens": [
+            { "text": "ver","syllabic": "begin"},
+            { "text": "meerd'","syllabic": "middle"},
+            { "text": "ren","syllabic": "end"},
+            { "text": "licht","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "kracht,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "en ons uit alle nood",
+          "display": "en ons uit alle nood",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "uit","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "le","syllabic": "end"},
+            { "text": "nood","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "verlossen door Zijn macht.",
+          "display": "verlossen door Zijn macht.",
+          "tokens": [
+            { "text": "ver","syllabic": "begin"},
+            { "text": "los","syllabic": "middle"},
+            { "text": "sen","syllabic": "end"},
+            { "text": "door","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "macht.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Lof, eer en prijs zij God",
+          "display": "Lof, eer en prijs zij God",
+          "tokens": [
+            { "text": "Lof,","syllabic": "single"},
+            { "text": "eer","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "prijs","syllabic": "single"},
+            { "text": "zij","syllabic": "single"},
+            { "text": "God","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "door aller scheps'len tongen,",
+          "display": "door aller scheps'len tongen,",
+          "tokens": [
+            { "text": "door","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "ler","syllabic": "end"},
+            { "text": "schep","syllabic": "begin"},
+            { "text": "s'len","syllabic": "end"},
+            { "text": "ton","syllabic": "begin"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "op Zijne hemeltroon",
+          "display": "op Zijne hemeltroon",
+          "tokens": [
+            { "text": "op","syllabic": "single"},
+            { "text": "Zij","syllabic": "begin"},
+            { "text": "ne","syllabic": "end"},
+            { "text": "he","syllabic": "begin"},
+            { "text": "mel","syllabic": "middle"},
+            { "text": "troon","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "aanbiddend toegezongen:",
+          "display": "aanbiddend toegezongen:",
+          "tokens": [
+            { "text": "aan","syllabic": "begin"},
+            { "text": "bid","syllabic": "middle"},
+            { "text": "dend","syllabic": "end"},
+            { "text": "toe","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "zon","syllabic": "middle"},
+            { "text": "gen:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "de Vader en de Zoon,",
+          "display": "de Vader en de Zoon,",
+          "tokens": [
+            { "text": "de","syllabic": "single"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "en","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "Zoon,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "die met de Heil'ge Geest,",
+          "display": "die met de Heil'ge Geest,",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "Heil'","syllabic": "begin"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "Geest,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Drieënig God, steeds blijft,",
+          "display": "Drieënig God, steeds blijft,",
+          "tokens": [
+            { "text": "Drie","syllabic": "begin"},
+            { "text": "ë","syllabic": "middle"},
+            { "text": "nig","syllabic": "end"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "steeds","syllabic": "single"},
+            { "text": "blijft,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "en immer is geweest!",
+          "display": "en immer is geweest!",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "im","syllabic": "begin"},
+            { "text": "mer","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "weest!","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: Martin Rinckart (1586-1649), vertaling Johannes Riemens sr. (1842-1908). Melodie: Johann Crüger (1598-1662), 'Nun danket alle Gott'. Tot Zijn Eer 17, Joh. de Heer 156."
+}

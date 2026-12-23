@@ -1,0 +1,326 @@
+{
+  "book": "liederen",
+  "number": 33,
+  "title": "Ik wil mij gaan vertroosten",
+  "melodyFile": "content/melodies/Lied033.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Ik wil mij gaan vertroosten",
+          "display": "Ik wil mij gaan vertroosten",
+          "tokens": [
+            { "text": "Ik","syllabic": "single"},
+            { "text": "wil","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "gaan","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "troos","syllabic": "middle"},
+            { "text": "ten","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "in Jesu lijden groot.",
+          "display": "in Jesu lijden groot.",
+          "tokens": [
+            { "text": "in","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "su","syllabic": "end"},
+            { "text": "lij","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "groot.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Al heeft 't gestaan ten boosten,",
+          "display": "Al heeft 't gestaan ten boosten,",
+          "tokens": [
+            { "text": "Al","syllabic": "single"},
+            { "text": "heeft 't","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "staan","syllabic": "end"},
+            { "text": "ten","syllabic": "single"},
+            { "text": "boos","syllabic": "begin"},
+            { "text": "ten,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "het kan nog worden goed.",
+          "display": "het kan nog worden goed.",
+          "tokens": [
+            { "text": "het","syllabic": "single"},
+            { "text": "kan","syllabic": "single"},
+            { "text": "nog","syllabic": "single"},
+            { "text": "wor","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "goed.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Al om mijn zondig leven",
+          "display": "Al om mijn zondig leven",
+          "tokens": [
+            { "text": "Al","syllabic": "single"},
+            { "text": "om","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "dig","syllabic": "end"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "ben ik met druk bevaan;",
+          "display": "ben ik met druk bevaan;",
+          "tokens": [
+            { "text": "ben","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "druk","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "vaan;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "dat wil ik gaan begeven:",
+          "display": "dat wil ik gaan begeven:",
+          "tokens": [
+            { "text": "dat","syllabic": "single"},
+            { "text": "wil","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "gaan","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "ven:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "o Jesu, zie mij aan!",
+          "display": "o Jesu, zie mij aan!",
+          "tokens": [
+            { "text": "o","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "su,","syllabic": "end"},
+            { "text": "zie","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "aan!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "De tijd heb ik verloren,",
+          "display": "De tijd heb ik verloren,",
+          "tokens": [
+            { "text": "De","syllabic": "single"},
+            { "text": "tijd","syllabic": "single"},
+            { "text": "heb","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "lo","syllabic": "middle"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "die Gij mij hebt verleend.",
+          "display": "die Gij mij hebt verleend.",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "hebt","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "leend.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Naar U wild' ik niet horen,",
+          "display": "Naar U wild' ik niet horen,",
+          "tokens": [
+            { "text": "Naar","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "wild'","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "ho","syllabic": "begin"},
+            { "text": "ren,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "in zonden was 'k versteend.",
+          "display": "in zonden was 'k versteend.",
+          "tokens": [
+            { "text": "in","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "was 'k","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "steend.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Zeer traag ben ik tot deugden,",
+          "display": "Zeer traag ben ik tot deugden,",
+          "tokens": [
+            { "text": "Zeer","syllabic": "single"},
+            { "text": "traag","syllabic": "single"},
+            { "text": "ben","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "deug","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "al heb ik goed vermaan:",
+          "display": "al heb ik goed vermaan:",
+          "tokens": [
+            { "text": "al","syllabic": "single"},
+            { "text": "heb","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "goed","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "maan:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "oorsprong der eeuw'ge vreugden,",
+          "display": "oorsprong der eeuw'ge vreugden,",
+          "tokens": [
+            { "text": "oor","syllabic": "begin"},
+            { "text": "sprong","syllabic": "end"},
+            { "text": "der","syllabic": "single"},
+            { "text": "eeuw'","syllabic": "begin"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "vreug","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "o Jesu, zie mij aan!",
+          "display": "o Jesu, zie mij aan!",
+          "tokens": [
+            { "text": "o","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "su,","syllabic": "end"},
+            { "text": "zie","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "aan!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Al ben ik vol van zonden,",
+          "display": "Al ben ik vol van zonden,",
+          "tokens": [
+            { "text": "Al","syllabic": "single"},
+            { "text": "ben","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "vol","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "wil mijns gedachtig zijn.",
+          "display": "wil mijns gedachtig zijn.",
+          "tokens": [
+            { "text": "wil","syllabic": "single"},
+            { "text": "mijns","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "dach","syllabic": "middle"},
+            { "text": "tig","syllabic": "end"},
+            { "text": "zijn.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Uw deugd is zonder gronden,",
+          "display": "Uw deugd is zonder gronden,",
+          "tokens": [
+            { "text": "Uw","syllabic": "single"},
+            { "text": "deugd","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "gron","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "de schulden zijn al mijn!",
+          "display": "de schulden zijn al mijn!",
+          "tokens": [
+            { "text": "de","syllabic": "single"},
+            { "text": "schul","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "zijn","syllabic": "single"},
+            { "text": "al","syllabic": "single"},
+            { "text": "mijn!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ik ken 't, al is 't zeer spade,",
+          "display": "Ik ken 't, al is 't zeer spade,",
+          "tokens": [
+            { "text": "Ik","syllabic": "single"},
+            { "text": "ken 't,","syllabic": "single"},
+            { "text": "al","syllabic": "single"},
+            { "text": "is 't","syllabic": "single"},
+            { "text": "zeer","syllabic": "single"},
+            { "text": "spa","syllabic": "begin"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en wil mij niet versmaan,",
+          "display": "en wil mij niet versmaan,",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "wil","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "smaan,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "U smeek ik om genade:",
+          "display": "U smeek ik om genade:",
+          "tokens": [
+            { "text": "U","syllabic": "single"},
+            { "text": "smeek","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "om","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "na","syllabic": "middle"},
+            { "text": "de:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "o Jesu, zie mij aan!",
+          "display": "o Jesu, zie mij aan!",
+          "tokens": [
+            { "text": "o","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "su,","syllabic": "end"},
+            { "text": "zie","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "aan!","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: Johannes Brugman (ca. 1400-1473). Melodie: Antwerpen 1539, Een devoot ende profitelijck boecxken. Hervormde Bundel 1938 nr. 154."
+}

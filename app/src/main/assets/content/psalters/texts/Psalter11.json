@@ -1,0 +1,238 @@
+{
+  "book": "psalters",
+  "number": 11,
+  "title": "Prayer and Protection",
+  "melodyFile": "content/psalters/melodies/Psalter011.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "O Jehovah, hear my words,",
+          "display": "O Jehovah, hear my words,",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "ho","syllabic": "middle"},
+            { "text": "vah,","syllabic": "end"},
+            { "text": "hear","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "words,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "To my thoughts attentive be;",
+          "display": "To my thoughts attentive be;",
+          "tokens": [
+            { "text": "To","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "thoughts","syllabic": "single"},
+            { "text": "at","syllabic": "begin"},
+            { "text": "ten","syllabic": "middle"},
+            { "text": "tive","syllabic": "end"},
+            { "text": "be;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Hear my cry, my King, my God,",
+          "display": "Hear my cry, my King, my God,",
+          "tokens": [
+            { "text": "Hear","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "cry,","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "King,","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "God,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "I will make my prayer to Thee.",
+          "display": "I will make my prayer to Thee.",
+          "tokens": [
+            { "text": "I","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "make","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "prayer","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "Thee.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "With the morning light, O Lord,",
+          "display": "With the morning light, O Lord,",
+          "tokens": [
+            { "text": "With","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "morn","syllabic": "begin"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "light,","syllabic": "single"},
+            { "text": "O","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Thou shalt hear my voice arise,",
+          "display": "Thou shalt hear my voice arise,",
+          "tokens": [
+            { "text": "Thou","syllabic": "single"},
+            { "text": "shalt","syllabic": "single"},
+            { "text": "hear","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "voice","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "rise,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "And expectant I will bring",
+          "display": "And expectant I will bring",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "ex","syllabic": "begin"},
+            { "text": "pect","syllabic": "middle"},
+            { "text": "ant","syllabic": "end"},
+            { "text": "I","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "bring","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Prayer as morning sacrifice.",
+          "display": "Prayer as morning sacrifice.",
+          "tokens": [
+            { "text": "Prayer","syllabic": "single"},
+            { "text": "as","syllabic": "single"},
+            { "text": "morn","syllabic": "begin"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "sac","syllabic": "begin"},
+            { "text": "ri","syllabic": "middle"},
+            { "text": "fice.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "O let all that trust Thy care",
+          "display": "O let all that trust Thy care",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "let","syllabic": "single"},
+            { "text": "all","syllabic": "single"},
+            { "text": "that","syllabic": "single"},
+            { "text": "trust","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "care","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ever glad and joyful be;",
+          "display": "Ever glad and joyful be;",
+          "tokens": [
+            { "text": "Ev","syllabic": "begin"},
+            { "text": "er","syllabic": "end"},
+            { "text": "glad","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "joy","syllabic": "begin"},
+            { "text": "ful","syllabic": "end"},
+            { "text": "be;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Let them joy who love Thy Name,",
+          "display": "Let them joy who love Thy Name,",
+          "tokens": [
+            { "text": "Let","syllabic": "single"},
+            { "text": "them","syllabic": "single"},
+            { "text": "joy","syllabic": "single"},
+            { "text": "who","syllabic": "single"},
+            { "text": "love","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "Name,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Safely guarded, Lord, by Thee.",
+          "display": "Safely guarded, Lord, by Thee.",
+          "tokens": [
+            { "text": "Safe","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "guard","syllabic": "begin"},
+            { "text": "ed,","syllabic": "end"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "by","syllabic": "single"},
+            { "text": "Thee.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "For a blessing from Thy store",
+          "display": "For a blessing from Thy store",
+          "tokens": [
+            { "text": "For","syllabic": "single"},
+            { "text": "a","syllabic": "single"},
+            { "text": "bless","syllabic": "begin"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "from","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "store","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "To the righteous Thou wilt yield;",
+          "display": "To the righteous Thou wilt yield;",
+          "tokens": [
+            { "text": "To","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "right","syllabic": "begin"},
+            { "text": "eous","syllabic": "end"},
+            { "text": "Thou","syllabic": "single"},
+            { "text": "wilt","syllabic": "single"},
+            { "text": "yield;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Thou wilt compass him about",
+          "display": "Thou wilt compass him about",
+          "tokens": [
+            { "text": "Thou","syllabic": "single"},
+            { "text": "wilt","syllabic": "single"},
+            { "text": "com","syllabic": "begin"},
+            { "text": "pass","syllabic": "end"},
+            { "text": "him","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "bout","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "With Thy favor as a shield.",
+          "display": "With Thy favor as a shield.",
+          "tokens": [
+            { "text": "With","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "fa","syllabic": "begin"},
+            { "text": "vor","syllabic": "end"},
+            { "text": "as","syllabic": "single"},
+            { "text": "a","syllabic": "single"},
+            { "text": "shield.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ]
+}

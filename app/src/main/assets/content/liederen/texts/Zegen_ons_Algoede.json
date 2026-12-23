@@ -1,0 +1,176 @@
+{
+  "book": "liederen",
+  "number": 14,
+  "title": "Zegen ons, Algoede",
+  "melodyFile": "content/melodies/Lied014.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Zegen ons, Algoede,",
+          "display": "Zegen ons, Algoede,",
+          "tokens": [
+            { "text": "Ze","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "ons,","syllabic": "single"},
+            { "text": "Al","syllabic": "begin"},
+            { "text": "goe","syllabic": "middle"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "neem ons in Uw hoede",
+          "display": "neem ons in Uw hoede",
+          "tokens": [
+            { "text": "neem","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "hoe","syllabic": "begin"},
+            { "text": "de","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en verhef Uw aangezicht",
+          "display": "en verhef Uw aangezicht",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "hef","syllabic": "end"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "aan","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "zicht","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "over ons en geef ons licht.",
+          "display": "over ons en geef ons licht.",
+          "tokens": [
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "end"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "geef","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "licht.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Stort, op onze bede,",
+          "display": "Stort, op onze bede,",
+          "tokens": [
+            { "text": "Stort,","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ze","syllabic": "end"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "in ons hart Uw vrede,",
+          "display": "in ons hart Uw vrede,",
+          "tokens": [
+            { "text": "in","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "hart","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "vre","syllabic": "begin"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en vervul ons met de kracht",
+          "display": "en vervul ons met de kracht",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "vul","syllabic": "end"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "kracht","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "van Uw Geest bij dag en nacht.",
+          "display": "van Uw Geest bij dag en nacht.",
+          "tokens": [
+            { "text": "van","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "Geest","syllabic": "single"},
+            { "text": "bij","syllabic": "single"},
+            { "text": "dag","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "nacht.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Amen, amen, amen!",
+          "display": "Amen, amen, amen!",
+          "tokens": [
+            { "text": "A","syllabic": "begin"},
+            { "text": "men,","syllabic": "end"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "men,","syllabic": "end"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "men!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Dat wij niet beschamen",
+          "display": "Dat wij niet beschamen",
+          "tokens": [
+            { "text": "Dat","syllabic": "single"},
+            { "text": "wij","syllabic": "single"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "scha","syllabic": "middle"},
+            { "text": "men","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Jezus Christus onze Heer',",
+          "display": "Jezus Christus onze Heer',",
+          "tokens": [
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus","syllabic": "end"},
+            { "text": "Chris","syllabic": "begin"},
+            { "text": "tus","syllabic": "end"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ze","syllabic": "end"},
+            { "text": "Heer',","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "amen, God, Uw naam ter eer!",
+          "display": "amen, God, Uw naam ter eer!",
+          "tokens": [
+            { "text": "a","syllabic": "begin"},
+            { "text": "men,","syllabic": "end"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "naam","syllabic": "single"},
+            { "text": "ter","syllabic": "single"},
+            { "text": "eer!","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: J. Gossner (1773-1858), vertaling J. van der Waals (1868-1922). Melodie: C. Gregor (1723-1801). Tot Zijn Eer 114."
+}

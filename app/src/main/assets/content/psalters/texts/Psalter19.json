@@ -1,0 +1,55 @@
+{
+  "book": "psalters",
+  "number": 19,
+  "title": "Prayer for the Oppressed",
+  "melodyFile": "content/psalters/melodies/Psalter019.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "Why dost Thou stand afar", "display": "Why dost Thou stand afar", "tokens": [{ "text": "Why","syllabic": "single"}, { "text": "dost","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "stand","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "far","syllabic": "end"}] },
+        { "raw": "O Lord, in our distress?", "display": "O Lord, in our distress?", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "our","syllabic": "single"}, { "text": "dis","syllabic": "begin"}, { "text": "tress?","syllabic": "end"}] },
+        { "raw": "And why dost Thou conceal Thyself", "display": "And why dost Thou conceal Thyself", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "why","syllabic": "single"}, { "text": "dost","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "con","syllabic": "begin"}, { "text": "ceal","syllabic": "end"}, { "text": "Thy","syllabic": "begin"}, { "text": "self","syllabic": "end"}] },
+        { "raw": "When troublous times oppress?", "display": "When troublous times oppress?", "tokens": [{ "text": "When","syllabic": "single"}, { "text": "trou","syllabic": "begin"}, { "text": "blous","syllabic": "end"}, { "text": "times","syllabic": "single"}, { "text": "op","syllabic": "begin"}, { "text": "press?","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "Do Thou, O Lord, arise;", "display": "Do Thou, O Lord, arise;", "tokens": [{ "text": "Do","syllabic": "single"}, { "text": "Thou,","syllabic": "single"}, { "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "rise;","syllabic": "end"}] },
+        { "raw": "O God, lift up Thy hand;", "display": "O God, lift up Thy hand;", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "God,","syllabic": "single"}, { "text": "lift","syllabic": "single"}, { "text": "up","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "hand;","syllabic": "single"}] },
+        { "raw": "Forget Thou not the suffering poor,", "display": "Forget Thou not the suffering poor,", "tokens": [{ "text": "For","syllabic": "begin"}, { "text": "get","syllabic": "end"}, { "text": "Thou","syllabic": "single"}, { "text": "not","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "suf","syllabic": "begin"}, { "text": "fering","syllabic": "end"}, { "text": "poor,","syllabic": "single"}] },
+        { "raw": "The humble in the land.", "display": "The humble in the land.", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "hum","syllabic": "begin"}, { "text": "ble","syllabic": "end"}, { "text": "in","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "land.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "Their foes Thou dost behold,", "display": "Their foes Thou dost behold,", "tokens": [{ "text": "Their","syllabic": "single"}, { "text": "foes","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "dost","syllabic": "single"}, { "text": "be","syllabic": "begin"}, { "text": "hold,","syllabic": "end"}] },
+        { "raw": "Their wrongs Thou wilt repay;", "display": "Their wrongs Thou wilt repay;", "tokens": [{ "text": "Their","syllabic": "single"}, { "text": "wrongs","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "wilt","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "pay;","syllabic": "end"}] },
+        { "raw": "The poor commit themselves to Thee,", "display": "The poor commit themselves to Thee,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "poor","syllabic": "single"}, { "text": "com","syllabic": "begin"}, { "text": "mit","syllabic": "end"}, { "text": "them","syllabic": "begin"}, { "text": "selves","syllabic": "end"}, { "text": "to","syllabic": "single"}, { "text": "Thee,","syllabic": "single"}] },
+        { "raw": "Thou art the orphans' stay.", "display": "Thou art the orphans' stay.", "tokens": [{ "text": "Thou","syllabic": "single"}, { "text": "art","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "or","syllabic": "begin"}, { "text": "phans'","syllabic": "end"}, { "text": "stay.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "Thou, Lord, hast heard their prayer", "display": "Thou, Lord, hast heard their prayer", "tokens": [{ "text": "Thou,","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "hast","syllabic": "single"}, { "text": "heard","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "prayer","syllabic": "single"}] },
+        { "raw": "When humble hearts drew nigh;", "display": "When humble hearts drew nigh;", "tokens": [{ "text": "When","syllabic": "single"}, { "text": "hum","syllabic": "begin"}, { "text": "ble","syllabic": "end"}, { "text": "hearts","syllabic": "single"}, { "text": "drew","syllabic": "single"}, { "text": "nigh;","syllabic": "single"}] },
+        { "raw": "Thou also wilt revive their strength", "display": "Thou also wilt revive their strength", "tokens": [{ "text": "Thou","syllabic": "single"}, { "text": "al","syllabic": "begin"}, { "text": "so","syllabic": "end"}, { "text": "wilt","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "vive","syllabic": "end"}, { "text": "their","syllabic": "single"}, { "text": "strength","syllabic": "single"}] },
+        { "raw": "And ever hear their cry.", "display": "And ever hear their cry.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "ev","syllabic": "begin"}, { "text": "er","syllabic": "end"}, { "text": "hear","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "cry.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        { "raw": "Defend the fatherless", "display": "Defend the fatherless", "tokens": [{ "text": "De","syllabic": "begin"}, { "text": "fend","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "fa","syllabic": "begin"}, { "text": "ther","syllabic": "middle"}, { "text": "less","syllabic": "end"}] },
+        { "raw": "And all who are oppressed,", "display": "And all who are oppressed,", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "all","syllabic": "single"}, { "text": "who","syllabic": "single"}, { "text": "are","syllabic": "single"}, { "text": "op","syllabic": "begin"}, { "text": "pressed,","syllabic": "end"}] },
+        { "raw": "That they by human pride and power", "display": "That they by human pride and power", "tokens": [{ "text": "That","syllabic": "single"}, { "text": "they","syllabic": "single"}, { "text": "by","syllabic": "single"}, { "text": "hu","syllabic": "begin"}, { "text": "man","syllabic": "end"}, { "text": "pride","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "power","syllabic": "single"}] },
+        { "raw": "May be no more distressed.", "display": "May be no more distressed.", "tokens": [{ "text": "May","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "no","syllabic": "single"}, { "text": "more","syllabic": "single"}, { "text": "dis","syllabic": "begin"}, { "text": "tressed.","syllabic": "end"}] }
+      ]
+    }
+  ]
+}

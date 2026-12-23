@@ -166,6 +166,7 @@ class VerseListActivity : AppCompatActivity() {
 
     private fun openAdjacentNumber(type: String, number: Int, previous: Boolean) {
         val numbers = HymnRepository.availableNumbers(type)
+            .filterNot { HymnRepository.isHiddenSchriftlied(this, type, it) }
         val currentIndex = numbers.indexOf(number)
         if (currentIndex < 0) return
         val targetIndex = currentIndex + if (previous) -1 else 1

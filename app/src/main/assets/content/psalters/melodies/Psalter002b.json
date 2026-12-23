@@ -1,0 +1,55 @@
+{
+  "book": "psalters",
+  "number": 2,
+  "title": "The Righteous and Unrighteous",
+  "divisions": 12,
+  "fifths": -1,
+  "melody": {
+    "lines": [
+      [
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "F", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": false, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 5 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": 0, "octave": 4 },
+        { "duration": 24, "type": "half", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "C", "alter": null, "octave": 5 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": 0, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "B", "alter": -1, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 18, "type": "quarter", "rest": false, "lyricSlot": true, "dot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "F", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "E", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ],
+      [
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": 1, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "D", "alter": null, "octave": 5 },
+        { "duration": 12, "type": "quarter", "rest": false, "lyricSlot": true, "step": "F", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": true, "step": "A", "alter": null, "octave": 4 },
+        { "duration": 6, "type": "eighth", "rest": false, "lyricSlot": false, "step": "G", "alter": null, "octave": 4 },
+        { "duration": 24, "type": "half", "rest": false, "lyricSlot": true, "step": "F", "alter": null, "octave": 4 },
+        { "duration": 12, "type": "quarter", "rest": true, "lyricSlot": false, "step": "B", "alter": null, "octave": 4 }
+      ]
+    ]
+  }
+}

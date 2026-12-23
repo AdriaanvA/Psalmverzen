@@ -1,0 +1,263 @@
+{
+  "book": "liederen",
+  "number": 38,
+  "title": "De dag, door Uwe gunst ontvangen",
+  "melodyFile": "content/melodies/Lied038.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "De dag, door Uwe gunst ontvangen,",
+          "display": "De dag, door Uwe gunst ontvangen,",
+          "tokens": [
+            { "text": "De","syllabic": "single"},
+            { "text": "dag,","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "U","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "gunst","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "van","syllabic": "middle"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "is weer voorbij, de nacht genaakt;",
+          "display": "is weer voorbij, de nacht genaakt;",
+          "tokens": [
+            { "text": "is","syllabic": "single"},
+            { "text": "weer","syllabic": "single"},
+            { "text": "voor","syllabic": "begin"},
+            { "text": "bij,","syllabic": "end"},
+            { "text": "de","syllabic": "single"},
+            { "text": "nacht","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "naakt;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en dankbaar klinken onze zangen",
+          "display": "en dankbaar klinken onze zangen",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "dank","syllabic": "begin"},
+            { "text": "baar","syllabic": "end"},
+            { "text": "klin","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ze","syllabic": "end"},
+            { "text": "zan","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "tot U, die 't licht en 't duister maakt.",
+          "display": "tot U, die 't licht en 't duister maakt.",
+          "tokens": [
+            { "text": "tot","syllabic": "single"},
+            { "text": "U,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "'t licht","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "'t duis","syllabic": "begin"},
+            { "text": "ter","syllabic": "end"},
+            { "text": "maakt.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Die dan, als onze beden zwijgen,",
+          "display": "Die dan, als onze beden zwijgen,",
+          "tokens": [
+            { "text": "Die","syllabic": "single"},
+            { "text": "dan,","syllabic": "single"},
+            { "text": "als","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ze","syllabic": "end"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "zwij","syllabic": "begin"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "als hier het daglicht onderduikt,",
+          "display": "als hier het daglicht onderduikt,",
+          "tokens": [
+            { "text": "als","syllabic": "single"},
+            { "text": "hier","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "dag","syllabic": "begin"},
+            { "text": "licht","syllabic": "end"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "der","syllabic": "middle"},
+            { "text": "duikt,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "weer nieuwe zangen op doet stijgen,",
+          "display": "weer nieuwe zangen op doet stijgen,",
+          "tokens": [
+            { "text": "weer","syllabic": "single"},
+            { "text": "nieu","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "zan","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "op","syllabic": "single"},
+            { "text": "doet","syllabic": "single"},
+            { "text": "stij","syllabic": "begin"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "ginds waar de nieuwe dag ontluikt.",
+          "display": "ginds waar de nieuwe dag ontluikt.",
+          "tokens": [
+            { "text": "ginds","syllabic": "single"},
+            { "text": "waar","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "nieu","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "dag","syllabic": "single"},
+            { "text": "ont","syllabic": "begin"},
+            { "text": "luikt.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Zodat de dank, U toegezonden,",
+          "display": "Zodat de dank, U toegezonden,",
+          "tokens": [
+            { "text": "Zo","syllabic": "begin"},
+            { "text": "dat","syllabic": "end"},
+            { "text": "de","syllabic": "single"},
+            { "text": "dank,","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "toe","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "zon","syllabic": "middle"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "op aard nooit onderbroken wordt,",
+          "display": "op aard nooit onderbroken wordt,",
+          "tokens": [
+            { "text": "op","syllabic": "single"},
+            { "text": "aard","syllabic": "single"},
+            { "text": "nooit","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "der","syllabic": "middle"},
+            { "text": "bro","syllabic": "middle"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "wordt,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "maar steeds opnieuw door mensenmonden",
+          "display": "maar steeds opnieuw door mensenmonden",
+          "tokens": [
+            { "text": "maar","syllabic": "single"},
+            { "text": "steeds","syllabic": "single"},
+            { "text": "op","syllabic": "begin"},
+            { "text": "nieuw","syllabic": "end"},
+            { "text": "door","syllabic": "single"},
+            { "text": "men","syllabic": "begin"},
+            { "text": "sen","syllabic": "middle"},
+            { "text": "mon","syllabic": "middle"},
+            { "text": "den","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "gezongen en gesproken wordt.",
+          "display": "gezongen en gesproken wordt.",
+          "tokens": [
+            { "text": "ge","syllabic": "begin"},
+            { "text": "zon","syllabic": "middle"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "en","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "spro","syllabic": "middle"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "wordt.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Voorwaar, de aarde zal getuigen",
+          "display": "Voorwaar, de aarde zal getuigen",
+          "tokens": [
+            { "text": "Voor","syllabic": "begin"},
+            { "text": "waar,","syllabic": "end"},
+            { "text": "de","syllabic": "single"},
+            { "text": "aar","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "zal","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "tui","syllabic": "middle"},
+            { "text": "gen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "van U, die thans en eeuwig zijt,",
+          "display": "van U, die thans en eeuwig zijt,",
+          "tokens": [
+            { "text": "van","syllabic": "single"},
+            { "text": "U,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "thans","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "zijt,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "tot al Uw schepselen zich buigen",
+          "display": "tot al Uw schepselen zich buigen",
+          "tokens": [
+            { "text": "tot","syllabic": "single"},
+            { "text": "al","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "schep","syllabic": "begin"},
+            { "text": "se","syllabic": "middle"},
+            { "text": "len","syllabic": "end"},
+            { "text": "zich","syllabic": "single"},
+            { "text": "bui","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "voor Uwe liefd' en majesteit.",
+          "display": "voor Uwe liefd' en majesteit.",
+          "tokens": [
+            { "text": "voor","syllabic": "single"},
+            { "text": "U","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "liefd'","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "ma","syllabic": "begin"},
+            { "text": "jes","syllabic": "middle"},
+            { "text": "teit.","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Avondlied. Tekst: John Ellerton (1826-1893), vertaling Jacqueline van der Waals (1868-1922)."
+}

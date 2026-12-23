@@ -1,0 +1,491 @@
+{
+  "book": "liederen",
+  "number": 29,
+  "title": "'t Was nacht in Bethlehems dreven",
+  "melodyFile": "content/melodies/Lied029.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "'t Was nacht in Bethl'hems dreven,",
+          "display": "'t Was nacht in Bethl'hems dreven,",
+          "tokens": [
+            { "text": "'t Was","syllabic": "single"},
+            { "text": "nacht","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Bethl'","syllabic": "begin"},
+            { "text": "hems","syllabic": "end"},
+            { "text": "dre","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "een schone, stille nacht.",
+          "display": "een schone, stille nacht.",
+          "tokens": [
+            { "text": "een","syllabic": "single"},
+            { "text": "scho","syllabic": "begin"},
+            { "text": "ne,","syllabic": "end"},
+            { "text": "stil","syllabic": "begin"},
+            { "text": "le","syllabic": "end"},
+            { "text": "nacht.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "En trouwe herders bleven",
+          "display": "En trouwe herders bleven",
+          "tokens": [
+            { "text": "En","syllabic": "single"},
+            { "text": "trou","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "her","syllabic": "begin"},
+            { "text": "ders","syllabic": "end"},
+            { "text": "ble","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "bij hunne kudd' op wacht.",
+          "display": "bij hunne kudd' op wacht.",
+          "tokens": [
+            { "text": "bij","syllabic": "single"},
+            { "text": "hun","syllabic": "begin"},
+            { "text": "ne","syllabic": "end"},
+            { "text": "kudd'","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "wacht.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "En trouwe herders bleven",
+          "display": "En trouwe herders bleven",
+          "tokens": [
+            { "text": "En","syllabic": "single"},
+            { "text": "trou","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "her","syllabic": "begin"},
+            { "text": "ders","syllabic": "end"},
+            { "text": "ble","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "bij hunne kudd' op wacht.",
+          "display": "bij hunne kudd' op wacht.",
+          "tokens": [
+            { "text": "bij","syllabic": "single"},
+            { "text": "hun","syllabic": "begin"},
+            { "text": "ne","syllabic": "end"},
+            { "text": "kudd'","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "wacht.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Zij hoopten saam, de vromen,",
+          "display": "Zij hoopten saam, de vromen,",
+          "tokens": [
+            { "text": "Zij","syllabic": "single"},
+            { "text": "hoop","syllabic": "begin"},
+            { "text": "ten","syllabic": "end"},
+            { "text": "saam,","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "vro","syllabic": "begin"},
+            { "text": "men,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "zij wachtten immer voort,",
+          "display": "zij wachtten immer voort,",
+          "tokens": [
+            { "text": "zij","syllabic": "single"},
+            { "text": "wacht","syllabic": "begin"},
+            { "text": "ten","syllabic": "end"},
+            { "text": "im","syllabic": "begin"},
+            { "text": "mer","syllabic": "end"},
+            { "text": "voort,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "of Jacobs ster zou komen",
+          "display": "of Jacobs ster zou komen",
+          "tokens": [
+            { "text": "of","syllabic": "single"},
+            { "text": "Ja","syllabic": "begin"},
+            { "text": "cobs","syllabic": "end"},
+            { "text": "ster","syllabic": "single"},
+            { "text": "zou","syllabic": "single"},
+            { "text": "ko","syllabic": "begin"},
+            { "text": "men","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "naar 't oud profetisch woord,",
+          "display": "naar 't oud profetisch woord,",
+          "tokens": [
+            { "text": "naar 't","syllabic": "single"},
+            { "text": "oud","syllabic": "single"},
+            { "text": "pro","syllabic": "begin"},
+            { "text": "fe","syllabic": "middle"},
+            { "text": "tisch","syllabic": "end"},
+            { "text": "woord,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "of Jacobs ster zou komen",
+          "display": "of Jacobs ster zou komen",
+          "tokens": [
+            { "text": "of","syllabic": "single"},
+            { "text": "Ja","syllabic": "begin"},
+            { "text": "cobs","syllabic": "end"},
+            { "text": "ster","syllabic": "single"},
+            { "text": "zou","syllabic": "single"},
+            { "text": "ko","syllabic": "begin"},
+            { "text": "men","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "naar 't oud profetisch woord.",
+          "display": "naar 't oud profetisch woord.",
+          "tokens": [
+            { "text": "naar 't","syllabic": "single"},
+            { "text": "oud","syllabic": "single"},
+            { "text": "pro","syllabic": "begin"},
+            { "text": "fe","syllabic": "middle"},
+            { "text": "tisch","syllabic": "end"},
+            { "text": "woord.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "En ja, juist in die stonde,",
+          "display": "En ja, juist in die stonde,",
+          "tokens": [
+            { "text": "En","syllabic": "single"},
+            { "text": "ja,","syllabic": "single"},
+            { "text": "juist","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ston","syllabic": "begin"},
+            { "text": "de,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "in deze zelfde nacht",
+          "display": "in deze zelfde nacht",
+          "tokens": [
+            { "text": "in","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "ze","syllabic": "end"},
+            { "text": "zelf","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "nacht","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "werd hun door eng'lenmonden",
+          "display": "werd hun door eng'lenmonden",
+          "tokens": [
+            { "text": "werd","syllabic": "single"},
+            { "text": "hun","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "eng'","syllabic": "begin"},
+            { "text": "len","syllabic": "middle"},
+            { "text": "mon","syllabic": "middle"},
+            { "text": "den","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "het blijde nieuws gebracht,",
+          "display": "het blijde nieuws gebracht,",
+          "tokens": [
+            { "text": "het","syllabic": "single"},
+            { "text": "blij","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "nieuws","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "bracht,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "werd hun door eng'lenmonden",
+          "display": "werd hun door eng'lenmonden",
+          "tokens": [
+            { "text": "werd","syllabic": "single"},
+            { "text": "hun","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "eng'","syllabic": "begin"},
+            { "text": "len","syllabic": "middle"},
+            { "text": "mon","syllabic": "middle"},
+            { "text": "den","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "het blijde nieuws gebracht.",
+          "display": "het blijde nieuws gebracht.",
+          "tokens": [
+            { "text": "het","syllabic": "single"},
+            { "text": "blij","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "nieuws","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "bracht.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "De Heiland is gekomen",
+          "display": "De Heiland is gekomen",
+          "tokens": [
+            { "text": "De","syllabic": "single"},
+            { "text": "Hei","syllabic": "begin"},
+            { "text": "land","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "ko","syllabic": "middle"},
+            { "text": "men","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "in Bethl'hems kleine stal,",
+          "display": "in Bethl'hems kleine stal,",
+          "tokens": [
+            { "text": "in","syllabic": "single"},
+            { "text": "Bethl'","syllabic": "begin"},
+            { "text": "hems","syllabic": "end"},
+            { "text": "klei","syllabic": "begin"},
+            { "text": "ne","syllabic": "end"},
+            { "text": "stal,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Die voor miljoenen vromen",
+          "display": "Die voor miljoenen vromen",
+          "tokens": [
+            { "text": "Die","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "mil","syllabic": "begin"},
+            { "text": "joe","syllabic": "middle"},
+            { "text": "nen","syllabic": "end"},
+            { "text": "vro","syllabic": "begin"},
+            { "text": "men","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "een Herder wezen zal,",
+          "display": "een Herder wezen zal,",
+          "tokens": [
+            { "text": "een","syllabic": "single"},
+            { "text": "Her","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "zal,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Die voor miljoenen vromen",
+          "display": "Die voor miljoenen vromen",
+          "tokens": [
+            { "text": "Die","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "mil","syllabic": "begin"},
+            { "text": "joe","syllabic": "middle"},
+            { "text": "nen","syllabic": "end"},
+            { "text": "vro","syllabic": "begin"},
+            { "text": "men","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "een Herder wezen zal.",
+          "display": "een Herder wezen zal.",
+          "tokens": [
+            { "text": "een","syllabic": "single"},
+            { "text": "Her","syllabic": "begin"},
+            { "text": "der","syllabic": "end"},
+            { "text": "we","syllabic": "begin"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "zal.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Want d' allerbeste Herder,",
+          "display": "Want d' allerbeste Herder,",
+          "tokens": [
+            { "text": "Want","syllabic": "single"},
+            { "text": "d' al","syllabic": "begin"},
+            { "text": "ler","syllabic": "middle"},
+            { "text": "bes","syllabic": "middle"},
+            { "text": "te","syllabic": "end"},
+            { "text": "Her","syllabic": "begin"},
+            { "text": "der,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "die toen op aard' verscheen,",
+          "display": "die toen op aard' verscheen,",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "toen","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "aard'","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "scheen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "voert Zijne schaapjes verder",
+          "display": "voert Zijne schaapjes verder",
+          "tokens": [
+            { "text": "voert","syllabic": "single"},
+            { "text": "Zij","syllabic": "begin"},
+            { "text": "ne","syllabic": "end"},
+            { "text": "schaap","syllabic": "begin"},
+            { "text": "jes","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "der","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "dan herders hier beneên,",
+          "display": "dan herders hier beneên,",
+          "tokens": [
+            { "text": "dan","syllabic": "single"},
+            { "text": "her","syllabic": "begin"},
+            { "text": "ders","syllabic": "end"},
+            { "text": "hier","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "neên,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "voert Zijne schaapjes verder",
+          "display": "voert Zijne schaapjes verder",
+          "tokens": [
+            { "text": "voert","syllabic": "single"},
+            { "text": "Zij","syllabic": "begin"},
+            { "text": "ne","syllabic": "end"},
+            { "text": "schaap","syllabic": "begin"},
+            { "text": "jes","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "der","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "dan herders hier beneên.",
+          "display": "dan herders hier beneên.",
+          "tokens": [
+            { "text": "dan","syllabic": "single"},
+            { "text": "her","syllabic": "begin"},
+            { "text": "ders","syllabic": "end"},
+            { "text": "hier","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "neên.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "raw": "Hij wil Zijn kudde leiden,",
+          "display": "Hij wil Zijn kudde leiden,",
+          "tokens": [
+            { "text": "Hij","syllabic": "single"},
+            { "text": "wil","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "kud","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "lei","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "zij 't ook door leed of kruis,",
+          "display": "zij 't ook door leed of kruis,",
+          "tokens": [
+            { "text": "zij 't","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "leed","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "kruis,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "naar d' eeuwig groene weiden",
+          "display": "naar d' eeuwig groene weiden",
+          "tokens": [
+            { "text": "naar","syllabic": "single"},
+            { "text": "d' eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "groe","syllabic": "begin"},
+            { "text": "ne","syllabic": "end"},
+            { "text": "wei","syllabic": "begin"},
+            { "text": "den","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "van 't hemels Vaderhuis,",
+          "display": "van 't hemels Vaderhuis,",
+          "tokens": [
+            { "text": "van 't","syllabic": "single"},
+            { "text": "he","syllabic": "begin"},
+            { "text": "mels","syllabic": "end"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der","syllabic": "middle"},
+            { "text": "huis,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "naar d' eeuwig groene weiden",
+          "display": "naar d' eeuwig groene weiden",
+          "tokens": [
+            { "text": "naar","syllabic": "single"},
+            { "text": "d' eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "groe","syllabic": "begin"},
+            { "text": "ne","syllabic": "end"},
+            { "text": "wei","syllabic": "begin"},
+            { "text": "den","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "van 't hemels Vaderhuis.",
+          "display": "van 't hemels Vaderhuis.",
+          "tokens": [
+            { "text": "van 't","syllabic": "single"},
+            { "text": "he","syllabic": "begin"},
+            { "text": "mels","syllabic": "end"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der","syllabic": "middle"},
+            { "text": "huis.","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: Johannes Yserinkhuysen (1858-1935). Melodie: J. Kern."
+}

@@ -1,0 +1,376 @@
+{
+  "book": "psalters",
+  "number": 6,
+  "title": "A Trustful Appeal to God",
+  "melodyFile": "content/psalters/melodies/Psalter006.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "My righteous God, Who oft of old",
+          "display": "My righteous God, Who oft of old",
+          "tokens": [
+            { "text": "My","syllabic": "single"},
+            { "text": "right","syllabic": "begin"},
+            { "text": "eous","syllabic": "end"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "Who","syllabic": "single"},
+            { "text": "oft","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "old","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Hast saved from troubles manifold,",
+          "display": "Hast saved from troubles manifold,",
+          "tokens": [
+            { "text": "Hast","syllabic": "single"},
+            { "text": "saved","syllabic": "single"},
+            { "text": "from","syllabic": "single"},
+            { "text": "trou","syllabic": "begin"},
+            { "text": "bles","syllabic": "end"},
+            { "text": "man","syllabic": "begin"},
+            { "text": "i","syllabic": "middle"},
+            { "text": "fold,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Give answer when I call to Thee,",
+          "display": "Give answer when I call to Thee,",
+          "tokens": [
+            { "text": "Give","syllabic": "single"},
+            { "text": "an","syllabic": "begin"},
+            { "text": "swer","syllabic": "end"},
+            { "text": "when","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "call","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "Thee,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Be gracious now and hear my plea.",
+          "display": "Be gracious now and hear my plea.",
+          "tokens": [
+            { "text": "Be","syllabic": "single"},
+            { "text": "gra","syllabic": "begin"},
+            { "text": "cious","syllabic": "end"},
+            { "text": "now","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "hear","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "plea.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "How long, O men, will ye defame,",
+          "display": "How long, O men, will ye defame,",
+          "tokens": [
+            { "text": "How","syllabic": "single"},
+            { "text": "long,","syllabic": "single"},
+            { "text": "O","syllabic": "single"},
+            { "text": "men,","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "ye","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "fame,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "How long my glory turn to shame,",
+          "display": "How long my glory turn to shame,",
+          "tokens": [
+            { "text": "How","syllabic": "single"},
+            { "text": "long","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "glo","syllabic": "begin"},
+            { "text": "ry","syllabic": "end"},
+            { "text": "turn","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "shame,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "How long will ye vain follies prize,",
+          "display": "How long will ye vain follies prize,",
+          "tokens": [
+            { "text": "How","syllabic": "single"},
+            { "text": "long","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "ye","syllabic": "single"},
+            { "text": "vain","syllabic": "single"},
+            { "text": "fol","syllabic": "begin"},
+            { "text": "lies","syllabic": "end"},
+            { "text": "prize,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "How long pursue deceit and lies?",
+          "display": "How long pursue deceit and lies?",
+          "tokens": [
+            { "text": "How","syllabic": "single"},
+            { "text": "long","syllabic": "single"},
+            { "text": "pur","syllabic": "begin"},
+            { "text": "sue","syllabic": "end"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "ceit","syllabic": "end"},
+            { "text": "and","syllabic": "single"},
+            { "text": "lies?","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "But know, the Lord has set apart",
+          "display": "But know, the Lord has set apart",
+          "tokens": [
+            { "text": "But","syllabic": "single"},
+            { "text": "know,","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "has","syllabic": "single"},
+            { "text": "set","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "part","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "The man of godly life and heart",
+          "display": "The man of godly life and heart",
+          "tokens": [
+            { "text": "The","syllabic": "single"},
+            { "text": "man","syllabic": "single"},
+            { "text": "of","syllabic": "single"},
+            { "text": "god","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "life","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "heart","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "To be His favored one for aye;",
+          "display": "To be His favored one for aye;",
+          "tokens": [
+            { "text": "To","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "fa","syllabic": "begin"},
+            { "text": "vored","syllabic": "end"},
+            { "text": "one","syllabic": "single"},
+            { "text": "for","syllabic": "single"},
+            { "text": "aye;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Jehovah hears me when I pray.",
+          "display": "Jehovah hears me when I pray.",
+          "tokens": [
+            { "text": "Je","syllabic": "begin"},
+            { "text": "ho","syllabic": "middle"},
+            { "text": "vah","syllabic": "end"},
+            { "text": "hears","syllabic": "single"},
+            { "text": "me","syllabic": "single"},
+            { "text": "when","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "pray.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "In reverence wait, from sin depart,",
+          "display": "In reverence wait, from sin depart,",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "rev","syllabic": "begin"},
+            { "text": "erence","syllabic": "end"},
+            { "text": "wait,","syllabic": "single"},
+            { "text": "from","syllabic": "single"},
+            { "text": "sin","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "part,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "In meditation calm your heart;",
+          "display": "In meditation calm your heart;",
+          "tokens": [
+            { "text": "In","syllabic": "single"},
+            { "text": "med","syllabic": "begin"},
+            { "text": "i","syllabic": "middle"},
+            { "text": "ta","syllabic": "middle"},
+            { "text": "tion","syllabic": "end"},
+            { "text": "calm","syllabic": "single"},
+            { "text": "your","syllabic": "single"},
+            { "text": "heart;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Hold fast the right, be true and just,",
+          "display": "Hold fast the right, be true and just,",
+          "tokens": [
+            { "text": "Hold","syllabic": "single"},
+            { "text": "fast","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "right,","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "true","syllabic": "single"},
+            { "text": "and","syllabic": "single"},
+            { "text": "just,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And in Jehovah put your trust.",
+          "display": "And in Jehovah put your trust.",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "ho","syllabic": "middle"},
+            { "text": "vah","syllabic": "end"},
+            { "text": "put","syllabic": "single"},
+            { "text": "your","syllabic": "single"},
+            { "text": "trust.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "O who will show us any good,",
+          "display": "O who will show us any good,",
+          "tokens": [
+            { "text": "O","syllabic": "single"},
+            { "text": "who","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "show","syllabic": "single"},
+            { "text": "us","syllabic": "single"},
+            { "text": "an","syllabic": "begin"},
+            { "text": "y","syllabic": "end"},
+            { "text": "good,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Exclaims the faithless multitude;",
+          "display": "Exclaims the faithless multitude;",
+          "tokens": [
+            { "text": "Ex","syllabic": "begin"},
+            { "text": "claims","syllabic": "end"},
+            { "text": "the","syllabic": "single"},
+            { "text": "faith","syllabic": "begin"},
+            { "text": "less","syllabic": "end"},
+            { "text": "mul","syllabic": "begin"},
+            { "text": "ti","syllabic": "middle"},
+            { "text": "tude;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "But lift on us, O Lord, we pray,",
+          "display": "But lift on us, O Lord, we pray,",
+          "tokens": [
+            { "text": "But","syllabic": "single"},
+            { "text": "lift","syllabic": "single"},
+            { "text": "on","syllabic": "single"},
+            { "text": "us,","syllabic": "single"},
+            { "text": "O","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "we","syllabic": "single"},
+            { "text": "pray,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "The brightness of Thy face this day.",
+          "display": "The brightness of Thy face this day.",
+          "tokens": [
+            { "text": "The","syllabic": "single"},
+            { "text": "bright","syllabic": "begin"},
+            { "text": "ness","syllabic": "end"},
+            { "text": "of","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "face","syllabic": "single"},
+            { "text": "this","syllabic": "single"},
+            { "text": "day.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "raw": "More joy from Thee has filled my heart",
+          "display": "More joy from Thee has filled my heart",
+          "tokens": [
+            { "text": "More","syllabic": "single"},
+            { "text": "joy","syllabic": "single"},
+            { "text": "from","syllabic": "single"},
+            { "text": "Thee","syllabic": "single"},
+            { "text": "has","syllabic": "single"},
+            { "text": "filled","syllabic": "single"},
+            { "text": "my","syllabic": "single"},
+            { "text": "heart","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Than great abundance could impart;",
+          "display": "Than great abundance could impart;",
+          "tokens": [
+            { "text": "Than","syllabic": "single"},
+            { "text": "great","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "bun","syllabic": "middle"},
+            { "text": "dance","syllabic": "end"},
+            { "text": "could","syllabic": "single"},
+            { "text": "im","syllabic": "begin"},
+            { "text": "part;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "I lay me down to peaceful sleep,",
+          "display": "I lay me down to peaceful sleep,",
+          "tokens": [
+            { "text": "I","syllabic": "single"},
+            { "text": "lay","syllabic": "single"},
+            { "text": "me","syllabic": "single"},
+            { "text": "down","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "peace","syllabic": "begin"},
+            { "text": "ful","syllabic": "end"},
+            { "text": "sleep,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "For Thou, O Lord, dost safely keep.",
+          "display": "For Thou, O Lord, dost safely keep.",
+          "tokens": [
+            { "text": "For","syllabic": "single"},
+            { "text": "Thou,","syllabic": "single"},
+            { "text": "O","syllabic": "single"},
+            { "text": "Lord,","syllabic": "single"},
+            { "text": "dost","syllabic": "single"},
+            { "text": "safe","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "keep.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ]
+}

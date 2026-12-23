@@ -1,0 +1,353 @@
+{
+  "book": "liederen",
+  "number": 16,
+  "title": "Neem mijn leven, laat het, Heer'",
+  "melodyFile": "content/melodies/Lied016.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Neem mijn leven, laat het, Heer!",
+          "display": "Neem mijn leven, laat het, Heer!",
+          "tokens": [
+            { "text": "Neem","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven,","syllabic": "end"},
+            { "text": "laat","syllabic": "single"},
+            { "text": "het,","syllabic": "single"},
+            { "text": "Heer!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Toegewijd zijn aan Uw eer;",
+          "display": "Toegewijd zijn aan Uw eer;",
+          "tokens": [
+            { "text": "Toe","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "wijd","syllabic": "end"},
+            { "text": "zijn","syllabic": "single"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "eer;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Neem mijn handen dat ze 't merk,",
+          "display": "Neem mijn handen dat ze 't merk,",
+          "tokens": [
+            { "text": "Neem","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "han","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "dat","syllabic": "single"},
+            { "text": "ze 't","syllabic": "single"},
+            { "text": "merk,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Dragen van Uw liefdewerk.",
+          "display": "Dragen van Uw liefdewerk.",
+          "tokens": [
+            { "text": "Dra","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "van","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "lief","syllabic": "begin"},
+            { "text": "de","syllabic": "middle"},
+            { "text": "werk.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Elken dag, ja ied'ren stond",
+          "display": "Elken dag, ja ied'ren stond",
+          "tokens": [
+            { "text": "El","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "dag,","syllabic": "single"},
+            { "text": "ja","syllabic": "single"},
+            { "text": "ied'","syllabic": "begin"},
+            { "text": "ren","syllabic": "end"},
+            { "text": "stond","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Zij Uw lof in mijnen mond,",
+          "display": "Zij Uw lof in mijnen mond,",
+          "tokens": [
+            { "text": "Zij","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "lof","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij","syllabic": "begin"},
+            { "text": "nen","syllabic": "end"},
+            { "text": "mond,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Elke schrede van mijn voet,",
+          "display": "Elke schrede van mijn voet,",
+          "tokens": [
+            { "text": "El","syllabic": "begin"},
+            { "text": "ke","syllabic": "end"},
+            { "text": "schre","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "van","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "voet,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Zij geheiligd door Uw bloed.",
+          "display": "Zij geheiligd door Uw bloed.",
+          "tokens": [
+            { "text": "Zij","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "hei","syllabic": "middle"},
+            { "text": "ligd","syllabic": "end"},
+            { "text": "door","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "bloed.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Zij mijn zang steeds U gewijd,",
+          "display": "Zij mijn zang steeds U gewijd,",
+          "tokens": [
+            { "text": "Zij","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "zang","syllabic": "single"},
+            { "text": "steeds","syllabic": "single"},
+            { "text": "U","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "wijd,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "U, den Heer, ten allen tijd!",
+          "display": "U, den Heer, ten allen tijd!",
+          "tokens": [
+            { "text": "U,","syllabic": "single"},
+            { "text": "den","syllabic": "single"},
+            { "text": "Heer,","syllabic": "single"},
+            { "text": "ten","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "len","syllabic": "end"},
+            { "text": "tijd!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Laat mijn lippen zijn vervuld",
+          "display": "Laat mijn lippen zijn vervuld",
+          "tokens": [
+            { "text": "Laat","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "lip","syllabic": "begin"},
+            { "text": "pen","syllabic": "end"},
+            { "text": "zijn","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "vuld","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Van den Losser mijner schuld.",
+          "display": "Van den Losser mijner schuld.",
+          "tokens": [
+            { "text": "Van","syllabic": "single"},
+            { "text": "den","syllabic": "single"},
+            { "text": "Los","syllabic": "begin"},
+            { "text": "ser","syllabic": "end"},
+            { "text": "mij","syllabic": "begin"},
+            { "text": "ner","syllabic": "end"},
+            { "text": "schuld.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Neem mijn zilver en mijn goud",
+          "display": "Neem mijn zilver en mijn goud",
+          "tokens": [
+            { "text": "Neem","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "zil","syllabic": "begin"},
+            { "text": "ver","syllabic": "end"},
+            { "text": "en","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "goud","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Dat ik daarvan niets weerhoud',",
+          "display": "Dat ik daarvan niets weerhoud',",
+          "tokens": [
+            { "text": "Dat","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "daar","syllabic": "begin"},
+            { "text": "van","syllabic": "end"},
+            { "text": "niets","syllabic": "single"},
+            { "text": "weer","syllabic": "begin"},
+            { "text": "houd',","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Dat mijn kennis t' allen tijd,",
+          "display": "Dat mijn kennis t' allen tijd,",
+          "tokens": [
+            { "text": "Dat","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "ken","syllabic": "begin"},
+            { "text": "nis","syllabic": "end"},
+            { "text": "t' al","syllabic": "begin"},
+            { "text": "len","syllabic": "end"},
+            { "text": "tijd,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Worde aan Uwen dienst gewijd.",
+          "display": "Worde aan Uwen dienst gewijd.",
+          "tokens": [
+            { "text": "Wor","syllabic": "begin"},
+            { "text": "de aan","syllabic": "end"},
+            { "text": "U","syllabic": "begin"},
+            { "text": "wen","syllabic": "end"},
+            { "text": "dienst","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "wijd.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Zij mijn wil in mij gedood,",
+          "display": "Zij mijn wil in mij gedood,",
+          "tokens": [
+            { "text": "Zij","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "wil","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "dood,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "En Uw wil mijn daag'lijksch brood;",
+          "display": "En Uw wil mijn daag'lijksch brood;",
+          "tokens": [
+            { "text": "En","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "wil","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "daag'","syllabic": "begin"},
+            { "text": "lijksch","syllabic": "end"},
+            { "text": "brood;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Maak mijn hart tot Uwen troon",
+          "display": "Maak mijn hart tot Uwen troon",
+          "tokens": [
+            { "text": "Maak","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "hart","syllabic": "single"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "U","syllabic": "begin"},
+            { "text": "wen","syllabic": "end"},
+            { "text": "troon","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Vader, Heil'ge Geest, en Zoon.",
+          "display": "Vader, Heil'ge Geest, en Zoon.",
+          "tokens": [
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der,","syllabic": "end"},
+            { "text": "Heil'","syllabic": "begin"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "Geest,","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "Zoon.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "raw": "U behoort mijn liefdeschat,",
+          "display": "U behoort mijn liefdeschat,",
+          "tokens": [
+            { "text": "U","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "hoort","syllabic": "end"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "lief","syllabic": "begin"},
+            { "text": "de","syllabic": "middle"},
+            { "text": "schat,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Gij hebt mij eerst liefgehad;",
+          "display": "Gij hebt mij eerst liefgehad;",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "hebt","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "eerst","syllabic": "single"},
+            { "text": "lief","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "had;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Ziel en geest en lichaam, Heer,",
+          "display": "Ziel en geest en lichaam, Heer,",
+          "tokens": [
+            { "text": "Ziel","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "geest","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "li","syllabic": "begin"},
+            { "text": "chaam,","syllabic": "end"},
+            { "text": "Heer,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Leg ik op Uw altaar neer.",
+          "display": "Leg ik op Uw altaar neer.",
+          "tokens": [
+            { "text": "Leg","syllabic": "single"},
+            { "text": "ik","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "taar","syllabic": "end"},
+            { "text": "neer.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: F.R. Havergal (1836-1879), vertaling M.S. Bromet (1839-1905), 'Op het Altaar Gods'. Melodie: J.H. Knecht (1752-1817). Joh. de Heer 463."
+}

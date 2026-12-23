@@ -1,0 +1,49 @@
+{
+  "book": "psalters",
+  "number": 30,
+  "title": "The Lord Our Inheritance",
+  "melodyFile": "content/psalters/melodies/Psalter030.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "To Thee, O Lord, I fly", "display": "To Thee, O Lord, I fly", "tokens": [{ "text": "To","syllabic": "single"}, { "text": "Thee,","syllabic": "single"}, { "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "fly","syllabic": "single"}] },
+        { "raw": "And on Thy help depend;", "display": "And on Thy help depend;", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "on","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "help","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "pend;","syllabic": "end"}] },
+        { "raw": "Thou art my Lord and King Most High;", "display": "Thou art my Lord and King Most High;", "tokens": [{ "text": "Thou","syllabic": "single"}, { "text": "art","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "King","syllabic": "single"}, { "text": "Most","syllabic": "single"}, { "text": "High;","syllabic": "single"}] },
+        { "raw": "Do Thou my soul defend.", "display": "Do Thou my soul defend.", "tokens": [{ "text": "Do","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "soul","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "fend.","syllabic": "end"}] },
+        { "raw": "A heritage for me", "display": "A heritage for me", "tokens": [{ "text": "A","syllabic": "single"}, { "text": "her","syllabic": "begin"}, { "text": "it","syllabic": "middle"}, { "text": "age","syllabic": "end"}, { "text": "for","syllabic": "single"}, { "text": "me","syllabic": "single"}] },
+        { "raw": "Jehovah will remain;", "display": "Jehovah will remain;", "tokens": [{ "text": "Je","syllabic": "begin"}, { "text": "ho","syllabic": "middle"}, { "text": "vah","syllabic": "end"}, { "text": "will","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "main;","syllabic": "end"}] },
+        { "raw": "My portion rich and full is He,", "display": "My portion rich and full is He,", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "por","syllabic": "begin"}, { "text": "tion","syllabic": "end"}, { "text": "rich","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "full","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "He,","syllabic": "single"}] },
+        { "raw": "My right He will maintain.", "display": "My right He will maintain.", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "right","syllabic": "single"}, { "text": "He","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "main","syllabic": "begin"}, { "text": "tain.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "The lot to me that fell", "display": "The lot to me that fell", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "lot","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "me","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "fell","syllabic": "single"}] },
+        { "raw": "Is beautiful and fair;", "display": "Is beautiful and fair;", "tokens": [{ "text": "Is","syllabic": "single"}, { "text": "beau","syllabic": "begin"}, { "text": "ti","syllabic": "middle"}, { "text": "ful","syllabic": "end"}, { "text": "and","syllabic": "single"}, { "text": "fair;","syllabic": "single"}] },
+        { "raw": "The heritage in which I dwell", "display": "The heritage in which I dwell", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "her","syllabic": "begin"}, { "text": "it","syllabic": "middle"}, { "text": "age","syllabic": "end"}, { "text": "in","syllabic": "single"}, { "text": "which","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "dwell","syllabic": "single"}] },
+        { "raw": "Is good beyond compare.", "display": "Is good beyond compare.", "tokens": [{ "text": "Is","syllabic": "single"}, { "text": "good","syllabic": "single"}, { "text": "be","syllabic": "begin"}, { "text": "yond","syllabic": "end"}, { "text": "com","syllabic": "begin"}, { "text": "pare.","syllabic": "end"}] },
+        { "raw": "I praise the Lord above", "display": "I praise the Lord above", "tokens": [{ "text": "I","syllabic": "single"}, { "text": "praise","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "bove","syllabic": "end"}] },
+        { "raw": "Whose counsel guides aright;", "display": "Whose counsel guides aright;", "tokens": [{ "text": "Whose","syllabic": "single"}, { "text": "coun","syllabic": "begin"}, { "text": "sel","syllabic": "end"}, { "text": "guides","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "right;","syllabic": "end"}] },
+        { "raw": "My heart instructs me in His love", "display": "My heart instructs me in His love", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "heart","syllabic": "single"}, { "text": "in","syllabic": "begin"}, { "text": "structs","syllabic": "end"}, { "text": "me","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "love","syllabic": "single"}] },
+        { "raw": "In seasons of the night.", "display": "In seasons of the night.", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "sea","syllabic": "begin"}, { "text": "sons","syllabic": "end"}, { "text": "of","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "night.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "I keep before me still", "display": "I keep before me still", "tokens": [{ "text": "I","syllabic": "single"}, { "text": "keep","syllabic": "single"}, { "text": "be","syllabic": "begin"}, { "text": "fore","syllabic": "end"}, { "text": "me","syllabic": "single"}, { "text": "still","syllabic": "single"}] },
+        { "raw": "The Lord Whom I have proved;", "display": "The Lord Whom I have proved;", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "Whom","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "have","syllabic": "single"}, { "text": "proved;","syllabic": "single"}] },
+        { "raw": "At my right hand He guards from ill,", "display": "At my right hand He guards from ill,", "tokens": [{ "text": "At","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "right","syllabic": "single"}, { "text": "hand","syllabic": "single"}, { "text": "He","syllabic": "single"}, { "text": "guards","syllabic": "single"}, { "text": "from","syllabic": "single"}, { "text": "ill,","syllabic": "single"}] },
+        { "raw": "And I shall not be moved.", "display": "And I shall not be moved.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "not","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "moved.","syllabic": "single"}] },
+        { "raw": "Life's pathway Thou wilt show,", "display": "Life's pathway Thou wilt show,", "tokens": [{ "text": "Life's","syllabic": "single"}, { "text": "path","syllabic": "begin"}, { "text": "way","syllabic": "end"}, { "text": "Thou","syllabic": "single"}, { "text": "wilt","syllabic": "single"}, { "text": "show,","syllabic": "single"}] },
+        { "raw": "To Thy right hand wilt guide,", "display": "To Thy right hand wilt guide,", "tokens": [{ "text": "To","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "right","syllabic": "single"}, { "text": "hand","syllabic": "single"}, { "text": "wilt","syllabic": "single"}, { "text": "guide,","syllabic": "single"}] },
+        { "raw": "Where streams of pleasure ever flow,", "display": "Where streams of pleasure ever flow,", "tokens": [{ "text": "Where","syllabic": "single"}, { "text": "streams","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "pleas","syllabic": "begin"}, { "text": "ure","syllabic": "end"}, { "text": "ev","syllabic": "begin"}, { "text": "er","syllabic": "end"}, { "text": "flow,","syllabic": "single"}] },
+        { "raw": "And boundless joys abide.", "display": "And boundless joys abide.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "bound","syllabic": "begin"}, { "text": "less","syllabic": "end"}, { "text": "joys","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "bide.","syllabic": "end"}] }
+      ]
+    }
+  ]
+}

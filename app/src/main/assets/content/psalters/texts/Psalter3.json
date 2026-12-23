@@ -1,0 +1,550 @@
+{
+  "book": "psalters",
+  "number": 3,
+  "title": "The Kingship of Jesus Christ",
+  "melodyFile": "content/psalters/melodies/Psalter003.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Wherefore do the nations rage,",
+          "display": "Wherefore do the nations rage,",
+          "tokens": [
+            { "text": "Where","syllabic": "begin"},
+            { "text": "fore","syllabic": "end"},
+            { "text": "do","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "tions","syllabic": "end"},
+            { "text": "rage,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And the people vainly dream",
+          "display": "And the people vainly dream",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "peo","syllabic": "begin"},
+            { "text": "ple","syllabic": "end"},
+            { "text": "vain","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "dream","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "That in triumph they can wage",
+          "display": "That in triumph they can wage",
+          "tokens": [
+            { "text": "That","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "tri","syllabic": "begin"},
+            { "text": "umph","syllabic": "end"},
+            { "text": "they","syllabic": "single"},
+            { "text": "can","syllabic": "single"},
+            { "text": "wage","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "War against the King supreme?",
+          "display": "War against the King supreme?",
+          "tokens": [
+            { "text": "War","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "gainst","syllabic": "end"},
+            { "text": "the","syllabic": "single"},
+            { "text": "King","syllabic": "single"},
+            { "text": "su","syllabic": "begin"},
+            { "text": "preme?","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Christ His Son a scoff they make,",
+          "display": "Christ His Son a scoff they make,",
+          "tokens": [
+            { "text": "Christ","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "Son","syllabic": "single"},
+            { "text": "a","syllabic": "single"},
+            { "text": "scoff","syllabic": "single"},
+            { "text": "they","syllabic": "single"},
+            { "text": "make,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And the rulers plotting say:",
+          "display": "And the rulers plotting say:",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "rul","syllabic": "begin"},
+            { "text": "ers","syllabic": "end"},
+            { "text": "plot","syllabic": "begin"},
+            { "text": "ting","syllabic": "end"},
+            { "text": "say:","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Their dominion let us break,",
+          "display": "Their dominion let us break,",
+          "tokens": [
+            { "text": "Their","syllabic": "single"},
+            { "text": "do","syllabic": "begin"},
+            { "text": "min","syllabic": "middle"},
+            { "text": "ion","syllabic": "end"},
+            { "text": "let","syllabic": "single"},
+            { "text": "us","syllabic": "single"},
+            { "text": "break,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Let us cast their yoke away,",
+          "display": "Let us cast their yoke away,",
+          "tokens": [
+            { "text": "Let","syllabic": "single"},
+            { "text": "us","syllabic": "single"},
+            { "text": "cast","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "yoke","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "way,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Their dominion let us break,",
+          "display": "Their dominion let us break,",
+          "tokens": [
+            { "text": "Their","syllabic": "single"},
+            { "text": "do","syllabic": "begin"},
+            { "text": "min","syllabic": "middle"},
+            { "text": "ion","syllabic": "end"},
+            { "text": "let","syllabic": "single"},
+            { "text": "us","syllabic": "single"},
+            { "text": "break,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Let us cast their yoke away.",
+          "display": "Let us cast their yoke away.",
+          "tokens": [
+            { "text": "Let","syllabic": "single"},
+            { "text": "us","syllabic": "single"},
+            { "text": "cast","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "yoke","syllabic": "single"},
+            { "text": "a","syllabic": "begin"},
+            { "text": "way.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "But the Lord will scorn them all,",
+          "display": "But the Lord will scorn them all,",
+          "tokens": [
+            { "text": "But","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "scorn","syllabic": "single"},
+            { "text": "them","syllabic": "single"},
+            { "text": "all,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Calm He sits enthroned on high;",
+          "display": "Calm He sits enthroned on high;",
+          "tokens": [
+            { "text": "Calm","syllabic": "single"},
+            { "text": "He","syllabic": "single"},
+            { "text": "sits","syllabic": "single"},
+            { "text": "en","syllabic": "begin"},
+            { "text": "throned","syllabic": "end"},
+            { "text": "on","syllabic": "single"},
+            { "text": "high;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Soon His wrath will on them fall,",
+          "display": "Soon His wrath will on them fall,",
+          "tokens": [
+            { "text": "Soon","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "wrath","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "on","syllabic": "single"},
+            { "text": "them","syllabic": "single"},
+            { "text": "fall,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Sore displeased He will reply:",
+          "display": "Sore displeased He will reply:",
+          "tokens": [
+            { "text": "Sore","syllabic": "single"},
+            { "text": "dis","syllabic": "begin"},
+            { "text": "pleased","syllabic": "end"},
+            { "text": "He","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "ply:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Yet according to My will",
+          "display": "Yet according to My will",
+          "tokens": [
+            { "text": "Yet","syllabic": "single"},
+            { "text": "ac","syllabic": "begin"},
+            { "text": "cord","syllabic": "middle"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "to","syllabic": "single"},
+            { "text": "My","syllabic": "single"},
+            { "text": "will","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "I have set My King to reign,",
+          "display": "I have set My King to reign,",
+          "tokens": [
+            { "text": "I","syllabic": "single"},
+            { "text": "have","syllabic": "single"},
+            { "text": "set","syllabic": "single"},
+            { "text": "My","syllabic": "single"},
+            { "text": "King","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "reign,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "And on Zion's holy hill",
+          "display": "And on Zion's holy hill",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "on","syllabic": "single"},
+            { "text": "Zi","syllabic": "begin"},
+            { "text": "on's","syllabic": "end"},
+            { "text": "ho","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "hill","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "My Anointed I maintain,",
+          "display": "My Anointed I maintain,",
+          "tokens": [
+            { "text": "My","syllabic": "single"},
+            { "text": "A","syllabic": "begin"},
+            { "text": "noint","syllabic": "middle"},
+            { "text": "ed","syllabic": "end"},
+            { "text": "I","syllabic": "single"},
+            { "text": "main","syllabic": "begin"},
+            { "text": "tain,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "And on Zion's holy hill",
+          "display": "And on Zion's holy hill",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "on","syllabic": "single"},
+            { "text": "Zi","syllabic": "begin"},
+            { "text": "on's","syllabic": "end"},
+            { "text": "ho","syllabic": "begin"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "hill","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "My Anointed I maintain.",
+          "display": "My Anointed I maintain.",
+          "tokens": [
+            { "text": "My","syllabic": "single"},
+            { "text": "A","syllabic": "begin"},
+            { "text": "noint","syllabic": "middle"},
+            { "text": "ed","syllabic": "end"},
+            { "text": "I","syllabic": "single"},
+            { "text": "main","syllabic": "begin"},
+            { "text": "tain.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "This His word shall be made known,",
+          "display": "This His word shall be made known,",
+          "tokens": [
+            { "text": "This","syllabic": "single"},
+            { "text": "His","syllabic": "single"},
+            { "text": "word","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "made","syllabic": "single"},
+            { "text": "known,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "This Jehovah's firm decree:",
+          "display": "This Jehovah's firm decree:",
+          "tokens": [
+            { "text": "This","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "ho","syllabic": "middle"},
+            { "text": "vah's","syllabic": "end"},
+            { "text": "firm","syllabic": "single"},
+            { "text": "de","syllabic": "begin"},
+            { "text": "cree:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Thou art My beloved Son,",
+          "display": "Thou art My beloved Son,",
+          "tokens": [
+            { "text": "Thou","syllabic": "single"},
+            { "text": "art","syllabic": "single"},
+            { "text": "My","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "lov","syllabic": "middle"},
+            { "text": "ed","syllabic": "end"},
+            { "text": "Son,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Yea, I have begotten Thee.",
+          "display": "Yea, I have begotten Thee.",
+          "tokens": [
+            { "text": "Yea,","syllabic": "single"},
+            { "text": "I","syllabic": "single"},
+            { "text": "have","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "got","syllabic": "middle"},
+            { "text": "ten","syllabic": "end"},
+            { "text": "Thee.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "All the earth at Thy request",
+          "display": "All the earth at Thy request",
+          "tokens": [
+            { "text": "All","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "earth","syllabic": "single"},
+            { "text": "at","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "quest","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "I will give Thee for Thy own;",
+          "display": "I will give Thee for Thy own;",
+          "tokens": [
+            { "text": "I","syllabic": "single"},
+            { "text": "will","syllabic": "single"},
+            { "text": "give","syllabic": "single"},
+            { "text": "Thee","syllabic": "single"},
+            { "text": "for","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "own;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Then Thy might shall be confessed",
+          "display": "Then Thy might shall be confessed",
+          "tokens": [
+            { "text": "Then","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "might","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "con","syllabic": "begin"},
+            { "text": "fessed","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "And Thy foes be overthrown,",
+          "display": "And Thy foes be overthrown,",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "foes","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "thrown,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Then Thy might shall be confessed",
+          "display": "Then Thy might shall be confessed",
+          "tokens": [
+            { "text": "Then","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "might","syllabic": "single"},
+            { "text": "shall","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "con","syllabic": "begin"},
+            { "text": "fessed","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "And Thy foes be overthrown.",
+          "display": "And Thy foes be overthrown.",
+          "tokens": [
+            { "text": "And","syllabic": "single"},
+            { "text": "Thy","syllabic": "single"},
+            { "text": "foes","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "thrown.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Therefore, kings, be wise, give ear;",
+          "display": "Therefore, kings, be wise, give ear;",
+          "tokens": [
+            { "text": "There","syllabic": "begin"},
+            { "text": "fore,","syllabic": "end"},
+            { "text": "kings,","syllabic": "single"},
+            { "text": "be","syllabic": "single"},
+            { "text": "wise,","syllabic": "single"},
+            { "text": "give","syllabic": "single"},
+            { "text": "ear;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Hearken, judges of the earth;",
+          "display": "Hearken, judges of the earth;",
+          "tokens": [
+            { "text": "Heark","syllabic": "begin"},
+            { "text": "en,","syllabic": "end"},
+            { "text": "judg","syllabic": "begin"},
+            { "text": "es","syllabic": "end"},
+            { "text": "of","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "earth;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Learn to serve the Lord with fear,",
+          "display": "Learn to serve the Lord with fear,",
+          "tokens": [
+            { "text": "Learn","syllabic": "single"},
+            { "text": "to","syllabic": "single"},
+            { "text": "serve","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Lord","syllabic": "single"},
+            { "text": "with","syllabic": "single"},
+            { "text": "fear,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Mingle trembling with your mirth.",
+          "display": "Mingle trembling with your mirth.",
+          "tokens": [
+            { "text": "Min","syllabic": "begin"},
+            { "text": "gle","syllabic": "end"},
+            { "text": "trem","syllabic": "begin"},
+            { "text": "bling","syllabic": "end"},
+            { "text": "with","syllabic": "single"},
+            { "text": "your","syllabic": "single"},
+            { "text": "mirth.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Kiss the Son, lest o'er your way",
+          "display": "Kiss the Son, lest o'er your way",
+          "tokens": [
+            { "text": "Kiss","syllabic": "single"},
+            { "text": "the","syllabic": "single"},
+            { "text": "Son,","syllabic": "single"},
+            { "text": "lest","syllabic": "single"},
+            { "text": "o'er","syllabic": "single"},
+            { "text": "your","syllabic": "single"},
+            { "text": "way","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "His consuming wrath should break;",
+          "display": "His consuming wrath should break;",
+          "tokens": [
+            { "text": "His","syllabic": "single"},
+            { "text": "con","syllabic": "begin"},
+            { "text": "sum","syllabic": "middle"},
+            { "text": "ing","syllabic": "end"},
+            { "text": "wrath","syllabic": "single"},
+            { "text": "should","syllabic": "single"},
+            { "text": "break;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "But supremely blest are they",
+          "display": "But supremely blest are they",
+          "tokens": [
+            { "text": "But","syllabic": "single"},
+            { "text": "su","syllabic": "begin"},
+            { "text": "preme","syllabic": "middle"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "blest","syllabic": "single"},
+            { "text": "are","syllabic": "single"},
+            { "text": "they","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Who in Christ their refuge take,",
+          "display": "Who in Christ their refuge take,",
+          "tokens": [
+            { "text": "Who","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Christ","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "ref","syllabic": "begin"},
+            { "text": "uge","syllabic": "end"},
+            { "text": "take,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "But supremely blest are they",
+          "display": "But supremely blest are they",
+          "tokens": [
+            { "text": "But","syllabic": "single"},
+            { "text": "su","syllabic": "begin"},
+            { "text": "preme","syllabic": "middle"},
+            { "text": "ly","syllabic": "end"},
+            { "text": "blest","syllabic": "single"},
+            { "text": "are","syllabic": "single"},
+            { "text": "they","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Who in Christ their refuge take.",
+          "display": "Who in Christ their refuge take.",
+          "tokens": [
+            { "text": "Who","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Christ","syllabic": "single"},
+            { "text": "their","syllabic": "single"},
+            { "text": "ref","syllabic": "begin"},
+            { "text": "uge","syllabic": "end"},
+            { "text": "take.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ]
+}

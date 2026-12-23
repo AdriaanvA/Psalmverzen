@@ -1,0 +1,515 @@
+{
+  "book": "liederen",
+  "number": 6,
+  "title": "Heer', ik hoor van rijken zegen",
+  "melodyFile": "content/melodies/Lied006.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Heer' Ik hoor van rijken zegen,",
+          "display": "Heer' Ik hoor van rijken zegen,",
+          "tokens": [
+            { "text": "Heer'","syllabic": "single"},
+            { "text": "Ik","syllabic": "single"},
+            { "text": "hoor","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "rij","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "ze","syllabic": "begin"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Die Gij uitstort keer op keer;",
+          "display": "Die Gij uitstort keer op keer;",
+          "tokens": [
+            { "text": "Die","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "uit","syllabic": "begin"},
+            { "text": "stort","syllabic": "end"},
+            { "text": "keer","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "keer;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Laat ook van die milden regen,",
+          "display": "Laat ook van die milden regen,",
+          "tokens": [
+            { "text": "Laat","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "mil","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "re","syllabic": "begin"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Dropp'len vallen op mij neêr;",
+          "display": "Dropp'len vallen op mij neêr;",
+          "tokens": [
+            { "text": "Dropp'","syllabic": "begin"},
+            { "text": "len","syllabic": "end"},
+            { "text": "val","syllabic": "begin"},
+            { "text": "len","syllabic": "end"},
+            { "text": "op","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "neêr;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ook op mij, ook op mij,",
+          "display": "Ook op mij, ook op mij,",
+          "tokens": [
+            { "text": "Ook","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Dropp'len vallen ook op mij!",
+          "display": "Dropp'len vallen ook op mij!",
+          "tokens": [
+            { "text": "Dropp'","syllabic": "begin"},
+            { "text": "len","syllabic": "end"},
+            { "text": "val","syllabic": "begin"},
+            { "text": "len","syllabic": "end"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "op","syllabic": "single"},
+            { "text": "mij!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Ga mij niet voorbij, o Vader!",
+          "display": "Ga mij niet voorbij, o Vader!",
+          "tokens": [
+            { "text": "Ga","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "voor","syllabic": "begin"},
+            { "text": "bij,","syllabic": "end"},
+            { "text": "o","syllabic": "single"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Zie hoe mij mijn zonde smart.",
+          "display": "Zie hoe mij mijn zonde smart.",
+          "tokens": [
+            { "text": "Zie","syllabic": "single"},
+            { "text": "hoe","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "smart.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Trek mij met Uw koorden nader,",
+          "display": "Trek mij met Uw koorden nader,",
+          "tokens": [
+            { "text": "Trek","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "koor","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "der,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Stort Uw liefd' ook in mijn hart;",
+          "display": "Stort Uw liefd' ook in mijn hart;",
+          "tokens": [
+            { "text": "Stort","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "liefd'","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "hart;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ook in mij, ook in mij,",
+          "display": "Ook in mij, ook in mij,",
+          "tokens": [
+            { "text": "Ook","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Stort Uw liefde ook in mij!",
+          "display": "Stort Uw liefde ook in mij!",
+          "tokens": [
+            { "text": "Stort","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "lief","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Heil'ge Geest, wil niet voorbij gaan:",
+          "display": "Heil'ge Geest, wil niet voorbij gaan:",
+          "tokens": [
+            { "text": "Heil'","syllabic": "begin"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "Geest,","syllabic": "single"},
+            { "text": "wil","syllabic": "single"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "voor","syllabic": "begin"},
+            { "text": "bij","syllabic": "end"},
+            { "text": "gaan:","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Gij geeft blinden d'ogen weêr;",
+          "display": "Gij geeft blinden d'ogen weêr;",
+          "tokens": [
+            { "text": "Gij","syllabic": "single"},
+            { "text": "geeft","syllabic": "single"},
+            { "text": "blin","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "d'o","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "weêr;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Wil, o, wil nu bij mij stilstaan,",
+          "display": "Wil, o, wil nu bij mij stilstaan,",
+          "tokens": [
+            { "text": "Wil,","syllabic": "single"},
+            { "text": "o,","syllabic": "single"},
+            { "text": "wil","syllabic": "single"},
+            { "text": "nu","syllabic": "single"},
+            { "text": "bij","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "stil","syllabic": "begin"},
+            { "text": "staan,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Werk in mij met kracht, o Heer'",
+          "display": "Werk in mij met kracht, o Heer'",
+          "tokens": [
+            { "text": "Werk","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "met","syllabic": "single"},
+            { "text": "kracht,","syllabic": "single"},
+            { "text": "o","syllabic": "single"},
+            { "text": "Heer'","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ook in mij, ook in mij,",
+          "display": "Ook in mij, ook in mij,",
+          "tokens": [
+            { "text": "Ook","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Werk ook door Uw kracht in mij!",
+          "display": "Werk ook door Uw kracht in mij!",
+          "tokens": [
+            { "text": "Werk","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "kracht","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Wil me, o Heiland! niet voorbij gaan.",
+          "display": "Wil me, o Heiland! niet voorbij gaan.",
+          "tokens": [
+            { "text": "Wil","syllabic": "single"},
+            { "text": "me, o","syllabic": "single"},
+            { "text": "Hei","syllabic": "begin"},
+            { "text": "land!","syllabic": "end"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "voor","syllabic": "begin"},
+            { "text": "bij","syllabic": "end"},
+            { "text": "gaan.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Doe mij leven U nabij;",
+          "display": "Doe mij leven U nabij;",
+          "tokens": [
+            { "text": "Doe","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "U","syllabic": "single"},
+            { "text": "na","syllabic": "begin"},
+            { "text": "bij;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Zie mij zuchtend aan Uw zij staan;",
+          "display": "Zie mij zuchtend aan Uw zij staan;",
+          "tokens": [
+            { "text": "Zie","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "zuch","syllabic": "begin"},
+            { "text": "tend","syllabic": "end"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "Uw","syllabic": "single"},
+            { "text": "zij","syllabic": "single"},
+            { "text": "staan;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Roept Gij and'ren, roep ook mij.",
+          "display": "Roept Gij and'ren, roep ook mij.",
+          "tokens": [
+            { "text": "Roept","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "and'","syllabic": "begin"},
+            { "text": "ren,","syllabic": "end"},
+            { "text": "roep","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "mij.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ja, ook mij, ja ook mij;",
+          "display": "Ja, ook mij, ja ook mij;",
+          "tokens": [
+            { "text": "Ja,","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"},
+            { "text": "ja","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "mij;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Roept Gij and'ren, roep ook mij.",
+          "display": "Roept Gij and'ren, roep ook mij.",
+          "tokens": [
+            { "text": "Roept","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "and'","syllabic": "begin"},
+            { "text": "ren,","syllabic": "end"},
+            { "text": "roep","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "mij.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Liefde Gods, zo rein, zo krachtig,",
+          "display": "Liefde Gods, zo rein, zo krachtig,",
+          "tokens": [
+            { "text": "Lief","syllabic": "begin"},
+            { "text": "de","syllabic": "end"},
+            { "text": "Gods,","syllabic": "single"},
+            { "text": "zo","syllabic": "single"},
+            { "text": "rein,","syllabic": "single"},
+            { "text": "zo","syllabic": "single"},
+            { "text": "krach","syllabic": "begin"},
+            { "text": "tig,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Bloed van Jezus, rijk en vrij,",
+          "display": "Bloed van Jezus, rijk en vrij,",
+          "tokens": [
+            { "text": "Bloed","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus,","syllabic": "end"},
+            { "text": "rijk","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "vrij,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Gods genade, sterk en machtig,",
+          "display": "Gods genade, sterk en machtig,",
+          "tokens": [
+            { "text": "Gods","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "na","syllabic": "middle"},
+            { "text": "de,","syllabic": "end"},
+            { "text": "sterk","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "mach","syllabic": "begin"},
+            { "text": "tig,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "O, verheerlijk U in mij.",
+          "display": "O, verheerlijk U in mij.",
+          "tokens": [
+            { "text": "O,","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "heer","syllabic": "middle"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "U","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ook in mij, ook in mij!",
+          "display": "Ook in mij, ook in mij!",
+          "tokens": [
+            { "text": "Ook","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "O, verheerlijk U in mij!",
+          "display": "O, verheerlijk U in mij!",
+          "tokens": [
+            { "text": "O,","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "heer","syllabic": "middle"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "U","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "mij!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        {
+          "raw": "Ga mij niet voorbij, o Herder!",
+          "display": "Ga mij niet voorbij, o Herder!",
+          "tokens": [
+            { "text": "Ga","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "niet","syllabic": "single"},
+            { "text": "voor","syllabic": "begin"},
+            { "text": "bij,","syllabic": "end"},
+            { "text": "o","syllabic": "single"},
+            { "text": "Her","syllabic": "begin"},
+            { "text": "der!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Maak mij gans van zonden vrij;",
+          "display": "Maak mij gans van zonden vrij;",
+          "tokens": [
+            { "text": "Maak","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "gans","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "den","syllabic": "end"},
+            { "text": "vrij;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Vloeit de stroom van zegen verder;",
+          "display": "Vloeit de stroom van zegen verder;",
+          "tokens": [
+            { "text": "Vloeit","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "stroom","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "ze","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "der;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Zegen and'ren, maar ook mij,",
+          "display": "Zegen and'ren, maar ook mij,",
+          "tokens": [
+            { "text": "Ze","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "and'","syllabic": "begin"},
+            { "text": "ren,","syllabic": "end"},
+            { "text": "maar","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Ja, ook mij, ja ook mij;",
+          "display": "Ja, ook mij, ja ook mij;",
+          "tokens": [
+            { "text": "Ja,","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "mij,","syllabic": "single"},
+            { "text": "ja","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "mij;","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Zegen and'ren, maar ook mij!",
+          "display": "Zegen and'ren, maar ook mij!",
+          "tokens": [
+            { "text": "Ze","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"},
+            { "text": "and'","syllabic": "begin"},
+            { "text": "ren,","syllabic": "end"},
+            { "text": "maar","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "mij!","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: E. Codner (1824-1919), vertaling M.S. Bromet (1839-1905). Melodie: W.B. Bradbury (1816-1868). Tot Zijn Eer 41, Joh. de Heer 132."
+}

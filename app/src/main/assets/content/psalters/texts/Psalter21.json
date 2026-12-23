@@ -1,0 +1,54 @@
+{
+  "book": "psalters",
+  "number": 21,
+  "title": "Assurances for Evil Days",
+  "melodyFile": "content/psalters/melodies/Psalter021.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "O Lord, be Thou my helper true,", "display": "O Lord, be Thou my helper true,", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "help","syllabic": "begin"}, { "text": "er","syllabic": "end"}, { "text": "true,","syllabic": "single"}] },
+        { "raw": "For just and godly men are few;", "display": "For just and godly men are few;", "tokens": [{ "text": "For","syllabic": "single"}, { "text": "just","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "god","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "men","syllabic": "single"}, { "text": "are","syllabic": "single"}, { "text": "few;","syllabic": "single"}] },
+        { "raw": "The faithful who can find?", "display": "The faithful who can find?", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "faith","syllabic": "begin"}, { "text": "ful","syllabic": "end"}, { "text": "who","syllabic": "single"}, { "text": "can","syllabic": "single"}, { "text": "find?","syllabic": "single"}] },
+        { "raw": "From truth and wisdom men depart,", "display": "From truth and wisdom men depart,", "tokens": [{ "text": "From","syllabic": "single"}, { "text": "truth","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "wis","syllabic": "begin"}, { "text": "dom","syllabic": "end"}, { "text": "men","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "part,","syllabic": "end"}] },
+        { "raw": "With flattering lips and double heart", "display": "With flattering lips and double heart", "tokens": [{ "text": "With","syllabic": "single"}, { "text": "flat","syllabic": "begin"}, { "text": "tering","syllabic": "end"}, { "text": "lips","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "dou","syllabic": "begin"}, { "text": "ble","syllabic": "end"}, { "text": "heart","syllabic": "single"}] },
+        { "raw": "They speak their evil mind.", "display": "They speak their evil mind.", "tokens": [{ "text": "They","syllabic": "single"}, { "text": "speak","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "e","syllabic": "begin"}, { "text": "vil","syllabic": "end"}, { "text": "mind.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "The lips that speak, the truth to hide,", "display": "The lips that speak, the truth to hide,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "lips","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "speak,","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "truth","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "hide,","syllabic": "single"}] },
+        { "raw": "The tongues of arrogance and pride,", "display": "The tongues of arrogance and pride,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "tongues","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "ar","syllabic": "begin"}, { "text": "ro","syllabic": "middle"}, { "text": "gance","syllabic": "end"}, { "text": "and","syllabic": "single"}, { "text": "pride,","syllabic": "single"}] },
+        { "raw": "That boastful words employ,", "display": "That boastful words employ,", "tokens": [{ "text": "That","syllabic": "single"}, { "text": "boast","syllabic": "begin"}, { "text": "ful","syllabic": "end"}, { "text": "words","syllabic": "single"}, { "text": "em","syllabic": "begin"}, { "text": "ploy,","syllabic": "end"}] },
+        { "raw": "False-speaking tongues that boast their might,", "display": "False-speaking tongues that boast their might,", "tokens": [{ "text": "False","syllabic": "single"}, { "text": "speak","syllabic": "begin"}, { "text": "ing","syllabic": "end"}, { "text": "tongues","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "boast","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "might,","syllabic": "single"}] },
+        { "raw": "That own no law, that know no right,", "display": "That own no law, that know no right,", "tokens": [{ "text": "That","syllabic": "single"}, { "text": "own","syllabic": "single"}, { "text": "no","syllabic": "single"}, { "text": "law,","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "know","syllabic": "single"}, { "text": "no","syllabic": "single"}, { "text": "right,","syllabic": "single"}] },
+        { "raw": "Jehovah will destroy.", "display": "Jehovah will destroy.", "tokens": [{ "text": "Je","syllabic": "begin"}, { "text": "ho","syllabic": "middle"}, { "text": "vah","syllabic": "end"}, { "text": "will","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "stroy.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "Because the poor are sore oppressed,", "display": "Because the poor are sore oppressed,", "tokens": [{ "text": "Be","syllabic": "begin"}, { "text": "cause","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "poor","syllabic": "single"}, { "text": "are","syllabic": "single"}, { "text": "sore","syllabic": "single"}, { "text": "op","syllabic": "begin"}, { "text": "pressed,","syllabic": "end"}] },
+        { "raw": "Because the needy are distressed,", "display": "Because the needy are distressed,", "tokens": [{ "text": "Be","syllabic": "begin"}, { "text": "cause","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "need","syllabic": "begin"}, { "text": "y","syllabic": "end"}, { "text": "are","syllabic": "single"}, { "text": "dis","syllabic": "begin"}, { "text": "tressed,","syllabic": "end"}] },
+        { "raw": "And bitter are their cries,", "display": "And bitter are their cries,", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "bit","syllabic": "begin"}, { "text": "ter","syllabic": "end"}, { "text": "are","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "cries,","syllabic": "single"}] },
+        { "raw": "The Lord will be their helper strong;", "display": "The Lord will be their helper strong;", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "Lord","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "help","syllabic": "begin"}, { "text": "er","syllabic": "end"}, { "text": "strong;","syllabic": "single"}] },
+        { "raw": "To save them from contempt and wrong,", "display": "To save them from contempt and wrong,", "tokens": [{ "text": "To","syllabic": "single"}, { "text": "save","syllabic": "single"}, { "text": "them","syllabic": "single"}, { "text": "from","syllabic": "single"}, { "text": "con","syllabic": "begin"}, { "text": "tempt","syllabic": "end"}, { "text": "and","syllabic": "single"}, { "text": "wrong,","syllabic": "single"}] },
+        { "raw": "Jehovah will arise.", "display": "Jehovah will arise.", "tokens": [{ "text": "Je","syllabic": "begin"}, { "text": "ho","syllabic": "middle"}, { "text": "vah","syllabic": "end"}, { "text": "will","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "rise.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "Jehovah's promises are sure,", "display": "Jehovah's promises are sure,", "tokens": [{ "text": "Je","syllabic": "begin"}, { "text": "ho","syllabic": "middle"}, { "text": "vah's","syllabic": "end"}, { "text": "prom","syllabic": "begin"}, { "text": "is","syllabic": "middle"}, { "text": "es","syllabic": "end"}, { "text": "are","syllabic": "single"}, { "text": "sure,","syllabic": "single"}] },
+        { "raw": "His words are true, His words are pure", "display": "His words are true, His words are pure", "tokens": [{ "text": "His","syllabic": "single"}, { "text": "words","syllabic": "single"}, { "text": "are","syllabic": "single"}, { "text": "true,","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "words","syllabic": "single"}, { "text": "are","syllabic": "single"}, { "text": "pure","syllabic": "single"}] },
+        { "raw": "As silver from the flame.", "display": "As silver from the flame.", "tokens": [{ "text": "As","syllabic": "single"}, { "text": "sil","syllabic": "begin"}, { "text": "ver","syllabic": "end"}, { "text": "from","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "flame.","syllabic": "single"}] },
+        { "raw": "Though base men walk on every side,", "display": "Though base men walk on every side,", "tokens": [{ "text": "Though","syllabic": "single"}, { "text": "base","syllabic": "single"}, { "text": "men","syllabic": "single"}, { "text": "walk","syllabic": "single"}, { "text": "on","syllabic": "single"}, { "text": "ev","syllabic": "begin"}, { "text": "ery","syllabic": "end"}, { "text": "side,","syllabic": "single"}] },
+        { "raw": "His saints are safe, whate'er betide,", "display": "His saints are safe, whate'er betide,", "tokens": [{ "text": "His","syllabic": "single"}, { "text": "saints","syllabic": "single"}, { "text": "are","syllabic": "single"}, { "text": "safe,","syllabic": "single"}, { "text": "what","syllabic": "begin"}, { "text": "e'er","syllabic": "end"}, { "text": "be","syllabic": "begin"}, { "text": "tide,","syllabic": "end"}] },
+        { "raw": "Protected by His Name.", "display": "Protected by His Name.", "tokens": [{ "text": "Pro","syllabic": "begin"}, { "text": "tect","syllabic": "end"}, { "text": "ed","syllabic": "single"}, { "text": "by","syllabic": "single"}, { "text": "His","syllabic": "single"}, { "text": "Name.","syllabic": "single"}] }
+      ]
+    }
+  ]
+}

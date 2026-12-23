@@ -1,0 +1,441 @@
+{
+  "book": "liederen",
+  "number": 9,
+  "title": "Prijs, mijn ziel, de Hemelkoning",
+  "melodyFile": "content/melodies/Lied009.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Prijs, mijn ziel, de Hemelkoning,",
+          "display": "Prijs, mijn ziel, de Hemelkoning,",
+          "tokens": [
+            { "text": "Prijs,","syllabic": "single"},
+            { "text": "mijn","syllabic": "single"},
+            { "text": "ziel,","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "He","syllabic": "begin"},
+            { "text": "mel","syllabic": "middle"},
+            { "text": "ko","syllabic": "middle"},
+            { "text": "ning,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "breng uw schatting aan Zijn voet,",
+          "display": "breng uw schatting aan Zijn voet,",
+          "tokens": [
+            { "text": "breng","syllabic": "single"},
+            { "text": "uw","syllabic": "single"},
+            { "text": "schat","syllabic": "begin"},
+            { "text": "ting","syllabic": "end"},
+            { "text": "aan","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "voet,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "die mij door Zijn gunstbetoning",
+          "display": "die mij door Zijn gunstbetoning",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "mij","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "gunst","syllabic": "begin"},
+            { "text": "be","syllabic": "middle"},
+            { "text": "to","syllabic": "middle"},
+            { "text": "ning","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "heil, vergeving smaken doet!",
+          "display": "heil, vergeving smaken doet!",
+          "tokens": [
+            { "text": "heil,","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "ving","syllabic": "end"},
+            { "text": "sma","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "doet!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Halleluja, halleluja,",
+          "display": "Halleluja, halleluja,",
+          "tokens": [
+            { "text": "Hal","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "lu","syllabic": "middle"},
+            { "text": "ja,","syllabic": "end"},
+            { "text": "hal","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "lu","syllabic": "middle"},
+            { "text": "ja,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "prijs de Koning, 't eeuwig goed.",
+          "display": "prijs de Koning, 't eeuwig goed.",
+          "tokens": [
+            { "text": "prijs","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "Ko","syllabic": "begin"},
+            { "text": "ning,","syllabic": "end"},
+            { "text": "'t eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "goed.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Prijs Hem, die in bange tijden",
+          "display": "Prijs Hem, die in bange tijden",
+          "tokens": [
+            { "text": "Prijs","syllabic": "single"},
+            { "text": "Hem,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "ban","syllabic": "begin"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "tij","syllabic": "begin"},
+            { "text": "den","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "onzen vaad'ren uitkomst gaf!",
+          "display": "onzen vaad'ren uitkomst gaf!",
+          "tokens": [
+            { "text": "on","syllabic": "begin"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "vaad'","syllabic": "begin"},
+            { "text": "ren","syllabic": "end"},
+            { "text": "uit","syllabic": "begin"},
+            { "text": "komst","syllabic": "end"},
+            { "text": "gaf!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Prijs Hem, die ook ons wil leiden,",
+          "display": "Prijs Hem, die ook ons wil leiden,",
+          "tokens": [
+            { "text": "Prijs","syllabic": "single"},
+            { "text": "Hem,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ook","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "wil","syllabic": "single"},
+            { "text": "lei","syllabic": "begin"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "snel tot hulp en traag tot straf!",
+          "display": "snel tot hulp en traag tot straf!",
+          "tokens": [
+            { "text": "snel","syllabic": "single"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "hulp","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "traag","syllabic": "single"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "straf!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Halleluja, halleluja,",
+          "display": "Halleluja, halleluja,",
+          "tokens": [
+            { "text": "Hal","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "lu","syllabic": "middle"},
+            { "text": "ja,","syllabic": "end"},
+            { "text": "hal","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "lu","syllabic": "middle"},
+            { "text": "ja,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "d' eeuwen door tot steun en staf!",
+          "display": "d' eeuwen door tot steun en staf!",
+          "tokens": [
+            { "text": "d' eeu","syllabic": "begin"},
+            { "text": "wen","syllabic": "end"},
+            { "text": "door","syllabic": "single"},
+            { "text": "tot","syllabic": "single"},
+            { "text": "steun","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "staf!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Vaderlijk wil Hij ons schragen,",
+          "display": "Vaderlijk wil Hij ons schragen,",
+          "tokens": [
+            { "text": "Va","syllabic": "begin"},
+            { "text": "der","syllabic": "middle"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "wil","syllabic": "single"},
+            { "text": "Hij","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "schra","syllabic": "begin"},
+            { "text": "gen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "kennend onze zwakke kracht,",
+          "display": "kennend onze zwakke kracht,",
+          "tokens": [
+            { "text": "ken","syllabic": "begin"},
+            { "text": "nend","syllabic": "end"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ze","syllabic": "end"},
+            { "text": "zwak","syllabic": "begin"},
+            { "text": "ke","syllabic": "end"},
+            { "text": "kracht,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "in Zijn arm beschermend dragen",
+          "display": "in Zijn arm beschermend dragen",
+          "tokens": [
+            { "text": "in","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "arm","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "scher","syllabic": "middle"},
+            { "text": "mend","syllabic": "end"},
+            { "text": "dra","syllabic": "begin"},
+            { "text": "gen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "uit des vijands overmacht.",
+          "display": "uit des vijands overmacht.",
+          "tokens": [
+            { "text": "uit","syllabic": "single"},
+            { "text": "des","syllabic": "single"},
+            { "text": "vij","syllabic": "begin"},
+            { "text": "ands","syllabic": "end"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "macht.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Halleluja, halleluja,",
+          "display": "Halleluja, halleluja,",
+          "tokens": [
+            { "text": "Hal","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "lu","syllabic": "middle"},
+            { "text": "ja,","syllabic": "end"},
+            { "text": "hal","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "lu","syllabic": "middle"},
+            { "text": "ja,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Hem, die ons verlossing bracht!",
+          "display": "Hem, die ons verlossing bracht!",
+          "tokens": [
+            { "text": "Hem,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "los","syllabic": "middle"},
+            { "text": "sing","syllabic": "end"},
+            { "text": "bracht!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Bloemen zijn wij, die verkwijnen",
+          "display": "Bloemen zijn wij, die verkwijnen",
+          "tokens": [
+            { "text": "Bloe","syllabic": "begin"},
+            { "text": "men","syllabic": "end"},
+            { "text": "zijn","syllabic": "single"},
+            { "text": "wij,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "kwij","syllabic": "middle"},
+            { "text": "nen","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "en door 't stormgeweld vergaan.",
+          "display": "en door 't stormgeweld vergaan.",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "door 't","syllabic": "single"},
+            { "text": "storm","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "weld","syllabic": "end"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "gaan.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Zie, wij rijzen en verdwijnen,",
+          "display": "Zie, wij rijzen en verdwijnen,",
+          "tokens": [
+            { "text": "Zie,","syllabic": "single"},
+            { "text": "wij","syllabic": "single"},
+            { "text": "rij","syllabic": "begin"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "en","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "dwij","syllabic": "middle"},
+            { "text": "nen,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "waar Gij eeuwig blijft bestaan.",
+          "display": "waar Gij eeuwig blijft bestaan.",
+          "tokens": [
+            { "text": "waar","syllabic": "single"},
+            { "text": "Gij","syllabic": "single"},
+            { "text": "eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "blijft","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "staan.","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Halleluja, halleluja,",
+          "display": "Halleluja, halleluja,",
+          "tokens": [
+            { "text": "Hal","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "lu","syllabic": "middle"},
+            { "text": "ja,","syllabic": "end"},
+            { "text": "hal","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "lu","syllabic": "middle"},
+            { "text": "ja,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "loof Zijn onvolprezen Naam!",
+          "display": "loof Zijn onvolprezen Naam!",
+          "tokens": [
+            { "text": "loof","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "vol","syllabic": "middle"},
+            { "text": "pre","syllabic": "middle"},
+            { "text": "zen","syllabic": "end"},
+            { "text": "Naam!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Eng'len, helpt ons Hem t' aanbidden,",
+          "display": "Eng'len, helpt ons Hem t' aanbidden,",
+          "tokens": [
+            { "text": "Eng'","syllabic": "begin"},
+            { "text": "len,","syllabic": "end"},
+            { "text": "helpt","syllabic": "single"},
+            { "text": "ons","syllabic": "single"},
+            { "text": "Hem","syllabic": "single"},
+            { "text": "t' aan","syllabic": "begin"},
+            { "text": "bid","syllabic": "middle"},
+            { "text": "den,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "gij, die ziet Zijn aangezicht!",
+          "display": "gij, die ziet Zijn aangezicht!",
+          "tokens": [
+            { "text": "gij,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ziet","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "aan","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "zicht!","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Zonnen, sterren, buigt te midden",
+          "display": "Zonnen, sterren, buigt te midden",
+          "tokens": [
+            { "text": "Zon","syllabic": "begin"},
+            { "text": "nen,","syllabic": "end"},
+            { "text": "ster","syllabic": "begin"},
+            { "text": "ren,","syllabic": "end"},
+            { "text": "buigt","syllabic": "single"},
+            { "text": "te","syllabic": "single"},
+            { "text": "mid","syllabic": "begin"},
+            { "text": "den","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "van al 't schepsel in Zijn licht!",
+          "display": "van al 't schepsel in Zijn licht!",
+          "tokens": [
+            { "text": "van","syllabic": "single"},
+            { "text": "al 't","syllabic": "single"},
+            { "text": "schep","syllabic": "begin"},
+            { "text": "sel","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "licht!","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Halleluja, halleluja,",
+          "display": "Halleluja, halleluja,",
+          "tokens": [
+            { "text": "Hal","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "lu","syllabic": "middle"},
+            { "text": "ja,","syllabic": "end"},
+            { "text": "hal","syllabic": "begin"},
+            { "text": "le","syllabic": "middle"},
+            { "text": "lu","syllabic": "middle"},
+            { "text": "ja,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Hem, genadig in 't gericht!",
+          "display": "Hem, genadig in 't gericht!",
+          "tokens": [
+            { "text": "Hem,","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "na","syllabic": "middle"},
+            { "text": "dig","syllabic": "end"},
+            { "text": "in 't","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "richt!","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: H.F. Lyte (1793-1847), Nederlandse vertaling van onbekende hand. Melodie: John Goss (1800-1880). Tot Zijn Eer 81, Joh. de Heer 459."
+}

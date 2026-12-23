@@ -1,0 +1,46 @@
+{
+  "book": "psalters",
+  "number": 25,
+  "title": "The Godly Man",
+  "melodyFile": "content/psalters/melodies/Psalter025.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "Lord, who shall come to Thee,", "display": "Lord, who shall come to Thee,", "tokens": [{ "text": "Lord,","syllabic": "single"}, { "text": "who","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "come","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "Thee,","syllabic": "single"}] },
+        { "raw": "And stand before Thy face?", "display": "And stand before Thy face?", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "stand","syllabic": "single"}, { "text": "be","syllabic": "begin"}, { "text": "fore","syllabic": "end"}, { "text": "Thy","syllabic": "single"}, { "text": "face?","syllabic": "single"}] },
+        { "raw": "Who shall abide, a welcome guest,", "display": "Who shall abide, a welcome guest,", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "a","syllabic": "single"}, { "text": "bide,","syllabic": "single"}, { "text": "a","syllabic": "single"}, { "text": "wel","syllabic": "begin"}, { "text": "come","syllabic": "end"}, { "text": "guest,","syllabic": "single"}] },
+        { "raw": "Within Thy holy place?", "display": "Within Thy holy place?", "tokens": [{ "text": "With","syllabic": "begin"}, { "text": "in","syllabic": "end"}, { "text": "Thy","syllabic": "single"}, { "text": "ho","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "place?","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "The man of upright life,", "display": "The man of upright life,", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "man","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "up","syllabic": "begin"}, { "text": "right","syllabic": "end"}, { "text": "life,","syllabic": "single"}] },
+        { "raw": "Sincere in word and deed,", "display": "Sincere in word and deed,", "tokens": [{ "text": "Sin","syllabic": "begin"}, { "text": "cere","syllabic": "end"}, { "text": "in","syllabic": "single"}, { "text": "word","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "deed,","syllabic": "single"}] },
+        { "raw": "Who slanders neither friend nor foe,", "display": "Who slanders neither friend nor foe,", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "slan","syllabic": "begin"}, { "text": "ders","syllabic": "end"}, { "text": "nei","syllabic": "begin"}, { "text": "ther","syllabic": "end"}, { "text": "friend","syllabic": "single"}, { "text": "nor","syllabic": "single"}, { "text": "foe,","syllabic": "single"}] },
+        { "raw": "Nor idle tales will heed.", "display": "Nor idle tales will heed.", "tokens": [{ "text": "Nor","syllabic": "single"}, { "text": "i","syllabic": "begin"}, { "text": "dle","syllabic": "end"}, { "text": "tales","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "heed.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "Who honors godly men,", "display": "Who honors godly men,", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "hon","syllabic": "begin"}, { "text": "ors","syllabic": "end"}, { "text": "god","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "men,","syllabic": "single"}] },
+        { "raw": "But scorns the false and vile,", "display": "But scorns the false and vile,", "tokens": [{ "text": "But","syllabic": "single"}, { "text": "scorns","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "false","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "vile,","syllabic": "single"}] },
+        { "raw": "Who keeps his promised word to all,", "display": "Who keeps his promised word to all,", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "keeps","syllabic": "single"}, { "text": "his","syllabic": "single"}, { "text": "prom","syllabic": "begin"}, { "text": "ised","syllabic": "end"}, { "text": "word","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "all,","syllabic": "single"}] },
+        { "raw": "Though loss be his the while.", "display": "Though loss be his the while.", "tokens": [{ "text": "Though","syllabic": "single"}, { "text": "loss","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "his","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "while.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "Who loves not usury,", "display": "Who loves not usury,", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "loves","syllabic": "single"}, { "text": "not","syllabic": "single"}, { "text": "u","syllabic": "begin"}, { "text": "su","syllabic": "middle"}, { "text": "ry,","syllabic": "end"}] },
+        { "raw": "Nor takes a base reward;", "display": "Nor takes a base reward;", "tokens": [{ "text": "Nor","syllabic": "single"}, { "text": "takes","syllabic": "single"}, { "text": "a","syllabic": "single"}, { "text": "base","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "ward;","syllabic": "end"}] },
+        { "raw": "Unmoved forever he shall be,", "display": "Unmoved forever he shall be,", "tokens": [{ "text": "Un","syllabic": "begin"}, { "text": "moved","syllabic": "end"}, { "text": "for","syllabic": "begin"}, { "text": "ev","syllabic": "middle"}, { "text": "er","syllabic": "end"}, { "text": "he","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "be,","syllabic": "single"}] },
+        { "raw": "And stand before the Lord.", "display": "And stand before the Lord.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "stand","syllabic": "single"}, { "text": "be","syllabic": "begin"}, { "text": "fore","syllabic": "end"}, { "text": "the","syllabic": "single"}, { "text": "Lord.","syllabic": "single"}] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,286 @@
+{
+  "book": "liederen",
+  "number": 25,
+  "title": "Nu daagt het in het oosten",
+  "melodyFile": "content/melodies/Lied025.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Nu daagt het in het oosten,",
+          "display": "Nu daagt het in het oosten,",
+          "tokens": [
+            { "text": "Nu","syllabic": "single"},
+            { "text": "daagt","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "oos","syllabic": "begin"},
+            { "text": "ten,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "het licht schijnt overal:",
+          "display": "het licht schijnt overal:",
+          "tokens": [
+            { "text": "het","syllabic": "single"},
+            { "text": "licht","syllabic": "single"},
+            { "text": "schijnt","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "al:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Hij komt de volken troosten,",
+          "display": "Hij komt de volken troosten,",
+          "tokens": [
+            { "text": "Hij","syllabic": "single"},
+            { "text": "komt","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "vol","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "troos","syllabic": "begin"},
+            { "text": "ten,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "die eeuwig heersen zal.",
+          "display": "die eeuwig heersen zal.",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "heer","syllabic": "begin"},
+            { "text": "sen","syllabic": "end"},
+            { "text": "zal.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "De duisternis gaat wijken",
+          "display": "De duisternis gaat wijken",
+          "tokens": [
+            { "text": "De","syllabic": "single"},
+            { "text": "duis","syllabic": "begin"},
+            { "text": "ter","syllabic": "middle"},
+            { "text": "nis","syllabic": "end"},
+            { "text": "gaat","syllabic": "single"},
+            { "text": "wij","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "van d' eeuwenlange nacht.",
+          "display": "van d' eeuwenlange nacht.",
+          "tokens": [
+            { "text": "van","syllabic": "single"},
+            { "text": "d' eeuw","syllabic": "begin"},
+            { "text": "en","syllabic": "middle"},
+            { "text": "lan","syllabic": "middle"},
+            { "text": "ge","syllabic": "end"},
+            { "text": "nacht.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Een nieuwe dag gaat prijken",
+          "display": "Een nieuwe dag gaat prijken",
+          "tokens": [
+            { "text": "Een","syllabic": "single"},
+            { "text": "nieu","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "dag","syllabic": "single"},
+            { "text": "gaat","syllabic": "single"},
+            { "text": "prij","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "met ongekende pracht.",
+          "display": "met ongekende pracht.",
+          "tokens": [
+            { "text": "met","syllabic": "single"},
+            { "text": "on","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "ken","syllabic": "middle"},
+            { "text": "de","syllabic": "end"},
+            { "text": "pracht.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Zij, die gebonden zaten",
+          "display": "Zij, die gebonden zaten",
+          "tokens": [
+            { "text": "Zij,","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "bon","syllabic": "middle"},
+            { "text": "den","syllabic": "end"},
+            { "text": "za","syllabic": "begin"},
+            { "text": "ten","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "in schaduw van de dood,",
+          "display": "in schaduw van de dood,",
+          "tokens": [
+            { "text": "in","syllabic": "single"},
+            { "text": "scha","syllabic": "begin"},
+            { "text": "duw","syllabic": "end"},
+            { "text": "van","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "dood,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "van God en mens verlaten,",
+          "display": "van God en mens verlaten,",
+          "tokens": [
+            { "text": "van","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "mens","syllabic": "single"},
+            { "text": "ver","syllabic": "begin"},
+            { "text": "la","syllabic": "middle"},
+            { "text": "ten,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "begroeten 't morgenrood.",
+          "display": "begroeten 't morgenrood.",
+          "tokens": [
+            { "text": "be","syllabic": "begin"},
+            { "text": "groe","syllabic": "middle"},
+            { "text": "ten","syllabic": "end"},
+            { "text": "'t mor","syllabic": "begin"},
+            { "text": "gen","syllabic": "middle"},
+            { "text": "rood.","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "De zonne, voor wier stralen",
+          "display": "De zonne, voor wier stralen",
+          "tokens": [
+            { "text": "De","syllabic": "single"},
+            { "text": "zon","syllabic": "begin"},
+            { "text": "ne,","syllabic": "end"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "wier","syllabic": "single"},
+            { "text": "stra","syllabic": "begin"},
+            { "text": "len","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "het nacht'lijk duister zwicht,",
+          "display": "het nacht'lijk duister zwicht,",
+          "tokens": [
+            { "text": "het","syllabic": "single"},
+            { "text": "nacht'","syllabic": "begin"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "duis","syllabic": "begin"},
+            { "text": "ter","syllabic": "end"},
+            { "text": "zwicht,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "en die zal zegepralen,",
+          "display": "en die zal zegepralen,",
+          "tokens": [
+            { "text": "en","syllabic": "single"},
+            { "text": "die","syllabic": "single"},
+            { "text": "zal","syllabic": "single"},
+            { "text": "ze","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "pra","syllabic": "middle"},
+            { "text": "len,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "is Christus, 't eeuwig licht!",
+          "display": "is Christus, 't eeuwig licht!",
+          "tokens": [
+            { "text": "is","syllabic": "single"},
+            { "text": "Chris","syllabic": "begin"},
+            { "text": "tus,","syllabic": "end"},
+            { "text": "'t eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "licht!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        {
+          "raw": "Reeds daagt het in het oosten,",
+          "display": "Reeds daagt het in het oosten,",
+          "tokens": [
+            { "text": "Reeds","syllabic": "single"},
+            { "text": "daagt","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "oos","syllabic": "begin"},
+            { "text": "ten,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "het licht schijnt overal:",
+          "display": "het licht schijnt overal:",
+          "tokens": [
+            { "text": "het","syllabic": "single"},
+            { "text": "licht","syllabic": "single"},
+            { "text": "schijnt","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "al:","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Hij komt de volken troosten,",
+          "display": "Hij komt de volken troosten,",
+          "tokens": [
+            { "text": "Hij","syllabic": "single"},
+            { "text": "komt","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "vol","syllabic": "begin"},
+            { "text": "ken","syllabic": "end"},
+            { "text": "troos","syllabic": "begin"},
+            { "text": "ten,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "die eeuwig heersen zal.",
+          "display": "die eeuwig heersen zal.",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "eeu","syllabic": "begin"},
+            { "text": "wig","syllabic": "end"},
+            { "text": "heer","syllabic": "begin"},
+            { "text": "sen","syllabic": "end"},
+            { "text": "zal.","syllabic": "single"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Tekst: Johannes Riemens sr. (1842-1908). Melodie: Melchior Vulpius (ca. 1570-1615), Christus, der ist mein Leben (1609). Hervormde Bundel 1938 nr. 8."
+}

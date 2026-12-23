@@ -1,0 +1,255 @@
+{
+  "book": "liederen",
+  "number": 36,
+  "title": "Daar juicht een toon, daar klinkt een stem",
+  "melodyFile": "content/melodies/Lied036.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        {
+          "raw": "Daar juicht een toon, daar klinkt een stem,",
+          "display": "Daar juicht een toon, daar klinkt een stem,",
+          "tokens": [
+            { "text": "Daar","syllabic": "single"},
+            { "text": "juicht","syllabic": "single"},
+            { "text": "een","syllabic": "single"},
+            { "text": "toon,","syllabic": "single"},
+            { "text": "daar","syllabic": "single"},
+            { "text": "klinkt","syllabic": "single"},
+            { "text": "een","syllabic": "single"},
+            { "text": "stem,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "die galmt door gans' Jeruzalem;",
+          "display": "die galmt door gans' Jeruzalem;",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "galmt","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "gans'","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "ru","syllabic": "middle"},
+            { "text": "za","syllabic": "middle"},
+            { "text": "lem;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "een heerlijk morgenlicht breekt aan:",
+          "display": "een heerlijk morgenlicht breekt aan:",
+          "tokens": [
+            { "text": "een","syllabic": "single"},
+            { "text": "heer","syllabic": "begin"},
+            { "text": "lijk","syllabic": "end"},
+            { "text": "mor","syllabic": "begin"},
+            { "text": "gen","syllabic": "middle"},
+            { "text": "licht","syllabic": "end"},
+            { "text": "breekt","syllabic": "single"},
+            { "text": "aan:","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "de Zoon van God is opgestaan!",
+          "display": "de Zoon van God is opgestaan!",
+          "tokens": [
+            { "text": "de","syllabic": "single"},
+            { "text": "Zoon","syllabic": "single"},
+            { "text": "van","syllabic": "single"},
+            { "text": "God","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "op","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "staan!","syllabic": "end"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        {
+          "raw": "Geen graf hield Davids Zoon omkneld,",
+          "display": "Geen graf hield Davids Zoon omkneld,",
+          "tokens": [
+            { "text": "Geen","syllabic": "single"},
+            { "text": "graf","syllabic": "single"},
+            { "text": "hield","syllabic": "single"},
+            { "text": "Da","syllabic": "begin"},
+            { "text": "vids","syllabic": "end"},
+            { "text": "Zoon","syllabic": "single"},
+            { "text": "om","syllabic": "begin"},
+            { "text": "kneld,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "Hij overwon, die sterke Held.",
+          "display": "Hij overwon, die sterke Held.",
+          "tokens": [
+            { "text": "Hij","syllabic": "single"},
+            { "text": "o","syllabic": "begin"},
+            { "text": "ver","syllabic": "middle"},
+            { "text": "won,","syllabic": "end"},
+            { "text": "die","syllabic": "single"},
+            { "text": "ster","syllabic": "begin"},
+            { "text": "ke","syllabic": "end"},
+            { "text": "Held.","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "Hij steeg uit 't graf door Vaders kracht,",
+          "display": "Hij steeg uit 't graf door Vaders kracht,",
+          "tokens": [
+            { "text": "Hij","syllabic": "single"},
+            { "text": "steeg","syllabic": "single"},
+            { "text": "uit","syllabic": "single"},
+            { "text": "'t graf","syllabic": "single"},
+            { "text": "door","syllabic": "single"},
+            { "text": "Va","syllabic": "begin"},
+            { "text": "ders","syllabic": "end"},
+            { "text": "kracht,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "want Hij is God, bekleed met macht!",
+          "display": "want Hij is God, bekleed met macht!",
+          "tokens": [
+            { "text": "want","syllabic": "single"},
+            { "text": "Hij","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "God,","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "kleed","syllabic": "end"},
+            { "text": "met","syllabic": "single"},
+            { "text": "macht!","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        {
+          "raw": "Nu jaagt de dood geen angst meer aan,",
+          "display": "Nu jaagt de dood geen angst meer aan,",
+          "tokens": [
+            { "text": "Nu","syllabic": "single"},
+            { "text": "jaagt","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "dood","syllabic": "single"},
+            { "text": "geen","syllabic": "single"},
+            { "text": "angst","syllabic": "single"},
+            { "text": "meer","syllabic": "single"},
+            { "text": "aan,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "want alles, alles is voldaan;",
+          "display": "want alles, alles is voldaan;",
+          "tokens": [
+            { "text": "want","syllabic": "single"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "les,","syllabic": "end"},
+            { "text": "al","syllabic": "begin"},
+            { "text": "les","syllabic": "end"},
+            { "text": "is","syllabic": "single"},
+            { "text": "vol","syllabic": "begin"},
+            { "text": "daan;","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "wie in geloof op Jezus ziet,",
+          "display": "wie in geloof op Jezus ziet,",
+          "tokens": [
+            { "text": "wie","syllabic": "single"},
+            { "text": "in","syllabic": "single"},
+            { "text": "ge","syllabic": "begin"},
+            { "text": "loof","syllabic": "end"},
+            { "text": "op","syllabic": "single"},
+            { "text": "Je","syllabic": "begin"},
+            { "text": "zus","syllabic": "end"},
+            { "text": "ziet,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "die vreest voor dood en helle niet.",
+          "display": "die vreest voor dood en helle niet.",
+          "tokens": [
+            { "text": "die","syllabic": "single"},
+            { "text": "vreest","syllabic": "single"},
+            { "text": "voor","syllabic": "single"},
+            { "text": "dood","syllabic": "single"},
+            { "text": "en","syllabic": "single"},
+            { "text": "hel","syllabic": "begin"},
+            { "text": "le","syllabic": "end"},
+            { "text": "niet.","syllabic": "single"}
+          ]
+        }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        {
+          "raw": "Want nu de Heer' is opgestaan,",
+          "display": "Want nu de Heer' is opgestaan,",
+          "tokens": [
+            { "text": "Want","syllabic": "single"},
+            { "text": "nu","syllabic": "single"},
+            { "text": "de","syllabic": "single"},
+            { "text": "Heer'","syllabic": "single"},
+            { "text": "is","syllabic": "single"},
+            { "text": "op","syllabic": "begin"},
+            { "text": "ge","syllabic": "middle"},
+            { "text": "staan,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "nu vangt het nieuwe leven aan,",
+          "display": "nu vangt het nieuwe leven aan,",
+          "tokens": [
+            { "text": "nu","syllabic": "single"},
+            { "text": "vangt","syllabic": "single"},
+            { "text": "het","syllabic": "single"},
+            { "text": "nieu","syllabic": "begin"},
+            { "text": "we","syllabic": "end"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "aan,","syllabic": "single"}
+          ]
+        },
+        {
+          "raw": "een leven door Zijn dood bereid,",
+          "display": "een leven door Zijn dood bereid,",
+          "tokens": [
+            { "text": "een","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "door","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "dood","syllabic": "single"},
+            { "text": "be","syllabic": "begin"},
+            { "text": "reid,","syllabic": "end"}
+          ]
+        },
+        {
+          "raw": "een leven in Zijn heerlijkheid.",
+          "display": "een leven in Zijn heerlijkheid.",
+          "tokens": [
+            { "text": "een","syllabic": "single"},
+            { "text": "le","syllabic": "begin"},
+            { "text": "ven","syllabic": "end"},
+            { "text": "in","syllabic": "single"},
+            { "text": "Zijn","syllabic": "single"},
+            { "text": "heer","syllabic": "begin"},
+            { "text": "lijk","syllabic": "middle"},
+            { "text": "heid.","syllabic": "end"}
+          ]
+        }
+      ]
+    }
+  ],
+  "about": "Paaslied. Tekst: Eduard Gerdes (1821-1898). Melodie: Henri Abraham César Malan (1787-1864)."
+}

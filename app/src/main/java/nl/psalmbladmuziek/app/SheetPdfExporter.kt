@@ -19,9 +19,9 @@ class SheetPdfExporter(
     private val shouldRestoreScore: () -> Boolean,
     private val preferSinglePdfPage: () -> Boolean
 ) {
-    private data class VerseRange(val startY: Float, val endY: Float)
+    internal data class VerseRange(val startY: Float, val endY: Float)
     private data class ExportState(val verseRanges: List<VerseRange>, val contentHeightPx: Int)
-    private data class PageSlice(val startY: Float, val endY: Float)
+    internal data class PageSlice(val startY: Float, val endY: Float)
 
     private var exportInProgress = false
     private var originalWebViewHeight: Int? = null
@@ -203,7 +203,7 @@ class SheetPdfExporter(
         .trim('-')
         .ifBlank { "psalmverzen" } + ".pdf"
 
-    private fun buildPagePlan(
+    internal fun buildPagePlan(
         verseRanges: List<VerseRange>,
         sourceWidth: Float,
         sourceHeight: Float,
@@ -272,7 +272,7 @@ class SheetPdfExporter(
     private fun unwrapJavascriptString(raw: String): String =
         if (raw.startsWith("\"")) JSONArray("[$raw]").getString(0) else raw
 
-    private data class PdfPagePlan(val scale: Float, val pages: List<PageSlice>)
+    internal data class PdfPagePlan(val scale: Float, val pages: List<PageSlice>)
 
     companion object {
         private const val PDF_PAGE_WIDTH = 595

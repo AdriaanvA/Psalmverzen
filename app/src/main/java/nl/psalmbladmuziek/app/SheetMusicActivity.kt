@@ -27,7 +27,6 @@ import androidx.core.view.WindowInsetsControllerCompat
 import androidx.activity.OnBackPressedCallback
 import androidx.lifecycle.Lifecycle
 import android.widget.Button
-import android.widget.FrameLayout
 import android.widget.GridLayout
 import android.widget.ImageButton
 import android.widget.LinearLayout
@@ -91,13 +90,16 @@ class SheetMusicActivity : AppCompatActivity() {
     // Cache van het (dure) score-model per vers + ritme + berijming; sleutel dekt alle invoer.
     private val scoreModelCache = HashMap<String, String>()
 
-    private var isFullscreen = false
-    private var statusBarInsetPx = 0
-    private lateinit var statusBarBackground: View
-    private lateinit var mainColumn: View
+    // Gelezen via de JS-bridge (achtergrondthread), daarom volatile.
+    @Volatile private var isFullscreen = false
+    @Volatile private var chromeTopPx = 0
+    @Volatile private var cameraTopPx = 0
+    @Volatile private var fullscreenShiftPx = 0
+    private var scorePageReady = false
+    private lateinit var topChrome: View
     private val fullscreenBackCallback = object : OnBackPressedCallback(false) {
         override fun handleOnBackPressed() {
-            exitFullscreen()
+            setFullscreen(false)
         }
     }
 
@@ -114,21 +116,27 @@ class SheetMusicActivity : AppCompatActivity() {
         configureReadableSystemBars()
         setContentView(R.layout.activity_sheet_music)
         supportActionBar?.hide()
-        statusBarBackground = findViewById(R.id.statusBarBackground)
-        mainColumn = findViewById(R.id.mainColumn)
+        topChrome = findViewById(R.id.topChrome)
+        val statusBarBackground = findViewById<View>(R.id.statusBarBackground)
+        val topBarHeightPx = findViewById<View>(R.id.topBar).layoutParams.height
         val navigationBarBackground = findViewById<View>(R.id.navigationBarBackground)
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.sheetMusicRoot)) { root, insets ->
-            val statusBars = insets.getInsets(WindowInsetsCompat.Type.statusBars())
-            val navigationBars = insets.getInsets(WindowInsetsCompat.Type.navigationBars())
-            statusBarInsetPx = statusBars.top
-            statusBarBackground.layoutParams = statusBarBackground.layoutParams.apply {
-                height = statusBars.top
+        // Statusbalkhoogte zonder zichtbaarheid: het verbergen in volledig scherm verandert hier niets.
+        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.sheetMusicRoot)) { _, insets ->
+            val statusTop = insets.getInsetsIgnoringVisibility(WindowInsetsCompat.Type.statusBars()).top
+            val chromeTop = statusTop + topBarHeightPx
+            val cameraTop = insets.getInsets(WindowInsetsCompat.Type.displayCutout()).top
+            val changed = chromeTop != chromeTopPx || cameraTop != cameraTopPx
+            chromeTopPx = chromeTop
+            cameraTopPx = cameraTop
+            statusBarBackground.layoutParams.height = statusTop
+            navigationBarBackground.layoutParams.height =
+                insets.getInsets(WindowInsetsCompat.Type.navigationBars()).bottom
+            statusBarBackground.requestLayout()
+            navigationBarBackground.requestLayout()
+            applyTextTopInset()
+            if (changed && scorePageReady && !isTextOnlyAsset()) {
+                webView.evaluateJavascript("renderScore();", null)
             }
-            navigationBarBackground.layoutParams = navigationBarBackground.layoutParams.apply {
-                height = navigationBars.bottom
-            }
-            applyMainColumnTopInset()
-            root.setPadding(0, 0, 0, 0)
             insets
         }
 
@@ -222,79 +230,41 @@ class SheetMusicActivity : AppCompatActivity() {
     }
 
     /**
-     * Volledig scherm: verbergt de app-bovenbalk voor meer verticale ruimte.
-     * In LANDSCAPE verdwijnt ook de statusbalk (de camera zit dan opzij); in PORTRAIT
-     * blijft de statusbalk staan (anders schuift de bovenste notenbalk onder de camera).
-     * Aan/uit via dubbeltik of het Android terug-gebaar.
+     * Volledig scherm (dubbeltik / terug-gebaar): bovenbalk en statusbalk verdwijnen en het blad
+     * schuift in hetzelfde frame naar zijn rustpositie. De WebView houdt zijn grootte, dus er volgt
+     * geen herrendering; het verschuifbedrag rapporteert de renderer na elke weergave.
      */
-    private fun toggleFullscreen() {
-        if (isFullscreen) exitFullscreen() else enterFullscreen()
-    }
+    private fun toggleFullscreen() = setFullscreen(!isFullscreen)
 
-    private fun enterFullscreen() {
-        if (isFullscreen) return
-        isFullscreen = true
-        findViewById<View>(R.id.topBar).visibility = View.GONE
-        applyFullscreenSystemBars()
-        applyFullscreenLayout()
-        fullscreenBackCallback.isEnabled = true
-    }
-
-    private fun exitFullscreen() {
-        if (!isFullscreen) return
-        isFullscreen = false
-        findViewById<View>(R.id.topBar).visibility = View.VISIBLE
-        WindowCompat.getInsetsController(window, window.decorView)
-            .show(WindowInsetsCompat.Type.statusBars())
-        applyFullscreenLayout()
-        fullscreenBackCallback.isEnabled = false
-    }
-
-    /** mainColumn valt normaal onder de statusbalk-ruimte; in fullscreen loopt hij door tot y=0. */
-    private fun applyMainColumnTopInset() {
-        val params = mainColumn.layoutParams as FrameLayout.LayoutParams
-        params.topMargin = if (isFullscreen) 0 else statusBarInsetPx
-        mainColumn.layoutParams = params
-    }
-
-    /**
-     * In fullscreen wordt statusBarBackground doorzichtig (kleurt mee met de onderliggende
-     * inhoud) en krijgt de WebView-pagina (via JS, #topInsetSpacer) evenveel bovenruimte als de
-     * statusbalk, een fractie kleiner zodat de balk/tekst net iets hoger komen te staan.
-     */
-    private fun applyFullscreenLayout() {
-        applyMainColumnTopInset()
-        val insetPx = if (isFullscreen) (statusBarInsetPx - dpToPx(FULLSCREEN_INSET_TRIM_DP)).coerceAtLeast(0) else 0
-        val insetCssPx = insetPx / resources.displayMetrics.density
-        webView.evaluateJavascript("if (typeof setTopInsetPx === 'function') { setTopInsetPx($insetCssPx); }", null)
-        statusBarBackground.setBackgroundColor(
-            if (isFullscreen) Color.TRANSPARENT else ContextCompat.getColor(this, R.color.psalm_toolbar)
-        )
-    }
-
-    /** Statusbalk alleen verbergen bij volledig scherm én landscape; anders tonen. */
-    private fun applyFullscreenSystemBars() {
-        val landscape = resources.configuration.orientation == Configuration.ORIENTATION_LANDSCAPE
+    private fun setFullscreen(on: Boolean) {
+        if (isFullscreen == on) return
+        isFullscreen = on
+        topChrome.visibility = if (on) View.GONE else View.VISIBLE
+        fullscreenBackCallback.isEnabled = on
         val controller = WindowCompat.getInsetsController(window, window.decorView)
-        if (isFullscreen && landscape) {
+        if (on) {
             controller.systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
             controller.hide(WindowInsetsCompat.Type.statusBars())
         } else {
             controller.show(WindowInsetsCompat.Type.statusBars())
         }
+        applyTextTopInset()
+        webView.scrollBy(0, if (on) fullscreenShiftPx else -fullscreenShiftPx)
+        webView.evaluateJavascript("document.documentElement.classList.toggle('fullscreen', $on);", null)
     }
 
+    /** Alleen-tekstweergave: bediening onder de bovenbalk, of in volledig scherm net onder de camera. */
+    private fun applyTextTopInset() {
+        if (::lyricsContainer.isInitialized) {
+            lyricsContainer.setPadding(0, if (isFullscreen) cameraTopPx else chromeTopPx, 0, 0)
+        }
+    }
+
+    // Een nieuwe breedte rendert de pagina zelf opnieuw (resize-event in score_renderer.html).
     override fun onConfigurationChanged(newConfig: Configuration) {
         super.onConfigurationChanged(newConfig)
-        // Statusbalk opnieuw toepassen (landscape verbergt, portrait toont).
-        applyFullscreenSystemBars()
-        applyFullscreenLayout()
         updateTopBarActionButtons()
         updateHeaderDropdownIndicators()
-        // De bladmuziek herberekenen zodat die op de nieuwe breedte past.
-        if (showNotes && !isTextOnlyAsset()) {
-            webView.evaluateJavascript("updateScore();", null)
-        }
     }
 
     private fun onSettingsChanged() {
@@ -479,7 +449,7 @@ class SheetMusicActivity : AppCompatActivity() {
         webView.settings.useWideViewPort = true
         webView.settings.loadWithOverviewMode = false
         webView.addJavascriptInterface(SheetMusicBridge(), "Android")
-        gestureController.attach(webView, findViewById(R.id.lyricsScrollView))
+        gestureController.attach(webView, findViewById(R.id.lyricsScrollView), lyricsTextView)
         webView.webViewClient = object : WebViewClient() {
             override fun shouldOverrideUrlLoading(view: WebView, request: android.webkit.WebResourceRequest): Boolean {
                 // Alleen de ingebouwde asset-pagina toestaan; externe navigatie blokkeren.
@@ -490,7 +460,10 @@ class SheetMusicActivity : AppCompatActivity() {
                     showNotes = false
                     updateControls()
                 } else {
-                    view.evaluateJavascript("renderScore();", null)
+                    scorePageReady = true
+                    if (chromeTopPx > 0) {
+                        view.evaluateJavascript("renderScore();", null)
+                    }
                 }
             }
         }
@@ -520,9 +493,9 @@ class SheetMusicActivity : AppCompatActivity() {
 
     private fun openAdjacentVerse(previous: Boolean) {
         val adjacentVerse = if (previous) {
-            HymnRepository.previousVerse(fileName)
+            HymnRepository.previousVerse(this, fileName)
         } else {
-            HymnRepository.nextVerse(fileName)
+            HymnRepository.nextVerse(this, fileName)
         } ?: return
 
         openVerse(adjacentVerse)
@@ -560,8 +533,29 @@ class SheetMusicActivity : AppCompatActivity() {
         webView.evaluateJavascript("updateScore();", null)
     }
 
+    /** "1 · Redeemer" bij liederen met meerdere wijzen, anders leeg (dan geen Melodie-regel). */
+    private fun currentTuneLabel(): String {
+        val verse = HymnRepository.verseByFileName(fileName) ?: return ""
+        val names = ScoreBundleRenderer.readTuneNames(this, verse)
+        if (names.size < 2) return ""
+        val index = AppSettings.tuneIndex(this, verse.type, verse.number).coerceIn(0, names.size - 1)
+        return "${index + 1} · ${names[index]}"
+    }
+
+    private fun stepTune(delta: Int) {
+        val verse = HymnRepository.verseByFileName(fileName) ?: return
+        val count = ScoreBundleRenderer.readTuneNames(this, verse).size
+        if (count < 2) return
+        val current = AppSettings.tuneIndex(this, verse.type, verse.number)
+        AppSettings.setTuneIndex(this, verse.type, verse.number, Math.floorMod(current + delta, count))
+        if (melodyPlayer.isPlaying) stopMelodyPlayback()
+        updateControls()
+        webView.evaluateJavascript("updateScore();", null)
+    }
+
     private fun scoreModelJson(verse: Verse): String {
-        val key = "${verse.fileName}|${AppSettings.rhythmMode(this)}|${AppSettings.psalmVersion(this)}"
+        val key = "${verse.fileName}|${AppSettings.rhythmMode(this)}|${AppSettings.psalmVersion(this)}|" +
+            AppSettings.tuneIndex(this, verse.type, verse.number)
         return scoreModelCache.getOrPut(key) { ScoreBundleRenderer.readScoreModel(this, verse) }
     }
 
@@ -584,8 +578,8 @@ class SheetMusicActivity : AppCompatActivity() {
         updateLyricsText()
         updateContentMode()
         updateVerseMatrix()
-        previousVerseButton.isEnabled = HymnRepository.previousVerse(fileName) != null
-        nextVerseButton.isEnabled = HymnRepository.nextVerse(fileName) != null
+        previousVerseButton.isEnabled = HymnRepository.previousVerse(this, fileName) != null
+        nextVerseButton.isEnabled = HymnRepository.nextVerse(this, fileName) != null
     }
 
     private fun updateVerseMatrix() {
@@ -747,6 +741,7 @@ class SheetMusicActivity : AppCompatActivity() {
         psalmPickerTextView.text = when {
             verse == null -> getString(R.string.app_name)
             verse.type == "Gezang" -> HymnRepository.hymnAbbreviation(verse.number) ?: "${verse.type} ${verse.number}"
+            verse.type == "Lied" && verse.title.isNotBlank() -> verse.title
             else -> "${verse.type} ${verse.number}"
         }
         verseTitleTextView.text = when {
@@ -1014,10 +1009,10 @@ class SheetMusicActivity : AppCompatActivity() {
         }
 
         @JavascriptInterface
-        fun hasPreviousVerse(): Boolean = HymnRepository.previousVerse(fileName) != null
+        fun hasPreviousVerse(): Boolean = HymnRepository.previousVerse(this@SheetMusicActivity, fileName) != null
 
         @JavascriptInterface
-        fun hasNextVerse(): Boolean = HymnRepository.nextVerse(fileName) != null
+        fun hasNextVerse(): Boolean = HymnRepository.nextVerse(this@SheetMusicActivity, fileName) != null
 
         @JavascriptInterface
         fun openPreviousVerse() {
@@ -1036,6 +1031,14 @@ class SheetMusicActivity : AppCompatActivity() {
 
         @JavascriptInterface
         fun getTranspositionLabel(): String = currentKeyName()
+
+        @JavascriptInterface
+        fun getTuneLabel(): String = currentTuneLabel()
+
+        @JavascriptInterface
+        fun stepTune(delta: Int) {
+            runOnUiThreadIfAlive { this@SheetMusicActivity.stepTune(delta) }
+        }
 
         @JavascriptInterface
         fun adjustTextScale(delta: Double) {
@@ -1083,6 +1086,18 @@ class SheetMusicActivity : AppCompatActivity() {
         @JavascriptInterface
         fun toggleFullscreen() {
             runOnUiThreadIfAlive { this@SheetMusicActivity.toggleFullscreen() }
+        }
+
+        /** [hoogte bovenbalk, hoogte camera, volledig scherm] in CSS-pixels. */
+        @JavascriptInterface
+        fun getTopInsets(): String {
+            val density = resources.displayMetrics.density
+            return "[${chromeTopPx / density},${cameraTopPx / density},$isFullscreen]"
+        }
+
+        @JavascriptInterface
+        fun setFullscreenShift(cssPx: Double) {
+            fullscreenShiftPx = Math.round(cssPx * resources.displayMetrics.density).toInt()
         }
     }
 
@@ -1144,7 +1159,6 @@ class SheetMusicActivity : AppCompatActivity() {
         private const val MIN_NOTE_SCALE = 0.5
         private const val MAX_NOTE_SCALE = 1.2
         private const val NOTE_SCALE_STEP = 0.1
-        private const val FULLSCREEN_INSET_TRIM_DP = 6
     }
 
     override fun onStop() {

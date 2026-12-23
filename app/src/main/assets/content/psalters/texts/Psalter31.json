@@ -1,0 +1,87 @@
+{
+  "book": "psalters",
+  "number": 31,
+  "title": "The Prayer of the Righteous",
+  "melodyFile": "content/psalters/melodies/Psalter031.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "Lord, hear the right, regard my cry,", "display": "Lord, hear the right, regard my cry,", "tokens": [{ "text": "Lord,","syllabic": "single"}, { "text": "hear","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "right,","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "gard","syllabic": "end"}, { "text": "my","syllabic": "single"}, { "text": "cry,","syllabic": "single"}] },
+        { "raw": "My prayer from lips sincere;", "display": "My prayer from lips sincere;", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "prayer","syllabic": "single"}, { "text": "from","syllabic": "single"}, { "text": "lips","syllabic": "single"}, { "text": "sin","syllabic": "begin"}, { "text": "cere;","syllabic": "end"}] },
+        { "raw": "Send Thy approval from on high,", "display": "Send Thy approval from on high,", "tokens": [{ "text": "Send","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "ap","syllabic": "begin"}, { "text": "prov","syllabic": "middle"}, { "text": "al","syllabic": "end"}, { "text": "from","syllabic": "single"}, { "text": "on","syllabic": "single"}, { "text": "high,","syllabic": "single"}] },
+        { "raw": "My righteousness make clear.", "display": "My righteousness make clear.", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "right","syllabic": "begin"}, { "text": "eous","syllabic": "middle"}, { "text": "ness","syllabic": "end"}, { "text": "make","syllabic": "single"}, { "text": "clear.","syllabic": "single"}] },
+        { "raw": "Thou in the night my heart hast tried,", "display": "Thou in the night my heart hast tried,", "tokens": [{ "text": "Thou","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "night","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "heart","syllabic": "single"}, { "text": "hast","syllabic": "single"}, { "text": "tried,","syllabic": "single"}] },
+        { "raw": "Nor found it turned from Thee aside.", "display": "Nor found it turned from Thee aside.", "tokens": [{ "text": "Nor","syllabic": "single"}, { "text": "found","syllabic": "single"}, { "text": "it","syllabic": "single"}, { "text": "turned","syllabic": "single"}, { "text": "from","syllabic": "single"}, { "text": "Thee","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "side.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "With steadfast courage I design", "display": "With steadfast courage I design", "tokens": [{ "text": "With","syllabic": "single"}, { "text": "stead","syllabic": "begin"}, { "text": "fast","syllabic": "end"}, { "text": "cour","syllabic": "begin"}, { "text": "age","syllabic": "end"}, { "text": "I","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "sign","syllabic": "end"}] },
+        { "raw": "No wrong to speak or do;", "display": "No wrong to speak or do;", "tokens": [{ "text": "No","syllabic": "single"}, { "text": "wrong","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "speak","syllabic": "single"}, { "text": "or","syllabic": "single"}, { "text": "do;","syllabic": "single"}] },
+        { "raw": "Thy path of life I choose for mine", "display": "Thy path of life I choose for mine", "tokens": [{ "text": "Thy","syllabic": "single"}, { "text": "path","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "life","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "choose","syllabic": "single"}, { "text": "for","syllabic": "single"}, { "text": "mine","syllabic": "single"}] },
+        { "raw": "And walk with purpose true.", "display": "And walk with purpose true.", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "walk","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "pur","syllabic": "begin"}, { "text": "pose","syllabic": "end"}, { "text": "true.","syllabic": "single"}] },
+        { "raw": "For help, O God, I cry to Thee,", "display": "For help, O God, I cry to Thee,", "tokens": [{ "text": "For","syllabic": "single"}, { "text": "help,","syllabic": "single"}, { "text": "O","syllabic": "single"}, { "text": "God,","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "cry","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "Thee,","syllabic": "single"}] },
+        { "raw": "Assured that Thou wilt answer me.", "display": "Assured that Thou wilt answer me.", "tokens": [{ "text": "As","syllabic": "begin"}, { "text": "sured","syllabic": "end"}, { "text": "that","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "wilt","syllabic": "single"}, { "text": "an","syllabic": "begin"}, { "text": "swer","syllabic": "end"}, { "text": "me.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "O Thou that ever savest those", "display": "O Thou that ever savest those", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "ev","syllabic": "begin"}, { "text": "er","syllabic": "middle"}, { "text": "sav","syllabic": "middle"}, { "text": "est","syllabic": "end"}, { "text": "those","syllabic": "single"}] },
+        { "raw": "Whose trust on Thee is stayed,", "display": "Whose trust on Thee is stayed,", "tokens": [{ "text": "Whose","syllabic": "single"}, { "text": "trust","syllabic": "single"}, { "text": "on","syllabic": "single"}, { "text": "Thee","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "stayed,","syllabic": "single"}] },
+        { "raw": "Preserving them from all their foes", "display": "Preserving them from all their foes", "tokens": [{ "text": "Pre","syllabic": "begin"}, { "text": "serv","syllabic": "middle"}, { "text": "ing","syllabic": "end"}, { "text": "them","syllabic": "single"}, { "text": "from","syllabic": "single"}, { "text": "all","syllabic": "single"}, { "text": "their","syllabic": "single"}, { "text": "foes","syllabic": "single"}] },
+        { "raw": "By Thy almighty aid,", "display": "By Thy almighty aid,", "tokens": [{ "text": "By","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "al","syllabic": "begin"}, { "text": "might","syllabic": "middle"}, { "text": "y","syllabic": "end"}, { "text": "aid,","syllabic": "single"}] },
+        { "raw": "Let me Thy loving-kindness see,", "display": "Let me Thy loving-kindness see,", "tokens": [{ "text": "Let","syllabic": "single"}, { "text": "me","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "lov","syllabic": "begin"}, { "text": "ing","syllabic": "end"}, { "text": "kind","syllabic": "begin"}, { "text": "ness","syllabic": "end"}, { "text": "see,","syllabic": "single"}] },
+        { "raw": "Thy wondrous mercy, full and free.", "display": "Thy wondrous mercy, full and free.", "tokens": [{ "text": "Thy","syllabic": "single"}, { "text": "won","syllabic": "begin"}, { "text": "drous","syllabic": "end"}, { "text": "mer","syllabic": "begin"}, { "text": "cy,","syllabic": "end"}, { "text": "full","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "free.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "O guard me well as one doth guard", "display": "O guard me well as one doth guard", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "guard","syllabic": "single"}, { "text": "me","syllabic": "single"}, { "text": "well","syllabic": "single"}, { "text": "as","syllabic": "single"}, { "text": "one","syllabic": "single"}, { "text": "doth","syllabic": "single"}, { "text": "guard","syllabic": "single"}] },
+        { "raw": "The apple of the eye;", "display": "The apple of the eye;", "tokens": [{ "text": "The","syllabic": "single"}, { "text": "ap","syllabic": "begin"}, { "text": "ple","syllabic": "end"}, { "text": "of","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "eye;","syllabic": "single"}] },
+        { "raw": "While deadly foes are pressing hard,", "display": "While deadly foes are pressing hard,", "tokens": [{ "text": "While","syllabic": "single"}, { "text": "dead","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "foes","syllabic": "single"}, { "text": "are","syllabic": "single"}, { "text": "press","syllabic": "begin"}, { "text": "ing","syllabic": "end"}, { "text": "hard,","syllabic": "single"}] },
+        { "raw": "To Thee, to Thee I cry.", "display": "To Thee, to Thee I cry.", "tokens": [{ "text": "To","syllabic": "single"}, { "text": "Thee,","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "Thee","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "cry.","syllabic": "single"}] },
+        { "raw": "Do Thou my rest and refuge be,", "display": "Do Thou my rest and refuge be,", "tokens": [{ "text": "Do","syllabic": "single"}, { "text": "Thou","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "rest","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "ref","syllabic": "begin"}, { "text": "uge","syllabic": "end"}, { "text": "be,","syllabic": "single"}] },
+        { "raw": "O let Thy wings o'ershadow me.", "display": "O let Thy wings o'ershadow me.", "tokens": [{ "text": "O","syllabic": "single"}, { "text": "let","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "wings","syllabic": "single"}, { "text": "o'er","syllabic": "begin"}, { "text": "shad","syllabic": "middle"}, { "text": "ow","syllabic": "end"}, { "text": "me.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        { "raw": "My enemy, grown strong in pride,", "display": "My enemy, grown strong in pride,", "tokens": [{ "text": "My","syllabic": "single"}, { "text": "en","syllabic": "begin"}, { "text": "e","syllabic": "middle"}, { "text": "my,","syllabic": "end"}, { "text": "grown","syllabic": "single"}, { "text": "strong","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "pride,","syllabic": "single"}] },
+        { "raw": "Would take my life away,", "display": "Would take my life away,", "tokens": [{ "text": "Would","syllabic": "single"}, { "text": "take","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "life","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "way,","syllabic": "end"}] },
+        { "raw": "A lion lurking by my side,", "display": "A lion lurking by my side,", "tokens": [{ "text": "A","syllabic": "single"}, { "text": "li","syllabic": "begin"}, { "text": "on","syllabic": "end"}, { "text": "lurk","syllabic": "begin"}, { "text": "ing","syllabic": "end"}, { "text": "by","syllabic": "single"}, { "text": "my","syllabic": "single"}, { "text": "side,","syllabic": "single"}] },
+        { "raw": "Most greedy for his prey.", "display": "Most greedy for his prey.", "tokens": [{ "text": "Most","syllabic": "single"}, { "text": "greed","syllabic": "begin"}, { "text": "y","syllabic": "end"}, { "text": "for","syllabic": "single"}, { "text": "his","syllabic": "single"}, { "text": "prey.","syllabic": "single"}] },
+        { "raw": "Confront and cast him down, O Lord,", "display": "Confront and cast him down, O Lord,", "tokens": [{ "text": "Con","syllabic": "begin"}, { "text": "front","syllabic": "end"}, { "text": "and","syllabic": "single"}, { "text": "cast","syllabic": "single"}, { "text": "him","syllabic": "single"}, { "text": "down,","syllabic": "single"}, { "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}] },
+        { "raw": "From evil save me by Thy sword.", "display": "From evil save me by Thy sword.", "tokens": [{ "text": "From","syllabic": "single"}, { "text": "ev","syllabic": "begin"}, { "text": "il","syllabic": "end"}, { "text": "save","syllabic": "single"}, { "text": "me","syllabic": "single"}, { "text": "by","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "sword.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 6,
+      "lines": [
+        { "raw": "Defend me from the men of pride,", "display": "Defend me from the men of pride,", "tokens": [{ "text": "De","syllabic": "begin"}, { "text": "fend","syllabic": "end"}, { "text": "me","syllabic": "single"}, { "text": "from","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "men","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "pride,","syllabic": "single"}] },
+        { "raw": "Whose portion is below.", "display": "Whose portion is below.", "tokens": [{ "text": "Whose","syllabic": "single"}, { "text": "por","syllabic": "begin"}, { "text": "tion","syllabic": "end"}, { "text": "is","syllabic": "single"}, { "text": "be","syllabic": "begin"}, { "text": "low.","syllabic": "end"}] },
+        { "raw": "Who, with life's treasures satisfied,", "display": "Who, with life's treasures satisfied,", "tokens": [{ "text": "Who,","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "life's","syllabic": "single"}, { "text": "treas","syllabic": "begin"}, { "text": "ures","syllabic": "end"}, { "text": "sat","syllabic": "begin"}, { "text": "is","syllabic": "middle"}, { "text": "fied,","syllabic": "end"}] },
+        { "raw": "No better portion know;", "display": "No better portion know;", "tokens": [{ "text": "No","syllabic": "single"}, { "text": "bet","syllabic": "begin"}, { "text": "ter","syllabic": "end"}, { "text": "por","syllabic": "begin"}, { "text": "tion","syllabic": "end"}, { "text": "know;","syllabic": "single"}] },
+        { "raw": "They, with earth's joys and wealth content,", "display": "They, with earth's joys and wealth content,", "tokens": [{ "text": "They,","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "earth's","syllabic": "single"}, { "text": "joys","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "wealth","syllabic": "single"}, { "text": "con","syllabic": "begin"}, { "text": "tent,","syllabic": "end"}] },
+        { "raw": "Must leave them all when life is spent.", "display": "Must leave them all when life is spent.", "tokens": [{ "text": "Must","syllabic": "single"}, { "text": "leave","syllabic": "single"}, { "text": "them","syllabic": "single"}, { "text": "all","syllabic": "single"}, { "text": "when","syllabic": "single"}, { "text": "life","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "spent.","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 7,
+      "lines": [
+        { "raw": "When I in righteousness at last", "display": "When I in righteousness at last", "tokens": [{ "text": "When","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "right","syllabic": "begin"}, { "text": "eous","syllabic": "middle"}, { "text": "ness","syllabic": "end"}, { "text": "at","syllabic": "single"}, { "text": "last","syllabic": "single"}] },
+        { "raw": "Thy glorious face shall see,", "display": "Thy glorious face shall see,", "tokens": [{ "text": "Thy","syllabic": "single"}, { "text": "glo","syllabic": "begin"}, { "text": "rious","syllabic": "end"}, { "text": "face","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "see,","syllabic": "single"}] },
+        { "raw": "When all the weary night is past,", "display": "When all the weary night is past,", "tokens": [{ "text": "When","syllabic": "single"}, { "text": "all","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "wea","syllabic": "begin"}, { "text": "ry","syllabic": "end"}, { "text": "night","syllabic": "single"}, { "text": "is","syllabic": "single"}, { "text": "past,","syllabic": "single"}] },
+        { "raw": "And I awake with Thee", "display": "And I awake with Thee", "tokens": [{ "text": "And","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "wake","syllabic": "end"}, { "text": "with","syllabic": "single"}, { "text": "Thee","syllabic": "single"}] },
+        { "raw": "To view the glories that abide,", "display": "To view the glories that abide,", "tokens": [{ "text": "To","syllabic": "single"}, { "text": "view","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "glo","syllabic": "begin"}, { "text": "ries","syllabic": "end"}, { "text": "that","syllabic": "single"}, { "text": "a","syllabic": "begin"}, { "text": "bide,","syllabic": "end"}] },
+        { "raw": "Then, then I shall be satisfied.", "display": "Then, then I shall be satisfied.", "tokens": [{ "text": "Then,","syllabic": "single"}, { "text": "then","syllabic": "single"}, { "text": "I","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "sat","syllabic": "begin"}, { "text": "is","syllabic": "middle"}, { "text": "fied.","syllabic": "end"}] }
+      ]
+    }
+  ]
+}

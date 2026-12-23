@@ -1,0 +1,55 @@
+{
+  "book": "psalters",
+  "number": 26,
+  "title": "An Ideal Worshiper",
+  "melodyFile": "content/psalters/melodies/Psalter026.json",
+  "disabled": false,
+  "keepRhythm": true,
+  "verses": [
+    {
+      "number": 1,
+      "lines": [
+        { "raw": "Who, O Lord, shall dwell with Thee", "display": "Who, O Lord, shall dwell with Thee", "tokens": [{ "text": "Who,","syllabic": "single"}, { "text": "O","syllabic": "single"}, { "text": "Lord,","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "dwell","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "Thee","syllabic": "single"}] },
+        { "raw": "In the temple of Thy grace?", "display": "In the temple of Thy grace?", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "tem","syllabic": "begin"}, { "text": "ple","syllabic": "end"}, { "text": "of","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "grace?","syllabic": "single"}] },
+        { "raw": "Who Thy constant guest shall be", "display": "Who Thy constant guest shall be", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "con","syllabic": "begin"}, { "text": "stant","syllabic": "end"}, { "text": "guest","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "be","syllabic": "single"}] },
+        { "raw": "In Thy high and holy place?", "display": "In Thy high and holy place?", "tokens": [{ "text": "In","syllabic": "single"}, { "text": "Thy","syllabic": "single"}, { "text": "high","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "ho","syllabic": "begin"}, { "text": "ly","syllabic": "end"}, { "text": "place?","syllabic": "single"}] }
+      ]
+    },
+    {
+      "number": 2,
+      "lines": [
+        { "raw": "He who walks in righteousness,", "display": "He who walks in righteousness,", "tokens": [{ "text": "He","syllabic": "single"}, { "text": "who","syllabic": "single"}, { "text": "walks","syllabic": "single"}, { "text": "in","syllabic": "single"}, { "text": "right","syllabic": "begin"}, { "text": "eous","syllabic": "end"}, { "text": "ness,","syllabic": "single"}] },
+        { "raw": "All his actions just and clear;", "display": "All his actions just and clear;", "tokens": [{ "text": "All","syllabic": "single"}, { "text": "his","syllabic": "single"}, { "text": "ac","syllabic": "begin"}, { "text": "tions","syllabic": "end"}, { "text": "just","syllabic": "single"}, { "text": "and","syllabic": "single"}, { "text": "clear;","syllabic": "single"}] },
+        { "raw": "He whose words the truth express,", "display": "He whose words the truth express,", "tokens": [{ "text": "He","syllabic": "single"}, { "text": "whose","syllabic": "single"}, { "text": "words","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "truth","syllabic": "single"}, { "text": "ex","syllabic": "begin"}, { "text": "press,","syllabic": "end"}] },
+        { "raw": "Spoken from a heart sincere.", "display": "Spoken from a heart sincere.", "tokens": [{ "text": "Spo","syllabic": "begin"}, { "text": "ken","syllabic": "end"}, { "text": "from","syllabic": "single"}, { "text": "a","syllabic": "single"}, { "text": "heart","syllabic": "single"}, { "text": "sin","syllabic": "begin"}, { "text": "cere.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 3,
+      "lines": [
+        { "raw": "He to whom does not belong", "display": "He to whom does not belong", "tokens": [{ "text": "He","syllabic": "single"}, { "text": "to","syllabic": "single"}, { "text": "whom","syllabic": "single"}, { "text": "does","syllabic": "single"}, { "text": "not","syllabic": "single"}, { "text": "be","syllabic": "begin"}, { "text": "long","syllabic": "end"}] },
+        { "raw": "Tongue of malice or deceit;", "display": "Tongue of malice or deceit;", "tokens": [{ "text": "Tongue","syllabic": "single"}, { "text": "of","syllabic": "single"}, { "text": "mal","syllabic": "begin"}, { "text": "ice","syllabic": "end"}, { "text": "or","syllabic": "single"}, { "text": "de","syllabic": "begin"}, { "text": "ceit;","syllabic": "end"}] },
+        { "raw": "Who will not his neighbor wrong,", "display": "Who will not his neighbor wrong,", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "not","syllabic": "single"}, { "text": "his","syllabic": "single"}, { "text": "neigh","syllabic": "begin"}, { "text": "bor","syllabic": "end"}, { "text": "wrong,","syllabic": "single"}] },
+        { "raw": "Nor a slanderous tale repeat.", "display": "Nor a slanderous tale repeat.", "tokens": [{ "text": "Nor","syllabic": "single"}, { "text": "a","syllabic": "single"}, { "text": "slan","syllabic": "begin"}, { "text": "drous","syllabic": "end"}, { "text": "tale","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "peat.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 4,
+      "lines": [
+        { "raw": "Who the wicked man will spurn,", "display": "Who the wicked man will spurn,", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "wick","syllabic": "begin"}, { "text": "ed","syllabic": "end"}, { "text": "man","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "spurn,","syllabic": "single"}] },
+        { "raw": "Honor those that fear the Lord;", "display": "Honor those that fear the Lord;", "tokens": [{ "text": "Hon","syllabic": "begin"}, { "text": "or","syllabic": "end"}, { "text": "those","syllabic": "single"}, { "text": "that","syllabic": "single"}, { "text": "fear","syllabic": "single"}, { "text": "the","syllabic": "single"}, { "text": "Lord;","syllabic": "single"}] },
+        { "raw": "Nor will from his promise turn", "display": "Nor will from his promise turn", "tokens": [{ "text": "Nor","syllabic": "single"}, { "text": "will","syllabic": "single"}, { "text": "from","syllabic": "single"}, { "text": "his","syllabic": "single"}, { "text": "prom","syllabic": "begin"}, { "text": "ise","syllabic": "end"}, { "text": "turn","syllabic": "single"}] },
+        { "raw": "Though but loss be his reward.", "display": "Though but loss be his reward.", "tokens": [{ "text": "Though","syllabic": "single"}, { "text": "but","syllabic": "single"}, { "text": "loss","syllabic": "single"}, { "text": "be","syllabic": "single"}, { "text": "his","syllabic": "single"}, { "text": "re","syllabic": "begin"}, { "text": "ward.","syllabic": "end"}] }
+      ]
+    },
+    {
+      "number": 5,
+      "lines": [
+        { "raw": "Who no usury will claim,", "display": "Who no usury will claim,", "tokens": [{ "text": "Who","syllabic": "single"}, { "text": "no","syllabic": "single"}, { "text": "u","syllabic": "begin"}, { "text": "su","syllabic": "middle"}, { "text": "ry","syllabic": "end"}, { "text": "will","syllabic": "single"}, { "text": "claim,","syllabic": "single"}] },
+        { "raw": "Nor with bribes pollute his hand;", "display": "Nor with bribes pollute his hand;", "tokens": [{ "text": "Nor","syllabic": "single"}, { "text": "with","syllabic": "single"}, { "text": "bribes","syllabic": "single"}, { "text": "pol","syllabic": "begin"}, { "text": "lute","syllabic": "end"}, { "text": "his","syllabic": "single"}, { "text": "hand;","syllabic": "single"}] },
+        { "raw": "He who thus his life shall frame", "display": "He who thus his life shall frame", "tokens": [{ "text": "He","syllabic": "single"}, { "text": "who","syllabic": "single"}, { "text": "thus","syllabic": "single"}, { "text": "his","syllabic": "single"}, { "text": "life","syllabic": "single"}, { "text": "shall","syllabic": "single"}, { "text": "frame","syllabic": "single"}] },
+        { "raw": "Shall unmoved forever stand.", "display": "Shall unmoved forever stand.", "tokens": [{ "text": "Shall","syllabic": "single"}, { "text": "un","syllabic": "begin"}, { "text": "moved","syllabic": "end"}, { "text": "for","syllabic": "begin"}, { "text": "ev","syllabic": "middle"}, { "text": "er","syllabic": "end"}, { "text": "stand.","syllabic": "single"}] }
+      ]
+    }
+  ]
+}

@@ -9,19 +9,27 @@ import android.text.SpannableString
 import android.text.TextWatcher
 import android.text.style.ForegroundColorSpan
 import android.text.style.StyleSpan
+import android.util.Log
 import android.view.View
 import android.view.ViewGroup
 import android.widget.ArrayAdapter
 import android.widget.EditText
 import android.widget.ListView
 import android.widget.TextView
+import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import androidx.core.content.ContextCompat
+import java.util.concurrent.CancellationException
+import java.util.concurrent.Executors
+import java.util.concurrent.Future
 
 class SearchActivity : AppCompatActivity() {
 
     private val results = ArrayList<SearchResult>()
     private var currentQuery: String = ""
+    private val searchExecutor = Executors.newSingleThreadExecutor()
+    private var searchTask: Future<*>? = null
+    private var searchGeneration = 0L
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
@@ -54,31 +62,51 @@ class SearchActivity : AppCompatActivity() {
             )
         }
 
-        // Alle resultaten (lege query) alvast async laden; bouwt de index buiten de UI-thread.
-        VerseSearchIndex.searchAsync(this, currentQuery) { res ->
-            if (currentQuery.isEmpty()) {
-                results.clear()
-                results.addAll(res)
-                adapter.notifyDataSetChanged()
+        fun search(query: String) {
+            val generation = ++searchGeneration
+            searchTask?.cancel(true)
+            searchTask = searchExecutor.submit {
+                val found = try {
+                    VerseSearchIndex.search(applicationContext, query)
+                } catch (_: CancellationException) {
+                    return@submit
+                } catch (e: RuntimeException) {
+                    Log.e("SearchActivity", "Zoeken is mislukt", e)
+                    runOnUiThread {
+                        if (!isFinishing && !isDestroyed && generation == searchGeneration) {
+                            Toast.makeText(this, "Zoeken is mislukt.", Toast.LENGTH_LONG).show()
+                        }
+                    }
+                    return@submit
+                }
+                if (!Thread.currentThread().isInterrupted) {
+                    runOnUiThread {
+                        if (!isFinishing && !isDestroyed && generation == searchGeneration) {
+                            results.clear()
+                            results.addAll(found)
+                            adapter.notifyDataSetChanged()
+                        }
+                    }
+                }
             }
         }
+        search(currentQuery)
 
         findViewById<EditText>(R.id.searchEditText).addTextChangedListener(object : TextWatcher {
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) {}
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) {}
             override fun afterTextChanged(s: Editable?) {
                 currentQuery = s?.toString().orEmpty()
-                val queryAtRequest = currentQuery
-                VerseSearchIndex.searchAsync(this@SearchActivity, queryAtRequest) { res ->
-                    // Verouderde (trager binnengekomen) resultaten negeren.
-                    if (queryAtRequest == currentQuery) {
-                        results.clear()
-                        results.addAll(res)
-                        adapter.notifyDataSetChanged()
-                    }
-                }
+                search(currentQuery)
             }
         })
+    }
+
+    override fun onDestroy() {
+        searchGeneration++
+        searchTask?.cancel(true)
+        searchExecutor.shutdownNow()
+        super.onDestroy()
     }
 
     /** Markeert het gezochte woord in de regel (vetgedrukt + accentkleur). */
